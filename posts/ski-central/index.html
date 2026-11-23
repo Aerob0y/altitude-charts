@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow"><title>Terrain worth exploring · Altitude</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Inter+Tight:wght@600&display=swap">
+  <script>if(new URLSearchParams(location.search).get("embed")==="1")document.documentElement.classList.add("embed");</script>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <link rel="stylesheet" href="ski-central.css"><script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/proj4@2.12.1/dist/proj4.js"></script>
+  <script defer src="ski-central.js"></script>
+</head>
+<body><main>
+  <header class="intro"><p class="kicker">Post 38 · South Island</p>
+    <h1>Terrain worth exploring</h1>
+    <p class="lede">A heat map of terrain scores across New Zealand's South Island. Explore how height, slope and direction change the picture.</p>
+  </header>
+  <section class="map-wrap" aria-label="South Island terrain score map"><div id="map"></div><p id="map-status" class="map-status" role="status">Loading terrain scores…</p></section>
+  <section class="controls" aria-label="Map controls">
+    <div class="switches"><strong>Score by</strong>
+      <label><input id="height" type="checkbox" checked> Height</label>
+      <label><input id="slope" type="checkbox" checked> Slope</label>
+      <label><input id="aspect" type="checkbox" checked> Aspect</label>
+      <label><input id="footprints" type="checkbox" checked> Ski-area outlines</label>
+    </div>
+    <div class="range-control"><label for="minimum-score">Show scores from <output id="minimum-value">0%</output></label><input id="minimum-score" type="range" min="0" max="100" step="5" value="0"></div>
+  </section>
+  <div class="legend" aria-label="Combined terrain score legend"><span>Combined terrain score, % of the maximum possible with the selected attributes</span><div class="legend-bar" aria-hidden="true"></div><div class="legend-ticks"><span>0%</span><span>25%</span><span>50%</span><span>75%</span><span>100%</span></div></div>
+  <section class="explain"><h2>How to read the score</h2>
+    <p>Each attribute scores from 0 to 10. The map multiplies the scores you switch on, then scales the result to 0–100%. Zero is invisible. A higher number marks terrain worth exploring, not a decision to build.</p>
+    <div class="table-scroll"><table><thead><tr><th>Attribute</th><th>How the score changes</th></tr></thead><tbody>
+      <tr><th scope="row">Height</th><td>0 below 1,000 m; 1 at 1,100 m; 10 from 1,800 to 2,200 m; 0 at 3,000 m.</td></tr>
+      <tr><th scope="row">Slope</th><td>1 at 0°; 7 at 10°; 10 at 15°; 7 at 30°; 0 at 45° and above.</td></tr>
+      <tr><th scope="row">Aspect</th><td>10 facing south; 6.5 facing east or west; 3 facing north. Flat cells score 6.5.</td></tr>
+    </tbody></table></div>
+    <p class="method-note">Scores change in straight lines between these points. The browser image contains land with a height score of at least 5, even when Height is switched off. Low-lying land can score well on slope or aspect alone but is outside this compact display image. Popups show scores; the image does not store exact height in metres, slope in degrees or compass direction.</p>
+    <p class="validation">Across the full South Island, the average three-attribute score is 3.5%. Mean scores within the six mapped ski areas range from 31% to 61%, placing them above 96% to 99% of island land cells. Many other places also score highly.</p>
+    <p class="limits">This score ignores snow, avalanche risk, wind, access, land rights, trees, glaciers and cliffs. GLO-30 is a surface model. OpenStreetMap outlines are approximate.</p>
+  </section>
+  <footer><p>Elevation source: Contains modified Copernicus data; COPERNICUS DEM GLO-30, DLR and Airbus, ESA licence. Land mask: Natural Earth 1:10m. Ski-area outlines: Contains data from OpenStreetMap contributors, ODbL. Scores are based on 30 m terrain calculations averaged to 90 m cells.</p></footer>
+</main></body></html>

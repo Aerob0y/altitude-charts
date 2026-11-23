@@ -1,0 +1,28 @@
+{
+  "name": "housing_borrowing",
+  "title": "House prices and borrowing capacity",
+  "source": "HUD and Stats NZ via RBNZ",
+  "note": "HUD median prices of homes sold compared with borrowing capacity based on average hourly earnings, assuming 40 paid hours a week, 30% of gross income spent on repayments, and a 30-year loan. The main capacity line uses RBNZ's floating first-mortgage rate; the two-year fixed rate is shown from December 2004. Nominal NZ dollars. The income series starts in March 1994, so the common comparison starts then.",
+  "updated": "2026-11-23",
+  "views": [
+    {
+      "label": "House prices and borrowing capacity",
+      "spec": "house-prices-and-borrowing-capacity.json"
+    },
+    {
+      "label": "How many years of income a house costs",
+      "spec": "how-many-years-of-income-a-house-costs.json"
+    },
+    {
+      "label": "Price against borrowing capacity",
+      "spec": "price-against-borrowing-capacity.json"
+    },
+    {
+      "label": "Mortgage rate",
+      "spec": "mortgage-rate.json"
+    }
+  ],
+  "data": "data.csv",
+  "image": "housing_borrowing.png",
+  "image_alt": "House prices and borrowing capacity Index, first common quarter = 100; log scale. Floating rate for the main capacity line. Source: HUD and Stats NZ via RBNZ."
+}

@@ -1,0 +1,826 @@
+"year","year_label","series","group","unit","value","episode"
+1972,"1971/72","nominal_gdp","economy","NZ dollars, millions",6990,NA
+1973,"1972/73","nominal_gdp","economy","NZ dollars, millions",8080,NA
+1974,"1973/74","nominal_gdp","economy","NZ dollars, millions",9361,NA
+1975,"1974/75","nominal_gdp","economy","NZ dollars, millions",10203,NA
+1976,"1975/76","nominal_gdp","economy","NZ dollars, millions",11506,NA
+1977,"1976/77","nominal_gdp","economy","NZ dollars, millions",13972,NA
+1978,"1977/78","nominal_gdp","economy","NZ dollars, millions",15667,NA
+1979,"1978/79","nominal_gdp","economy","NZ dollars, millions",17810,NA
+1980,"1979/80","nominal_gdp","economy","NZ dollars, millions",20546,NA
+1981,"1980/81","nominal_gdp","economy","NZ dollars, millions",23988,NA
+1982,"1981/82","nominal_gdp","economy","NZ dollars, millions",29028,NA
+1983,"1982/83","nominal_gdp","economy","NZ dollars, millions",33426,NA
+1984,"1983/84","nominal_gdp","economy","NZ dollars, millions",37253,NA
+1985,"1984/85","nominal_gdp","economy","NZ dollars, millions",42244,NA
+1986,"1985/86","nominal_gdp","economy","NZ dollars, millions",48779,NA
+1987,"1986/87","nominal_gdp","economy","NZ dollars, millions",57953,NA
+1988,"1987/88","nominal_gdp","economy","NZ dollars, millions",65167,NA
+1989,"1988/89","nominal_gdp","economy","NZ dollars, millions",70629,NA
+1990,"1989/90","nominal_gdp","economy","NZ dollars, millions",75140,NA
+1991,"1990/91","nominal_gdp","economy","NZ dollars, millions",75959,NA
+1992,"1991/92","nominal_gdp","economy","NZ dollars, millions",76924,NA
+1993,"1992/93","nominal_gdp","economy","NZ dollars, millions",79349,NA
+1994,"1993/94","nominal_gdp","economy","NZ dollars, millions",86031,NA
+1995,"1994/95","nominal_gdp","economy","NZ dollars, millions",91897,NA
+1996,"1995/96","nominal_gdp","economy","NZ dollars, millions",97568,NA
+1997,"1996/97","nominal_gdp","economy","NZ dollars, millions",102105,NA
+1998,"1997/98","nominal_gdp","economy","NZ dollars, millions",104918,NA
+1999,"1998/99","nominal_gdp","economy","NZ dollars, millions",108196,NA
+2000,"1999/00","nominal_gdp","economy","NZ dollars, millions",114664,NA
+2001,"2000/01","nominal_gdp","economy","NZ dollars, millions",122209,"Other"
+2002,"2001/02","nominal_gdp","economy","NZ dollars, millions",129943,"Other"
+2003,"2002/03","nominal_gdp","economy","NZ dollars, millions",137176,"Other"
+2004,"2003/04","nominal_gdp","economy","NZ dollars, millions",147565,"Other"
+2005,"2004/05","nominal_gdp","economy","NZ dollars, millions",156803,"Other"
+2006,"2005/06","nominal_gdp","economy","NZ dollars, millions",164463,"Other"
+2007,"2006/07","nominal_gdp","economy","NZ dollars, millions",175417,"Other"
+2008,"2007/08","nominal_gdp","economy","NZ dollars, millions",188928,"Other"
+2009,"2008/09","nominal_gdp","economy","NZ dollars, millions",189877,"GFC and earthquakes"
+2010,"2009/10","nominal_gdp","economy","NZ dollars, millions",197354,"GFC and earthquakes"
+2011,"2010/11","nominal_gdp","economy","NZ dollars, millions",206117,"GFC and earthquakes"
+2012,"2011/12","nominal_gdp","economy","NZ dollars, millions",215193,"GFC and earthquakes"
+2013,"2012/13","nominal_gdp","economy","NZ dollars, millions",219183,"GFC and earthquakes"
+2014,"2013/14","nominal_gdp","economy","NZ dollars, millions",237128,"Other"
+2015,"2014/15","nominal_gdp","economy","NZ dollars, millions",245873,"Other"
+2016,"2015/16","nominal_gdp","economy","NZ dollars, millions",258911,"Other"
+2017,"2016/17","nominal_gdp","economy","NZ dollars, millions",275765,"Other"
+2018,"2017/18","nominal_gdp","economy","NZ dollars, millions",295589,"Other"
+2019,"2018/19","nominal_gdp","economy","NZ dollars, millions",310323,"Other"
+2020,"2019/20","nominal_gdp","economy","NZ dollars, millions",317636,"Covid"
+2021,"2020/21","nominal_gdp","economy","NZ dollars, millions",343283,"Covid"
+2022,"2021/22","nominal_gdp","economy","NZ dollars, millions",365742,"Covid"
+2023,"2022/23","nominal_gdp","economy","NZ dollars, millions",401642,"Covid"
+2024,"2023/24","nominal_gdp","economy","NZ dollars, millions",420135,"Other"
+2025,"2024/25","nominal_gdp","economy","NZ dollars, millions",436103,"Other"
+2026,"2025/26","nominal_gdp","economy","NZ dollars, millions",456843,"Other"
+1972,"1971/72","finance_costs","interest","NZ dollars, millions",168,NA
+1973,"1972/73","finance_costs","interest","NZ dollars, millions",186.5,NA
+1974,"1973/74","finance_costs","interest","NZ dollars, millions",201.9,NA
+1975,"1974/75","finance_costs","interest","NZ dollars, millions",221.8,NA
+1976,"1975/76","finance_costs","interest","NZ dollars, millions",272.8,NA
+1977,"1976/77","finance_costs","interest","NZ dollars, millions",371.3,NA
+1978,"1977/78","finance_costs","interest","NZ dollars, millions",471.3,NA
+1979,"1978/79","finance_costs","interest","NZ dollars, millions",595.8,NA
+1980,"1979/80","finance_costs","interest","NZ dollars, millions",766.4,NA
+1981,"1980/81","finance_costs","interest","NZ dollars, millions",896.9,NA
+1982,"1981/82","finance_costs","interest","NZ dollars, millions",1211,NA
+1983,"1982/83","finance_costs","interest","NZ dollars, millions",1492.6,NA
+1984,"1983/84","finance_costs","interest","NZ dollars, millions",2041.9,NA
+1985,"1984/85","finance_costs","interest","NZ dollars, millions",2562.6,NA
+1986,"1985/86","finance_costs","interest","NZ dollars, millions",3340,NA
+1987,"1986/87","finance_costs","interest","NZ dollars, millions",4091.9,NA
+1988,"1987/88","finance_costs","interest","NZ dollars, millions",4970.9,NA
+1989,"1988/89","finance_costs","interest","NZ dollars, millions",4492.5,NA
+1990,"1989/90","finance_costs","interest","NZ dollars, millions",4724.5,NA
+1991,"1990/91","finance_costs","interest","NZ dollars, millions",4624,NA
+1992,"1991/92","finance_costs","interest","NZ dollars, millions",4147,NA
+1993,"1992/93","finance_costs","interest","NZ dollars, millions",3898.5,NA
+1994,"1993/94","finance_costs","interest","NZ dollars, millions",3788,NA
+1995,"1994/95","finance_costs","interest","NZ dollars, millions",3757,NA
+1996,"1995/96","finance_costs","interest","NZ dollars, millions",3703,NA
+1997,"1996/97","finance_costs","interest","NZ dollars, millions",2945,NA
+1998,"1997/98","finance_costs","interest","NZ dollars, millions",2673,NA
+1999,"1998/99","finance_costs","interest","NZ dollars, millions",2367,NA
+2000,"1999/00","finance_costs","interest","NZ dollars, millions",2205,NA
+2001,"2000/01","finance_costs","interest","NZ dollars, millions",2304,"Other"
+2002,"2001/02","finance_costs","interest","NZ dollars, millions",2118,"Other"
+2003,"2002/03","finance_costs","interest","NZ dollars, millions",2360,"Other"
+2004,"2003/04","finance_costs","interest","NZ dollars, millions",2252,"Other"
+2005,"2004/05","finance_costs","interest","NZ dollars, millions",2274,"Other"
+2006,"2005/06","finance_costs","interest","NZ dollars, millions",2356,"Other"
+2007,"2006/07","finance_costs","interest","NZ dollars, millions",2329,"Other"
+2008,"2007/08","finance_costs","interest","NZ dollars, millions",2460,"Other"
+2009,"2008/09","finance_costs","interest","NZ dollars, millions",2429,"GFC and earthquakes"
+2010,"2009/10","finance_costs","interest","NZ dollars, millions",2311,"GFC and earthquakes"
+2011,"2010/11","finance_costs","interest","NZ dollars, millions",3066,"GFC and earthquakes"
+2012,"2011/12","finance_costs","interest","NZ dollars, millions",3511,"GFC and earthquakes"
+2013,"2012/13","finance_costs","interest","NZ dollars, millions",3619,"GFC and earthquakes"
+2014,"2013/14","finance_costs","interest","NZ dollars, millions",3620,"Other"
+2015,"2014/15","finance_costs","interest","NZ dollars, millions",3783,"Other"
+2016,"2015/16","finance_costs","interest","NZ dollars, millions",3590,"Other"
+2017,"2016/17","finance_costs","interest","NZ dollars, millions",3534,"Other"
+2018,"2017/18","finance_costs","interest","NZ dollars, millions",3497,"Other"
+2019,"2018/19","finance_costs","interest","NZ dollars, millions",3691,"Other"
+2020,"2019/20","finance_costs","interest","NZ dollars, millions",3228,"Covid"
+2021,"2020/21","finance_costs","interest","NZ dollars, millions",1918,"Covid"
+2022,"2021/22","finance_costs","interest","NZ dollars, millions",2884,"Covid"
+2023,"2022/23","finance_costs","interest","NZ dollars, millions",6569,"Covid"
+2024,"2023/24","finance_costs","interest","NZ dollars, millions",8943,"Other"
+2025,"2024/25","finance_costs","interest","NZ dollars, millions",8862,"Other"
+2026,"2025/26","finance_costs","interest","NZ dollars, millions",9057,"Other"
+1994,"1993/94","obegal","balance","NZ dollars, millions",-517,NA
+1995,"1994/95","obegal","balance","NZ dollars, millions",2738,NA
+1996,"1995/96","obegal","balance","NZ dollars, millions",2928,NA
+1997,"1996/97","obegal","balance","NZ dollars, millions",1801,NA
+1998,"1997/98","obegal","balance","NZ dollars, millions",2345,NA
+1999,"1998/99","obegal","balance","NZ dollars, millions",128,NA
+2000,"1999/00","obegal","balance","NZ dollars, millions",593.580000000002,NA
+2001,"2000/01","obegal","balance","NZ dollars, millions",1421.53,"Other"
+2002,"2001/02","obegal","balance","NZ dollars, millions",2471.21524,"Other"
+2003,"2002/03","obegal","balance","NZ dollars, millions",4365.90299000001,"Other"
+2004,"2003/04","obegal","balance","NZ dollars, millions",5573.11765000001,"Other"
+2005,"2004/05","obegal","balance","NZ dollars, millions",7074.78585,"Other"
+2006,"2005/06","obegal","balance","NZ dollars, millions",7091.025380442,"Other"
+2007,"2006/07","obegal","balance","NZ dollars, millions",5860,"Other"
+2008,"2007/08","obegal","balance","NZ dollars, millions",5637,"Other"
+2009,"2008/09","obegal","balance","NZ dollars, millions",-3893,"GFC and earthquakes"
+2010,"2009/10","obegal","balance","NZ dollars, millions",-6315,"GFC and earthquakes"
+2011,"2010/11","obegal","balance","NZ dollars, millions",-18396,"GFC and earthquakes"
+2012,"2011/12","obegal","balance","NZ dollars, millions",-9240,"GFC and earthquakes"
+2013,"2012/13","obegal","balance","NZ dollars, millions",-4414,"GFC and earthquakes"
+2014,"2013/14","obegal","balance","NZ dollars, millions",-2802,"Other"
+2015,"2014/15","obegal","balance","NZ dollars, millions",414,"Other"
+2016,"2015/16","obegal","balance","NZ dollars, millions",1831,"Other"
+2017,"2016/17","obegal","balance","NZ dollars, millions",4069,"Other"
+2018,"2017/18","obegal","balance","NZ dollars, millions",5534,"Other"
+2019,"2018/19","obegal","balance","NZ dollars, millions",7429,"Other"
+2020,"2019/20","obegal","balance","NZ dollars, millions",-23057,"Covid"
+2021,"2020/21","obegal","balance","NZ dollars, millions",-4560,"Covid"
+2022,"2021/22","obegal","balance","NZ dollars, millions",-9691,"Covid"
+2023,"2022/23","obegal","balance","NZ dollars, millions",-9446,"Covid"
+2024,"2023/24","obegal","balance","NZ dollars, millions",-12854,"Other"
+2025,"2024/25","obegal","balance","NZ dollars, millions",-13973,"Other"
+2026,"2025/26","obegal","balance","NZ dollars, millions",-10765,"Other"
+1994,"1993/94","primary_balance","balance","NZ dollars, millions",3271,NA
+1995,"1994/95","primary_balance","balance","NZ dollars, millions",6495,NA
+1996,"1995/96","primary_balance","balance","NZ dollars, millions",6631,NA
+1997,"1996/97","primary_balance","balance","NZ dollars, millions",4746,NA
+1998,"1997/98","primary_balance","balance","NZ dollars, millions",5018,NA
+1999,"1998/99","primary_balance","balance","NZ dollars, millions",2495,NA
+2000,"1999/00","primary_balance","balance","NZ dollars, millions",2798.58,NA
+2001,"2000/01","primary_balance","balance","NZ dollars, millions",3725.53,"Other"
+2002,"2001/02","primary_balance","balance","NZ dollars, millions",4589.21524,"Other"
+2003,"2002/03","primary_balance","balance","NZ dollars, millions",6725.90299000001,"Other"
+2004,"2003/04","primary_balance","balance","NZ dollars, millions",7825.11765000001,"Other"
+2005,"2004/05","primary_balance","balance","NZ dollars, millions",9348.78585,"Other"
+2006,"2005/06","primary_balance","balance","NZ dollars, millions",9447.025380442,"Other"
+2007,"2006/07","primary_balance","balance","NZ dollars, millions",8189,"Other"
+2008,"2007/08","primary_balance","balance","NZ dollars, millions",8097,"Other"
+2009,"2008/09","primary_balance","balance","NZ dollars, millions",-1464,"GFC and earthquakes"
+2010,"2009/10","primary_balance","balance","NZ dollars, millions",-4004,"GFC and earthquakes"
+2011,"2010/11","primary_balance","balance","NZ dollars, millions",-15330,"GFC and earthquakes"
+2012,"2011/12","primary_balance","balance","NZ dollars, millions",-5729,"GFC and earthquakes"
+2013,"2012/13","primary_balance","balance","NZ dollars, millions",-795,"GFC and earthquakes"
+2014,"2013/14","primary_balance","balance","NZ dollars, millions",818,"Other"
+2015,"2014/15","primary_balance","balance","NZ dollars, millions",4197,"Other"
+2016,"2015/16","primary_balance","balance","NZ dollars, millions",5421,"Other"
+2017,"2016/17","primary_balance","balance","NZ dollars, millions",7603,"Other"
+2018,"2017/18","primary_balance","balance","NZ dollars, millions",9031,"Other"
+2019,"2018/19","primary_balance","balance","NZ dollars, millions",11120,"Other"
+2020,"2019/20","primary_balance","balance","NZ dollars, millions",-19829,"Covid"
+2021,"2020/21","primary_balance","balance","NZ dollars, millions",-2642,"Covid"
+2022,"2021/22","primary_balance","balance","NZ dollars, millions",-6807,"Covid"
+2023,"2022/23","primary_balance","balance","NZ dollars, millions",-2877,"Covid"
+2024,"2023/24","primary_balance","balance","NZ dollars, millions",-3911,"Other"
+2025,"2024/25","primary_balance","balance","NZ dollars, millions",-5111,"Other"
+2026,"2025/26","primary_balance","balance","NZ dollars, millions",-1708,"Other"
+1972,"1971/72","gross_debt","debt","NZ dollars, millions",3186.5,NA
+1973,"1972/73","gross_debt","debt","NZ dollars, millions",3503.1,NA
+1974,"1973/74","gross_debt","debt","NZ dollars, millions",3734.5,NA
+1975,"1974/75","gross_debt","debt","NZ dollars, millions",4199.7,NA
+1976,"1975/76","gross_debt","debt","NZ dollars, millions",5557.9,NA
+1977,"1976/77","gross_debt","debt","NZ dollars, millions",6289.2,NA
+1978,"1977/78","gross_debt","debt","NZ dollars, millions",7483.8,NA
+1979,"1978/79","gross_debt","debt","NZ dollars, millions",8819.5,NA
+1980,"1979/80","gross_debt","debt","NZ dollars, millions",10346.4,NA
+1981,"1980/81","gross_debt","debt","NZ dollars, millions",11617.1,NA
+1982,"1981/82","gross_debt","debt","NZ dollars, millions",14381.4,NA
+1983,"1982/83","gross_debt","debt","NZ dollars, millions",18732.8,NA
+1984,"1983/84","gross_debt","debt","NZ dollars, millions",21878.7,NA
+1985,"1984/85","gross_debt","debt","NZ dollars, millions",28246.3,NA
+1986,"1985/86","gross_debt","debt","NZ dollars, millions",32002.2,NA
+1987,"1986/87","gross_debt","debt","NZ dollars, millions",42472,NA
+1988,"1987/88","gross_debt","debt","NZ dollars, millions",39068,NA
+1989,"1988/89","gross_debt","debt","NZ dollars, millions",39721,NA
+1990,"1989/90","gross_debt","debt","NZ dollars, millions",44347,NA
+1991,"1990/91","gross_debt","debt","NZ dollars, millions",43935,NA
+1992,"1991/92","gross_debt","debt","NZ dollars, millions",47105,NA
+1993,"1992/93","gross_debt","debt","NZ dollars, millions",47478,NA
+1994,"1993/94","gross_debt","debt","NZ dollars, millions",46429,NA
+1995,"1994/95","gross_debt","debt","NZ dollars, millions",44529.609,NA
+1996,"1995/96","gross_debt","debt","NZ dollars, millions",41900.731,NA
+1997,"1996/97","gross_debt","debt","NZ dollars, millions",36236.273,NA
+1998,"1997/98","gross_debt","debt","NZ dollars, millions",38474.788,NA
+1999,"1998/99","gross_debt","debt","NZ dollars, millions",37307.333,NA
+2000,"1999/00","gross_debt","debt","NZ dollars, millions",36579.976,NA
+2001,"2000/01","gross_debt","debt","NZ dollars, millions",37193.834,"Other"
+2002,"2001/02","gross_debt","debt","NZ dollars, millions",36650.486,"Other"
+2003,"2002/03","gross_debt","debt","NZ dollars, millions",36617.22,"Other"
+2004,"2003/04","gross_debt","debt","NZ dollars, millions",36017.288,"Other"
+2005,"2004/05","gross_debt","debt","NZ dollars, millions",35477.834,"Other"
+2006,"2005/06","gross_debt","debt","NZ dollars, millions",33902.902,"Other"
+2007,"2006/07","gross_debt","debt","NZ dollars, millions",30647,"Other"
+2008,"2007/08","gross_debt","debt","NZ dollars, millions",31390,"Other"
+2009,"2008/09","gross_debt","debt","NZ dollars, millions",43356,"GFC and earthquakes"
+2010,"2009/10","gross_debt","debt","NZ dollars, millions",53591,"GFC and earthquakes"
+2011,"2010/11","gross_debt","debt","NZ dollars, millions",72420,"GFC and earthquakes"
+2012,"2011/12","gross_debt","debt","NZ dollars, millions",79635,"GFC and earthquakes"
+2013,"2012/13","gross_debt","debt","NZ dollars, millions",77984,"GFC and earthquakes"
+2014,"2013/14","gross_debt","debt","NZ dollars, millions",81956,"Other"
+2015,"2014/15","gross_debt","debt","NZ dollars, millions",86125,"Other"
+2016,"2015/16","gross_debt","debt","NZ dollars, millions",86928,"Other"
+2017,"2016/17","gross_debt","debt","NZ dollars, millions",87141,"Other"
+2018,"2017/18","gross_debt","debt","NZ dollars, millions",88053,"Other"
+2019,"2018/19","gross_debt","debt","NZ dollars, millions",84449,"Other"
+2020,"2019/20","gross_debt","debt","NZ dollars, millions",102257,"Covid"
+2021,"2020/21","gross_debt","debt","NZ dollars, millions",100835,"Covid"
+2022,"2021/22","gross_debt","debt","NZ dollars, millions",118950,"Covid"
+2023,"2022/23","gross_debt","debt","NZ dollars, millions",135789,"Covid"
+2024,"2023/24","gross_debt","debt","NZ dollars, millions",175966,"Other"
+2025,"2024/25","gross_debt","debt","NZ dollars, millions",203688,"Other"
+2026,"2025/26","gross_debt","debt","NZ dollars, millions",227448,"Other"
+1992,"1991/92","net_debt","debt","NZ dollars, millions",42171.798,NA
+1993,"1992/93","net_debt","debt","NZ dollars, millions",40262,NA
+1994,"1993/94","net_debt","debt","NZ dollars, millions",38980,NA
+1995,"1994/95","net_debt","debt","NZ dollars, millions",38680.509,NA
+1996,"1995/96","net_debt","debt","NZ dollars, millions",33835.329,NA
+1997,"1996/97","net_debt","debt","NZ dollars, millions",30316.781,NA
+1998,"1997/98","net_debt","debt","NZ dollars, millions",30472.057,NA
+1999,"1998/99","net_debt","debt","NZ dollars, millions",25922.782,NA
+2000,"1999/00","net_debt","debt","NZ dollars, millions",25895.256,NA
+2001,"2000/01","net_debt","debt","NZ dollars, millions",24907.976,"Other"
+2002,"2001/02","net_debt","debt","NZ dollars, millions",25387.752,"Other"
+2003,"2002/03","net_debt","debt","NZ dollars, millions",24530.723,"Other"
+2004,"2003/04","net_debt","debt","NZ dollars, millions",23858.185,"Other"
+2005,"2004/05","net_debt","debt","NZ dollars, millions",19878.976,"Other"
+2006,"2005/06","net_debt","debt","NZ dollars, millions",16162.693,"Other"
+2007,"2006/07","net_debt","debt","NZ dollars, millions",13380,"Other"
+2008,"2007/08","net_debt","debt","NZ dollars, millions",10258,"Other"
+2009,"2008/09","net_debt","debt","NZ dollars, millions",17119,"GFC and earthquakes"
+2010,"2009/10","net_debt","debt","NZ dollars, millions",26738,"GFC and earthquakes"
+2011,"2010/11","net_debt","debt","NZ dollars, millions",40128,"GFC and earthquakes"
+2012,"2011/12","net_debt","debt","NZ dollars, millions",50671,"GFC and earthquakes"
+2013,"2012/13","net_debt","debt","NZ dollars, millions",55835,"GFC and earthquakes"
+2014,"2013/14","net_debt","debt","NZ dollars, millions",59931,"Other"
+2015,"2014/15","net_debt","debt","NZ dollars, millions",60631,"Other"
+2016,"2015/16","net_debt","debt","NZ dollars, millions",61880,"Other"
+2017,"2016/17","net_debt","debt","NZ dollars, millions",59480,"Other"
+2018,"2017/18","net_debt","debt","NZ dollars, millions",57495,"Other"
+2019,"2018/19","net_debt","debt","NZ dollars, millions",57736,"Other"
+2020,"2019/20","net_debt","debt","NZ dollars, millions",83375,"Covid"
+2021,"2020/21","net_debt","debt","NZ dollars, millions",102080,"Covid"
+2022,"2021/22","net_debt","debt","NZ dollars, millions",128873,"Covid"
+2023,"2022/23","net_debt","debt","NZ dollars, millions",155273,"Covid"
+2024,"2023/24","net_debt","debt","NZ dollars, millions",175464,"Other"
+2025,"2024/25","net_debt","debt","NZ dollars, millions",182171,"Other"
+2026,"2025/26","net_debt","debt","NZ dollars, millions",186784,"Other"
+1972,"1971/72","former_net_debt","debt","NZ dollars, millions",405.083,NA
+1973,"1972/73","former_net_debt","debt","NZ dollars, millions",466.983,NA
+1974,"1973/74","former_net_debt","debt","NZ dollars, millions",408.695,NA
+1975,"1974/75","former_net_debt","debt","NZ dollars, millions",501,NA
+1976,"1975/76","former_net_debt","debt","NZ dollars, millions",985.799999999999,NA
+1977,"1976/77","former_net_debt","debt","NZ dollars, millions",1069.4,NA
+1978,"1977/78","former_net_debt","debt","NZ dollars, millions",1339.3,NA
+1979,"1978/79","former_net_debt","debt","NZ dollars, millions",2548.273,NA
+1980,"1979/80","former_net_debt","debt","NZ dollars, millions",3226.4,NA
+1981,"1980/81","former_net_debt","debt","NZ dollars, millions",4063.729,NA
+1982,"1981/82","former_net_debt","debt","NZ dollars, millions",5903.384,NA
+1983,"1982/83","former_net_debt","debt","NZ dollars, millions",8959.4,NA
+1984,"1983/84","former_net_debt","debt","NZ dollars, millions",11029.37,NA
+1985,"1984/85","former_net_debt","debt","NZ dollars, millions",16063.1,NA
+1986,"1985/86","former_net_debt","debt","NZ dollars, millions",19317.9,NA
+1987,"1986/87","former_net_debt","debt","NZ dollars, millions",25399.5,NA
+1988,"1987/88","former_net_debt","debt","NZ dollars, millions",25567,NA
+1989,"1988/89","former_net_debt","debt","NZ dollars, millions",29933.637,NA
+1990,"1989/90","former_net_debt","debt","NZ dollars, millions",35705.695,NA
+1991,"1990/91","former_net_debt","debt","NZ dollars, millions",34071.669,NA
+1992,"1991/92","former_net_debt","debt","NZ dollars, millions",38414.798,NA
+1993,"1992/93","former_net_debt","debt","NZ dollars, millions",37196,NA
+1994,"1993/94","former_net_debt","debt","NZ dollars, millions",35423,NA
+1995,"1994/95","former_net_debt","debt","NZ dollars, millions",32969.509,NA
+1996,"1995/96","former_net_debt","debt","NZ dollars, millions",28986.329,NA
+1997,"1996/97","former_net_debt","debt","NZ dollars, millions",25561.781,NA
+1998,"1997/98","former_net_debt","debt","NZ dollars, millions",24635.057,NA
+1999,"1998/99","former_net_debt","debt","NZ dollars, millions",22274.782,NA
+2000,"1999/00","former_net_debt","debt","NZ dollars, millions",21900.256,NA
+2001,"2000/01","former_net_debt","debt","NZ dollars, millions",20292.976,"Other"
+2002,"2001/02","former_net_debt","debt","NZ dollars, millions",19665.752,"Other"
+2003,"2002/03","former_net_debt","debt","NZ dollars, millions",17976.723,"Other"
+2004,"2003/04","former_net_debt","debt","NZ dollars, millions",15569.185,"Other"
+2005,"2004/05","former_net_debt","debt","NZ dollars, millions",11092.976,"Other"
+2006,"2005/06","former_net_debt","debt","NZ dollars, millions",8043.693,"Other"
+2007,"2006/07","former_net_debt","debt","NZ dollars, millions",4109,"Other"
+2008,"2007/08","former_net_debt","debt","NZ dollars, millions",-19,"Other"
+2009,"2008/09","former_net_debt","debt","NZ dollars, millions",6690,"GFC and earthquakes"
+2010,"2009/10","former_net_debt","debt","NZ dollars, millions",15871,"GFC and earthquakes"
+2011,"2010/11","former_net_debt","debt","NZ dollars, millions",28049,"GFC and earthquakes"
+2012,"2011/12","former_net_debt","debt","NZ dollars, millions",37347,"GFC and earthquakes"
+2013,"2012/13","former_net_debt","debt","NZ dollars, millions",42709,"GFC and earthquakes"
+2014,"2013/14","former_net_debt","debt","NZ dollars, millions",46178,"Other"
+2015,"2014/15","former_net_debt","debt","NZ dollars, millions",46491,"Other"
+2016,"2015/16","former_net_debt","debt","NZ dollars, millions",47268,"Other"
+2017,"2016/17","former_net_debt","debt","NZ dollars, millions",47466,"Other"
+2018,"2017/18","former_net_debt","debt","NZ dollars, millions",45246,"Other"
+2019,"2018/19","former_net_debt","debt","NZ dollars, millions",43891,"Other"
+2020,"2019/20","former_net_debt","debt","NZ dollars, millions",68819,"Covid"
+2021,"2020/21","former_net_debt","debt","NZ dollars, millions",83352,"Covid"
+2022,"2021/22","former_net_debt","debt","NZ dollars, millions",102770,"Covid"
+1992,"1991/92","net_debt_pct_gdp","debt","percent of nominal GDP",54.8226795278457,NA
+1993,"1992/93","net_debt_pct_gdp","debt","percent of nominal GDP",50.740400005041,NA
+1994,"1993/94","net_debt_pct_gdp","debt","percent of nominal GDP",45.3092489916425,NA
+1995,"1994/95","net_debt_pct_gdp","debt","percent of nominal GDP",42.0911553151898,NA
+1996,"1995/96","net_debt_pct_gdp","debt","percent of nominal GDP",34.6787153574943,NA
+1997,"1996/97","net_debt_pct_gdp","debt","percent of nominal GDP",29.6917692571373,NA
+1998,"1997/98","net_debt_pct_gdp","debt","percent of nominal GDP",29.0436884042776,NA
+1999,"1998/99","net_debt_pct_gdp","debt","percent of nominal GDP",23.9590946060853,NA
+2000,"1999/00","net_debt_pct_gdp","debt","percent of nominal GDP",22.5835972929603,NA
+2001,"2000/01","net_debt_pct_gdp","debt","percent of nominal GDP",20.3814579940921,"Other"
+2002,"2001/02","net_debt_pct_gdp","debt","percent of nominal GDP",19.537606488999,"Other"
+2003,"2002/03","net_debt_pct_gdp","debt","percent of nominal GDP",17.882663877063,"Other"
+2004,"2003/04","net_debt_pct_gdp","debt","percent of nominal GDP",16.1679158337004,"Other"
+2005,"2004/05","net_debt_pct_gdp","debt","percent of nominal GDP",12.677675809774,"Other"
+2006,"2005/06","net_debt_pct_gdp","debt","percent of nominal GDP",9.827555742021,"Other"
+2007,"2006/07","net_debt_pct_gdp","debt","percent of nominal GDP",7.62753895004475,"Other"
+2008,"2007/08","net_debt_pct_gdp","debt","percent of nominal GDP",5.4295816395664,"Other"
+2009,"2008/09","net_debt_pct_gdp","debt","percent of nominal GDP",9.01583656788342,"GFC and earthquakes"
+2010,"2009/10","net_debt_pct_gdp","debt","percent of nominal GDP",13.5482432583074,"GFC and earthquakes"
+2011,"2010/11","net_debt_pct_gdp","debt","percent of nominal GDP",19.4685542677217,"GFC and earthquakes"
+2012,"2011/12","net_debt_pct_gdp","debt","percent of nominal GDP",23.546769643994,"GFC and earthquakes"
+2013,"2012/13","net_debt_pct_gdp","debt","percent of nominal GDP",25.4741471738228,"GFC and earthquakes"
+2014,"2013/14","net_debt_pct_gdp","debt","percent of nominal GDP",25.2736918457542,"Other"
+2015,"2014/15","net_debt_pct_gdp","debt","percent of nominal GDP",24.6594786739496,"Other"
+2016,"2015/16","net_debt_pct_gdp","debt","percent of nominal GDP",23.900104669172,"Other"
+2017,"2016/17","net_debt_pct_gdp","debt","percent of nominal GDP",21.5690896234112,"Other"
+2018,"2017/18","net_debt_pct_gdp","debt","percent of nominal GDP",19.4509944551387,"Other"
+2019,"2018/19","net_debt_pct_gdp","debt","percent of nominal GDP",18.6051307830873,"Other"
+2020,"2019/20","net_debt_pct_gdp","debt","percent of nominal GDP",26.2485990252994,"Covid"
+2021,"2020/21","net_debt_pct_gdp","debt","percent of nominal GDP",29.7363982486753,"Covid"
+2022,"2021/22","net_debt_pct_gdp","debt","percent of nominal GDP",35.2360407062902,"Covid"
+2023,"2022/23","net_debt_pct_gdp","debt","percent of nominal GDP",38.6595525368363,"Covid"
+2024,"2023/24","net_debt_pct_gdp","debt","percent of nominal GDP",41.7637188046699,"Other"
+2025,"2024/25","net_debt_pct_gdp","debt","percent of nominal GDP",41.7724711822666,"Other"
+2026,"2025/26","net_debt_pct_gdp","debt","percent of nominal GDP",40.8858185415996,"Other"
+1972,"1971/72","former_net_debt_pct_gdp","debt","percent of nominal GDP",5.79517882689557,NA
+1973,"1972/73","former_net_debt_pct_gdp","debt","percent of nominal GDP",5.77949257425743,NA
+1974,"1973/74","former_net_debt_pct_gdp","debt","percent of nominal GDP",4.36593312680269,NA
+1975,"1974/75","former_net_debt_pct_gdp","debt","percent of nominal GDP",4.91032049397236,NA
+1976,"1975/76","former_net_debt_pct_gdp","debt","percent of nominal GDP",8.56770380670954,NA
+1977,"1976/77","former_net_debt_pct_gdp","debt","percent of nominal GDP",7.65387918694532,NA
+1978,"1977/78","former_net_debt_pct_gdp","debt","percent of nominal GDP",8.54854152039318,NA
+1979,"1978/79","former_net_debt_pct_gdp","debt","percent of nominal GDP",14.308102189781,NA
+1980,"1979/80","former_net_debt_pct_gdp","debt","percent of nominal GDP",15.7032999123917,NA
+1981,"1980/81","former_net_debt_pct_gdp","debt","percent of nominal GDP",16.9406745039186,NA
+1982,"1981/82","former_net_debt_pct_gdp","debt","percent of nominal GDP",20.33686096183,NA
+1983,"1982/83","former_net_debt_pct_gdp","debt","percent of nominal GDP",26.803685753605,NA
+1984,"1983/84","former_net_debt_pct_gdp","debt","percent of nominal GDP",29.6066625506671,NA
+1985,"1984/85","former_net_debt_pct_gdp","debt","percent of nominal GDP",38.0245715367863,NA
+1986,"1985/86","former_net_debt_pct_gdp","debt","percent of nominal GDP",39.6029028885381,NA
+1987,"1986/87","former_net_debt_pct_gdp","debt","percent of nominal GDP",43.8277569754801,NA
+1988,"1987/88","former_net_debt_pct_gdp","debt","percent of nominal GDP",39.2330474012921,NA
+1989,"1988/89","former_net_debt_pct_gdp","debt","percent of nominal GDP",42.381510427728,NA
+1990,"1989/90","former_net_debt_pct_gdp","debt","percent of nominal GDP",47.5188914027149,NA
+1991,"1990/91","former_net_debt_pct_gdp","debt","percent of nominal GDP",44.8553416974947,NA
+1992,"1991/92","former_net_debt_pct_gdp","debt","percent of nominal GDP",49.9386381363424,NA
+1993,"1992/93","former_net_debt_pct_gdp","debt","percent of nominal GDP",46.8764571702227,NA
+1994,"1993/94","former_net_debt_pct_gdp","debt","percent of nominal GDP",41.1746928432774,NA
+1995,"1994/95","former_net_debt_pct_gdp","debt","percent of nominal GDP",35.8765890072581,NA
+1996,"1995/96","former_net_debt_pct_gdp","debt","percent of nominal GDP",29.7088481879305,NA
+1997,"1996/97","former_net_debt_pct_gdp","debt","percent of nominal GDP",25.0347984917487,NA
+1998,"1997/98","former_net_debt_pct_gdp","debt","percent of nominal GDP",23.4802960407175,NA
+1999,"1998/99","former_net_debt_pct_gdp","debt","percent of nominal GDP",20.5874357647233,NA
+2000,"1999/00","former_net_debt_pct_gdp","debt","percent of nominal GDP",19.0995046396428,NA
+2001,"2000/01","former_net_debt_pct_gdp","debt","percent of nominal GDP",16.6051403742769,"Other"
+2002,"2001/02","former_net_debt_pct_gdp","debt","percent of nominal GDP",15.1341372755747,"Other"
+2003,"2002/03","former_net_debt_pct_gdp","debt","percent of nominal GDP",13.1048601796233,"Other"
+2004,"2003/04","former_net_debt_pct_gdp","debt","percent of nominal GDP",10.5507301866974,"Other"
+2005,"2004/05","former_net_debt_pct_gdp","debt","percent of nominal GDP",7.0744666874996,"Other"
+2006,"2005/06","former_net_debt_pct_gdp","debt","percent of nominal GDP",4.8908830557633,"Other"
+2007,"2006/07","former_net_debt_pct_gdp","debt","percent of nominal GDP",2.34241835169909,"Other"
+2008,"2007/08","former_net_debt_pct_gdp","debt","percent of nominal GDP",-0.0100567411924119,"Other"
+2009,"2008/09","former_net_debt_pct_gdp","debt","percent of nominal GDP",3.5233335264408,"GFC and earthquakes"
+2010,"2009/10","former_net_debt_pct_gdp","debt","percent of nominal GDP",8.04189426107401,"GFC and earthquakes"
+2011,"2010/11","former_net_debt_pct_gdp","debt","percent of nominal GDP",13.6082904369848,"GFC and earthquakes"
+2012,"2011/12","former_net_debt_pct_gdp","debt","percent of nominal GDP",17.3551184285734,"GFC and earthquakes"
+2013,"2012/13","former_net_debt_pct_gdp","debt","percent of nominal GDP",19.4855440431055,"GFC and earthquakes"
+2014,"2013/14","former_net_debt_pct_gdp","debt","percent of nominal GDP",19.4738706521372,"Other"
+2015,"2014/15","former_net_debt_pct_gdp","debt","percent of nominal GDP",18.9085422148833,"Other"
+2016,"2015/16","former_net_debt_pct_gdp","debt","percent of nominal GDP",18.2564665077961,"Other"
+2017,"2016/17","former_net_debt_pct_gdp","debt","percent of nominal GDP",17.2124816419778,"Other"
+2018,"2017/18","former_net_debt_pct_gdp","debt","percent of nominal GDP",15.3070648772451,"Other"
+2019,"2018/19","former_net_debt_pct_gdp","debt","percent of nominal GDP",14.1436503256285,"Other"
+2020,"2019/20","former_net_debt_pct_gdp","debt","percent of nominal GDP",21.6659950383458,"Covid"
+2021,"2020/21","former_net_debt_pct_gdp","debt","percent of nominal GDP",24.2808411718611,"Covid"
+2022,"2021/22","former_net_debt_pct_gdp","debt","percent of nominal GDP",28.099042494436,"Covid"
+1972,"1971/72","gross_debt_pct_gdp","debt","percent of nominal GDP",45.5865522174535,NA
+1973,"1972/73","gross_debt_pct_gdp","debt","percent of nominal GDP",43.355198019802,NA
+1974,"1973/74","gross_debt_pct_gdp","debt","percent of nominal GDP",39.8942420681551,NA
+1975,"1974/75","gross_debt_pct_gdp","debt","percent of nominal GDP",41.1614231108497,NA
+1976,"1975/76","gross_debt_pct_gdp","debt","percent of nominal GDP",48.3043629410742,NA
+1977,"1976/77","gross_debt_pct_gdp","debt","percent of nominal GDP",45.0128829086745,NA
+1978,"1977/78","gross_debt_pct_gdp","debt","percent of nominal GDP",47.7679198314929,NA
+1979,"1978/79","gross_debt_pct_gdp","debt","percent of nominal GDP",49.5199326221224,NA
+1980,"1979/80","gross_debt_pct_gdp","debt","percent of nominal GDP",50.3572471527305,NA
+1981,"1980/81","gross_debt_pct_gdp","debt","percent of nominal GDP",48.4287977321994,NA
+1982,"1981/82","gross_debt_pct_gdp","debt","percent of nominal GDP",49.5431996692848,NA
+1983,"1982/83","gross_debt_pct_gdp","debt","percent of nominal GDP",56.042601567642,NA
+1984,"1983/84","gross_debt_pct_gdp","debt","percent of nominal GDP",58.7300351649532,NA
+1985,"1984/85","gross_debt_pct_gdp","debt","percent of nominal GDP",66.8646434996686,NA
+1986,"1985/86","gross_debt_pct_gdp","debt","percent of nominal GDP",65.6065109985854,NA
+1987,"1986/87","gross_debt_pct_gdp","debt","percent of nominal GDP",73.2869739271479,NA
+1988,"1987/88","gross_debt_pct_gdp","debt","percent of nominal GDP",59.9505884880384,NA
+1989,"1988/89","gross_debt_pct_gdp","debt","percent of nominal GDP",56.2389386795792,NA
+1990,"1989/90","gross_debt_pct_gdp","debt","percent of nominal GDP",59.0191642267767,NA
+1991,"1990/91","gross_debt_pct_gdp","debt","percent of nominal GDP",57.8404139075027,NA
+1992,"1991/92","gross_debt_pct_gdp","debt","percent of nominal GDP",61.2357651708179,NA
+1993,"1992/93","gross_debt_pct_gdp","debt","percent of nominal GDP",59.8344024499364,NA
+1994,"1993/94","gross_debt_pct_gdp","debt","percent of nominal GDP",53.9677558089526,NA
+1995,"1994/95","gross_debt_pct_gdp","debt","percent of nominal GDP",48.4559985636093,NA
+1996,"1995/96","gross_debt_pct_gdp","debt","percent of nominal GDP",42.9451572236799,NA
+1997,"1996/97","gross_debt_pct_gdp","debt","percent of nominal GDP",35.4892248175897,NA
+1998,"1997/98","gross_debt_pct_gdp","debt","percent of nominal GDP",36.6712937722793,NA
+1999,"1998/99","gross_debt_pct_gdp","debt","percent of nominal GDP",34.4812497689379,NA
+2000,"1999/00","gross_debt_pct_gdp","debt","percent of nominal GDP",31.9018837647387,NA
+2001,"2000/01","gross_debt_pct_gdp","debt","percent of nominal GDP",30.4346111988479,"Other"
+2002,"2001/02","gross_debt_pct_gdp","debt","percent of nominal GDP",28.2050483673611,"Other"
+2003,"2002/03","gross_debt_pct_gdp","debt","percent of nominal GDP",26.6936052953869,"Other"
+2004,"2003/04","gross_debt_pct_gdp","debt","percent of nominal GDP",24.4077443838309,"Other"
+2005,"2004/05","gross_debt_pct_gdp","debt","percent of nominal GDP",22.6257367524856,"Other"
+2006,"2005/06","gross_debt_pct_gdp","debt","percent of nominal GDP",20.6143035211567,"Other"
+2007,"2006/07","gross_debt_pct_gdp","debt","percent of nominal GDP",17.4709406727968,"Other"
+2008,"2007/08","gross_debt_pct_gdp","debt","percent of nominal GDP",16.6147950542005,"Other"
+2009,"2008/09","gross_debt_pct_gdp","debt","percent of nominal GDP",22.8337292036424,"GFC and earthquakes"
+2010,"2009/10","gross_debt_pct_gdp","debt","percent of nominal GDP",27.1547574409437,"GFC and earthquakes"
+2011,"2010/11","gross_debt_pct_gdp","debt","percent of nominal GDP",35.1353842720397,"GFC and earthquakes"
+2012,"2011/12","gross_debt_pct_gdp","debt","percent of nominal GDP",37.0063152611841,"GFC and earthquakes"
+2013,"2012/13","gross_debt_pct_gdp","debt","percent of nominal GDP",35.5794016871746,"GFC and earthquakes"
+2014,"2013/14","gross_debt_pct_gdp","debt","percent of nominal GDP",34.5619243615263,"Other"
+2015,"2014/15","gross_debt_pct_gdp","debt","percent of nominal GDP",35.0282462897512,"Other"
+2016,"2015/16","gross_debt_pct_gdp","debt","percent of nominal GDP",33.5744715365512,"Other"
+2017,"2016/17","gross_debt_pct_gdp","debt","percent of nominal GDP",31.5997316555763,"Other"
+2018,"2017/18","gross_debt_pct_gdp","debt","percent of nominal GDP",29.7889975608023,"Other"
+2019,"2018/19","gross_debt_pct_gdp","debt","percent of nominal GDP",27.2132584436216,"Other"
+2020,"2019/20","gross_debt_pct_gdp","debt","percent of nominal GDP",32.1931393167021,"Covid"
+2021,"2020/21","gross_debt_pct_gdp","debt","percent of nominal GDP",29.373723720662,"Covid"
+2022,"2021/22","gross_debt_pct_gdp","debt","percent of nominal GDP",32.5229259970143,"Covid"
+2023,"2022/23","gross_debt_pct_gdp","debt","percent of nominal GDP",33.8084662460599,"Covid"
+2024,"2023/24","gross_debt_pct_gdp","debt","percent of nominal GDP",41.8832042081712,"Other"
+2025,"2024/25","gross_debt_pct_gdp","debt","percent of nominal GDP",46.7063973419123,"Other"
+2026,"2025/26","gross_debt_pct_gdp","debt","percent of nominal GDP",49.7869070993755,"Other"
+1972,"1971/72","finance_costs_pct_gdp","interest","percent of nominal GDP",2.40343347639485,NA
+1973,"1972/73","finance_costs_pct_gdp","interest","percent of nominal GDP",2.30816831683168,NA
+1974,"1973/74","finance_costs_pct_gdp","interest","percent of nominal GDP",2.15682085247303,NA
+1975,"1974/75","finance_costs_pct_gdp","interest","percent of nominal GDP",2.17387043026561,NA
+1976,"1975/76","finance_costs_pct_gdp","interest","percent of nominal GDP",2.37093690248566,NA
+1977,"1976/77","finance_costs_pct_gdp","interest","percent of nominal GDP",2.65745777268823,NA
+1978,"1977/78","finance_costs_pct_gdp","interest","percent of nominal GDP",3.00823386736452,NA
+1979,"1978/79","finance_costs_pct_gdp","interest","percent of nominal GDP",3.34531162268389,NA
+1980,"1979/80","finance_costs_pct_gdp","interest","percent of nominal GDP",3.73016645575781,NA
+1981,"1980/81","finance_costs_pct_gdp","interest","percent of nominal GDP",3.7389528097382,NA
+1982,"1981/82","finance_costs_pct_gdp","interest","percent of nominal GDP",4.17183409122227,NA
+1983,"1982/83","finance_costs_pct_gdp","interest","percent of nominal GDP",4.46538622629091,NA
+1984,"1983/84","finance_costs_pct_gdp","interest","percent of nominal GDP",5.4811693018012,NA
+1985,"1984/85","finance_costs_pct_gdp","interest","percent of nominal GDP",6.06618691411798,NA
+1986,"1985/86","finance_costs_pct_gdp","interest","percent of nominal GDP",6.84720883986962,NA
+1987,"1986/87","finance_costs_pct_gdp","interest","percent of nominal GDP",7.06072161924318,NA
+1988,"1987/88","finance_costs_pct_gdp","interest","percent of nominal GDP",7.62794052204337,NA
+1989,"1988/89","finance_costs_pct_gdp","interest","percent of nominal GDP",6.36070169477127,NA
+1990,"1989/90","finance_costs_pct_gdp","interest","percent of nominal GDP",6.28759648655843,NA
+1991,"1990/91","finance_costs_pct_gdp","interest","percent of nominal GDP",6.08749456943878,NA
+1992,"1991/92","finance_costs_pct_gdp","interest","percent of nominal GDP",5.39103530757631,NA
+1993,"1992/93","finance_costs_pct_gdp","interest","percent of nominal GDP",4.91310539515306,NA
+1994,"1993/94","finance_costs_pct_gdp","interest","percent of nominal GDP",4.4030640118097,NA
+1995,"1994/95","finance_costs_pct_gdp","interest","percent of nominal GDP",4.08827274013297,NA
+1996,"1995/96","finance_costs_pct_gdp","interest","percent of nominal GDP",3.79530173827484,NA
+1997,"1996/97","finance_costs_pct_gdp","interest","percent of nominal GDP",2.88428578424171,NA
+1998,"1997/98","finance_costs_pct_gdp","interest","percent of nominal GDP",2.54770392115748,NA
+1999,"1998/99","finance_costs_pct_gdp","interest","percent of nominal GDP",2.1876964028245,NA
+2000,"1999/00","finance_costs_pct_gdp","interest","percent of nominal GDP",1.92300983743808,NA
+2001,"2000/01","finance_costs_pct_gdp","interest","percent of nominal GDP",1.88529486371707,"Other"
+2002,"2001/02","finance_costs_pct_gdp","interest","percent of nominal GDP",1.62994543761495,"Other"
+2003,"2002/03","finance_costs_pct_gdp","interest","percent of nominal GDP",1.72041756575494,"Other"
+2004,"2003/04","finance_costs_pct_gdp","interest","percent of nominal GDP",1.52610713922678,"Other"
+2005,"2004/05","finance_costs_pct_gdp","interest","percent of nominal GDP",1.45022735534397,"Other"
+2006,"2005/06","finance_costs_pct_gdp","interest","percent of nominal GDP",1.43254105786712,"Other"
+2007,"2006/07","finance_costs_pct_gdp","interest","percent of nominal GDP",1.32769343906235,"Other"
+2008,"2007/08","finance_costs_pct_gdp","interest","percent of nominal GDP",1.30208333333333,"Other"
+2009,"2008/09","finance_costs_pct_gdp","interest","percent of nominal GDP",1.27924919816513,"GFC and earthquakes"
+2010,"2009/10","finance_costs_pct_gdp","interest","percent of nominal GDP",1.1709922271654,"GFC and earthquakes"
+2011,"2010/11","finance_costs_pct_gdp","interest","percent of nominal GDP",1.4875046696779,"GFC and earthquakes"
+2012,"2011/12","finance_costs_pct_gdp","interest","percent of nominal GDP",1.63155864735377,"GFC and earthquakes"
+2013,"2012/13","finance_costs_pct_gdp","interest","percent of nominal GDP",1.65113170273242,"GFC and earthquakes"
+2014,"2013/14","finance_costs_pct_gdp","interest","percent of nominal GDP",1.52660166661044,"Other"
+2015,"2014/15","finance_costs_pct_gdp","interest","percent of nominal GDP",1.53859919551964,"Other"
+2016,"2015/16","finance_costs_pct_gdp","interest","percent of nominal GDP",1.38657685459482,"Other"
+2017,"2016/17","finance_costs_pct_gdp","interest","percent of nominal GDP",1.28152593693906,"Other"
+2018,"2017/18","finance_costs_pct_gdp","interest","percent of nominal GDP",1.18306161596,"Other"
+2019,"2018/19","finance_costs_pct_gdp","interest","percent of nominal GDP",1.18940587710225,"Other"
+2020,"2019/20","finance_costs_pct_gdp","interest","percent of nominal GDP",1.01625760304248,"Covid"
+2021,"2020/21","finance_costs_pct_gdp","interest","percent of nominal GDP",0.558722686529773,"Covid"
+2022,"2021/22","finance_costs_pct_gdp","interest","percent of nominal GDP",0.788533993908274,"Covid"
+2023,"2022/23","finance_costs_pct_gdp","interest","percent of nominal GDP",1.63553612421012,"Covid"
+2024,"2023/24","finance_costs_pct_gdp","interest","percent of nominal GDP",2.1286015209397,"Other"
+2025,"2024/25","finance_costs_pct_gdp","interest","percent of nominal GDP",2.03208874967611,"Other"
+2026,"2025/26","finance_costs_pct_gdp","interest","percent of nominal GDP",1.98251915866063,"Other"
+1994,"1993/94","primary_balance_pct_gdp","balance","percent of nominal GDP",3.80211784124327,NA
+1995,"1994/95","primary_balance_pct_gdp","balance","percent of nominal GDP",7.06769535458176,NA
+1996,"1995/96","primary_balance_pct_gdp","balance","percent of nominal GDP",6.79628566743195,NA
+1997,"1996/97","primary_balance_pct_gdp","balance","percent of nominal GDP",4.64815630968121,NA
+1998,"1997/98","primary_balance_pct_gdp","balance","percent of nominal GDP",4.78278274461961,NA
+1999,"1998/99","primary_balance_pct_gdp","balance","percent of nominal GDP",2.30600022181966,NA
+2000,"1999/00","primary_balance_pct_gdp","balance","percent of nominal GDP",2.44067885299658,NA
+2001,"2000/01","primary_balance_pct_gdp","balance","percent of nominal GDP",3.04849070035758,"Other"
+2002,"2001/02","primary_balance_pct_gdp","balance","percent of nominal GDP",3.53171409002409,"Other"
+2003,"2002/03","primary_balance_pct_gdp","balance","percent of nominal GDP",4.90311934303377,"Other"
+2004,"2003/04","primary_balance_pct_gdp","balance","percent of nominal GDP",5.30282766916275,"Other"
+2005,"2004/05","primary_balance_pct_gdp","balance","percent of nominal GDP",5.96212180251653,"Other"
+2006,"2005/06","primary_balance_pct_gdp","balance","percent of nominal GDP",5.74416457223935,"Other"
+2007,"2006/07","primary_balance_pct_gdp","balance","percent of nominal GDP",4.66830466830467,"Other"
+2008,"2007/08","primary_balance_pct_gdp","balance","percent of nominal GDP",4.28575965447154,"Other"
+2009,"2008/09","primary_balance_pct_gdp","balance","percent of nominal GDP",-0.771025453319781,"GFC and earthquakes"
+2010,"2009/10","primary_balance_pct_gdp","balance","percent of nominal GDP",-2.02884157402434,"GFC and earthquakes"
+2011,"2010/11","primary_balance_pct_gdp","balance","percent of nominal GDP",-7.43752334838951,"GFC and earthquakes"
+2012,"2011/12","primary_balance_pct_gdp","balance","percent of nominal GDP",-2.66226131890907,"GFC and earthquakes"
+2013,"2012/13","primary_balance_pct_gdp","balance","percent of nominal GDP",-0.36271061168065,"GFC and earthquakes"
+2014,"2013/14","primary_balance_pct_gdp","balance","percent of nominal GDP",0.34496137107385,"Other"
+2015,"2014/15","primary_balance_pct_gdp","balance","percent of nominal GDP",1.70697880613162,"Other"
+2016,"2015/16","primary_balance_pct_gdp","balance","percent of nominal GDP",2.09376967374889,"Other"
+2017,"2016/17","primary_balance_pct_gdp","balance","percent of nominal GDP",2.75705763965695,"Other"
+2018,"2017/18","primary_balance_pct_gdp","balance","percent of nominal GDP",3.05525577744774,"Other"
+2019,"2018/19","primary_balance_pct_gdp","balance","percent of nominal GDP",3.58336314098536,"Other"
+2020,"2019/20","primary_balance_pct_gdp","balance","percent of nominal GDP",-6.24268030072158,"Covid"
+2021,"2020/21","primary_balance_pct_gdp","balance","percent of nominal GDP",-0.769627391976882,"Covid"
+2022,"2021/22","primary_balance_pct_gdp","balance","percent of nominal GDP",-1.86114802237643,"Covid"
+2023,"2022/23","primary_balance_pct_gdp","balance","percent of nominal GDP",-0.716309549300123,"Covid"
+2024,"2023/24","primary_balance_pct_gdp","balance","percent of nominal GDP",-0.930891261142252,"Other"
+2025,"2024/25","primary_balance_pct_gdp","balance","percent of nominal GDP",-1.17197084175069,"Other"
+2026,"2025/26","primary_balance_pct_gdp","balance","percent of nominal GDP",-0.373870235507603,"Other"
+1973,"1972/73","effective_interest_rate","interest","percent a year",5.57581918201387,NA
+1974,"1973/74","effective_interest_rate","interest","percent a year",5.57919752404112,NA
+1975,"1974/75","effective_interest_rate","interest","percent a year",5.59098585868771,NA
+1976,"1975/76","effective_interest_rate","interest","percent a year",5.59153890300894,NA
+1977,"1976/77","effective_interest_rate","interest","percent a year",6.2682006567008,NA
+1978,"1977/78","effective_interest_rate","interest","percent a year",6.84382487475496,NA
+1979,"1978/79","effective_interest_rate","interest","percent a year",7.30894972183546,NA
+1980,"1979/80","effective_interest_rate","interest","percent a year",7.99753729279606,NA
+1981,"1980/81","effective_interest_rate","interest","percent a year",8.16718646845903,NA
+1982,"1981/82","effective_interest_rate","interest","percent a year",9.31592207242726,NA
+1983,"1982/83","effective_interest_rate","interest","percent a year",9.0148637140562,NA
+1984,"1983/84","effective_interest_rate","interest","percent a year",10.0557723797447,NA
+1985,"1984/85","effective_interest_rate","interest","percent a year",10.2248379052369,NA
+1986,"1985/86","effective_interest_rate","interest","percent a year",11.0874129646381,NA
+1987,"1986/87","effective_interest_rate","interest","percent a year",10.9887719505547,NA
+1988,"1987/88","effective_interest_rate","interest","percent a year",12.1925435369144,NA
+1989,"1988/89","effective_interest_rate","interest","percent a year",11.4038761756083,NA
+1990,"1989/90","effective_interest_rate","interest","percent a year",11.2397107103773,NA
+1991,"1990/91","effective_interest_rate","interest","percent a year",10.4755216238871,NA
+1992,"1991/92","effective_interest_rate","interest","percent a year",9.11028119507909,NA
+1993,"1992/93","effective_interest_rate","interest","percent a year",8.24355328124505,NA
+1994,"1993/94","effective_interest_rate","interest","percent a year",8.06755619921838,NA
+1995,"1994/95","effective_interest_rate","interest","percent a year",8.26090029586974,NA
+1996,"1995/96","effective_interest_rate","interest","percent a year",8.56875027912652,NA
+1997,"1996/97","effective_interest_rate","interest","percent a year",7.53804177083626,NA
+1998,"1997/98","effective_interest_rate","interest","percent a year",7.1555669648434,NA
+1999,"1998/99","effective_interest_rate","interest","percent a year",6.24685603613549,NA
+2000,"1999/00","effective_interest_rate","interest","percent a year",5.96854867187002,NA
+2001,"2000/01","effective_interest_rate","interest","percent a year",6.24611904956515,"Other"
+2002,"2001/02","effective_interest_rate","interest","percent a year",5.73639245374593,"Other"
+2003,"2002/03","effective_interest_rate","interest","percent a year",6.44212881456941,"Other"
+2004,"2003/04","effective_interest_rate","interest","percent a year",6.20090935289326,"Other"
+2005,"2004/05","effective_interest_rate","interest","percent a year",6.36127315091511,"Other"
+2006,"2005/06","effective_interest_rate","interest","percent a year",6.79151054263823,"Other"
+2007,"2006/07","effective_interest_rate","interest","percent a year",7.21612249697916,"Other"
+2008,"2007/08","effective_interest_rate","interest","percent a year",7.93075100343344,"Other"
+2009,"2008/09","effective_interest_rate","interest","percent a year",6.49934444652557,"GFC and earthquakes"
+2010,"2009/10","effective_interest_rate","interest","percent a year",4.76755340546897,"GFC and earthquakes"
+2011,"2010/11","effective_interest_rate","interest","percent a year",4.86624183603019,"GFC and earthquakes"
+2012,"2011/12","effective_interest_rate","interest","percent a year",4.61806583144257,"GFC and earthquakes"
+2013,"2012/13","effective_interest_rate","interest","percent a year",4.59208597948217,"GFC and earthquakes"
+2014,"2013/14","effective_interest_rate","interest","percent a year",4.52669751156684,"Other"
+2015,"2014/15","effective_interest_rate","interest","percent a year",4.50140111017902,"Other"
+2016,"2015/16","effective_interest_rate","interest","percent a year",4.1490179309229,"Other"
+2017,"2016/17","effective_interest_rate","interest","percent a year",4.06045878358582,"Other"
+2018,"2017/18","effective_interest_rate","interest","percent a year",3.99214584974371,"Other"
+2019,"2018/19","effective_interest_rate","interest","percent a year",4.2793706739632,"Other"
+2020,"2019/20","effective_interest_rate","interest","percent a year",3.45784281169325,"Covid"
+2021,"2020/21","effective_interest_rate","interest","percent a year",1.88879916491048,"Covid"
+2022,"2021/22","effective_interest_rate","interest","percent a year",2.6243829196715,"Covid"
+2023,"2022/23","effective_interest_rate","interest","percent a year",5.15743564982197,"Covid"
+2024,"2023/24","effective_interest_rate","interest","percent a year",5.73719747878943,"Other"
+2025,"2024/25","effective_interest_rate","interest","percent a year",4.66846128316836,"Other"
+2026,"2025/26","effective_interest_rate","interest","percent a year",4.20145847250056,"Other"
+2010,"2009/10","bond_yield_10y","interest","percent a year",5.8100790513834,"GFC and earthquakes"
+2011,"2010/11","bond_yield_10y","interest","percent a year",5.41351778656126,"GFC and earthquakes"
+2012,"2011/12","bond_yield_10y","interest","percent a year",4.14075697211155,"GFC and earthquakes"
+2013,"2012/13","bond_yield_10y","interest","percent a year",3.56032,"GFC and earthquakes"
+2014,"2013/14","bond_yield_10y","interest","percent a year",4.54378486055777,"Other"
+2015,"2014/15","bond_yield_10y","interest","percent a year",3.78665338645418,"Other"
+2016,"2015/16","bond_yield_10y","interest","percent a year",3.15611111111111,"Other"
+2017,"2016/17","bond_yield_10y","interest","percent a year",2.84318725099602,"Other"
+2018,"2017/18","bond_yield_10y","interest","percent a year",2.88008,"Other"
+2019,"2018/19","bond_yield_10y","interest","percent a year",2.31904,"Other"
+2020,"2019/20","bond_yield_10y","interest","percent a year",1.18865079365079,"Covid"
+2021,"2020/21","bond_yield_10y","interest","percent a year",1.15306772908367,"Covid"
+2022,"2021/22","bond_yield_10y","interest","percent a year",2.63008,"Covid"
+2023,"2022/23","bond_yield_10y","interest","percent a year",4.14632,"Covid"
+2024,"2023/24","bond_yield_10y","interest","percent a year",4.85302419354839,"Other"
+2025,"2024/25","bond_yield_10y","interest","percent a year",4.49912,"Other"
+2026,"2025/26","bond_yield_10y","interest","percent a year",4.45633466135458,"Other"
+2001,"2000/01","cum_deficit_gfc_earthquakes","cumulative","NZ dollars, millions",0,"Other"
+2002,"2001/02","cum_deficit_gfc_earthquakes","cumulative","NZ dollars, millions",0,"Other"
+2003,"2002/03","cum_deficit_gfc_earthquakes","cumulative","NZ dollars, millions",0,"Other"
+2004,"2003/04","cum_deficit_gfc_earthquakes","cumulative","NZ dollars, millions",0,"Other"
+2005,"2004/05","cum_deficit_gfc_earthquakes","cumulative","NZ dollars, millions",0,"Other"
+2006,"2005/06","cum_deficit_gfc_earthquakes","cumulative","NZ dollars, millions",0,"Other"
+2007,"2006/07","cum_deficit_gfc_earthquakes","cumulative","NZ dollars, millions",0,"Other"
+2008,"2007/08","cum_deficit_gfc_earthquakes","cumulative","NZ dollars, millions",0,"Other"
+2009,"2008/09","cum_deficit_gfc_earthquakes","cumulative","NZ dollars, millions",1464,"GFC and earthquakes"
+2010,"2009/10","cum_deficit_gfc_earthquakes","cumulative","NZ dollars, millions",5468,"GFC and earthquakes"
+2011,"2010/11","cum_deficit_gfc_earthquakes","cumulative","NZ dollars, millions",20798,"GFC and earthquakes"
+2012,"2011/12","cum_deficit_gfc_earthquakes","cumulative","NZ dollars, millions",26527,"GFC and earthquakes"
+2013,"2012/13","cum_deficit_gfc_earthquakes","cumulative","NZ dollars, millions",27322,"GFC and earthquakes"
+2014,"2013/14","cum_deficit_gfc_earthquakes","cumulative","NZ dollars, millions",27322,"Other"
+2015,"2014/15","cum_deficit_gfc_earthquakes","cumulative","NZ dollars, millions",27322,"Other"
+2016,"2015/16","cum_deficit_gfc_earthquakes","cumulative","NZ dollars, millions",27322,"Other"
+2017,"2016/17","cum_deficit_gfc_earthquakes","cumulative","NZ dollars, millions",27322,"Other"
+2018,"2017/18","cum_deficit_gfc_earthquakes","cumulative","NZ dollars, millions",27322,"Other"
+2019,"2018/19","cum_deficit_gfc_earthquakes","cumulative","NZ dollars, millions",27322,"Other"
+2020,"2019/20","cum_deficit_gfc_earthquakes","cumulative","NZ dollars, millions",27322,"Covid"
+2021,"2020/21","cum_deficit_gfc_earthquakes","cumulative","NZ dollars, millions",27322,"Covid"
+2022,"2021/22","cum_deficit_gfc_earthquakes","cumulative","NZ dollars, millions",27322,"Covid"
+2023,"2022/23","cum_deficit_gfc_earthquakes","cumulative","NZ dollars, millions",27322,"Covid"
+2024,"2023/24","cum_deficit_gfc_earthquakes","cumulative","NZ dollars, millions",27322,"Other"
+2025,"2024/25","cum_deficit_gfc_earthquakes","cumulative","NZ dollars, millions",27322,"Other"
+2026,"2025/26","cum_deficit_gfc_earthquakes","cumulative","NZ dollars, millions",27322,"Other"
+2001,"2000/01","cum_deficit_covid","cumulative","NZ dollars, millions",0,"Other"
+2002,"2001/02","cum_deficit_covid","cumulative","NZ dollars, millions",0,"Other"
+2003,"2002/03","cum_deficit_covid","cumulative","NZ dollars, millions",0,"Other"
+2004,"2003/04","cum_deficit_covid","cumulative","NZ dollars, millions",0,"Other"
+2005,"2004/05","cum_deficit_covid","cumulative","NZ dollars, millions",0,"Other"
+2006,"2005/06","cum_deficit_covid","cumulative","NZ dollars, millions",0,"Other"
+2007,"2006/07","cum_deficit_covid","cumulative","NZ dollars, millions",0,"Other"
+2008,"2007/08","cum_deficit_covid","cumulative","NZ dollars, millions",0,"Other"
+2009,"2008/09","cum_deficit_covid","cumulative","NZ dollars, millions",0,"GFC and earthquakes"
+2010,"2009/10","cum_deficit_covid","cumulative","NZ dollars, millions",0,"GFC and earthquakes"
+2011,"2010/11","cum_deficit_covid","cumulative","NZ dollars, millions",0,"GFC and earthquakes"
+2012,"2011/12","cum_deficit_covid","cumulative","NZ dollars, millions",0,"GFC and earthquakes"
+2013,"2012/13","cum_deficit_covid","cumulative","NZ dollars, millions",0,"GFC and earthquakes"
+2014,"2013/14","cum_deficit_covid","cumulative","NZ dollars, millions",0,"Other"
+2015,"2014/15","cum_deficit_covid","cumulative","NZ dollars, millions",0,"Other"
+2016,"2015/16","cum_deficit_covid","cumulative","NZ dollars, millions",0,"Other"
+2017,"2016/17","cum_deficit_covid","cumulative","NZ dollars, millions",0,"Other"
+2018,"2017/18","cum_deficit_covid","cumulative","NZ dollars, millions",0,"Other"
+2019,"2018/19","cum_deficit_covid","cumulative","NZ dollars, millions",0,"Other"
+2020,"2019/20","cum_deficit_covid","cumulative","NZ dollars, millions",19829,"Covid"
+2021,"2020/21","cum_deficit_covid","cumulative","NZ dollars, millions",22471,"Covid"
+2022,"2021/22","cum_deficit_covid","cumulative","NZ dollars, millions",29278,"Covid"
+2023,"2022/23","cum_deficit_covid","cumulative","NZ dollars, millions",32155,"Covid"
+2024,"2023/24","cum_deficit_covid","cumulative","NZ dollars, millions",32155,"Other"
+2025,"2024/25","cum_deficit_covid","cumulative","NZ dollars, millions",32155,"Other"
+2026,"2025/26","cum_deficit_covid","cumulative","NZ dollars, millions",32155,"Other"
+2001,"2000/01","cum_deficit_other","cumulative","NZ dollars, millions",-3725.53,"Other"
+2002,"2001/02","cum_deficit_other","cumulative","NZ dollars, millions",-8314.74524,"Other"
+2003,"2002/03","cum_deficit_other","cumulative","NZ dollars, millions",-15040.64823,"Other"
+2004,"2003/04","cum_deficit_other","cumulative","NZ dollars, millions",-22865.76588,"Other"
+2005,"2004/05","cum_deficit_other","cumulative","NZ dollars, millions",-32214.55173,"Other"
+2006,"2005/06","cum_deficit_other","cumulative","NZ dollars, millions",-41661.577110442,"Other"
+2007,"2006/07","cum_deficit_other","cumulative","NZ dollars, millions",-49850.577110442,"Other"
+2008,"2007/08","cum_deficit_other","cumulative","NZ dollars, millions",-57947.577110442,"Other"
+2009,"2008/09","cum_deficit_other","cumulative","NZ dollars, millions",-57947.577110442,"GFC and earthquakes"
+2010,"2009/10","cum_deficit_other","cumulative","NZ dollars, millions",-57947.577110442,"GFC and earthquakes"
+2011,"2010/11","cum_deficit_other","cumulative","NZ dollars, millions",-57947.577110442,"GFC and earthquakes"
+2012,"2011/12","cum_deficit_other","cumulative","NZ dollars, millions",-57947.577110442,"GFC and earthquakes"
+2013,"2012/13","cum_deficit_other","cumulative","NZ dollars, millions",-57947.577110442,"GFC and earthquakes"
+2014,"2013/14","cum_deficit_other","cumulative","NZ dollars, millions",-58765.577110442,"Other"
+2015,"2014/15","cum_deficit_other","cumulative","NZ dollars, millions",-62962.577110442,"Other"
+2016,"2015/16","cum_deficit_other","cumulative","NZ dollars, millions",-68383.577110442,"Other"
+2017,"2016/17","cum_deficit_other","cumulative","NZ dollars, millions",-75986.577110442,"Other"
+2018,"2017/18","cum_deficit_other","cumulative","NZ dollars, millions",-85017.577110442,"Other"
+2019,"2018/19","cum_deficit_other","cumulative","NZ dollars, millions",-96137.577110442,"Other"
+2020,"2019/20","cum_deficit_other","cumulative","NZ dollars, millions",-96137.577110442,"Covid"
+2021,"2020/21","cum_deficit_other","cumulative","NZ dollars, millions",-96137.577110442,"Covid"
+2022,"2021/22","cum_deficit_other","cumulative","NZ dollars, millions",-96137.577110442,"Covid"
+2023,"2022/23","cum_deficit_other","cumulative","NZ dollars, millions",-96137.577110442,"Covid"
+2024,"2023/24","cum_deficit_other","cumulative","NZ dollars, millions",-92226.577110442,"Other"
+2025,"2024/25","cum_deficit_other","cumulative","NZ dollars, millions",-87115.577110442,"Other"
+2026,"2025/26","cum_deficit_other","cumulative","NZ dollars, millions",-85407.577110442,"Other"
+2001,"2000/01","cum_interest","cumulative","NZ dollars, millions",2304,"Other"
+2002,"2001/02","cum_interest","cumulative","NZ dollars, millions",4422,"Other"
+2003,"2002/03","cum_interest","cumulative","NZ dollars, millions",6782,"Other"
+2004,"2003/04","cum_interest","cumulative","NZ dollars, millions",9034,"Other"
+2005,"2004/05","cum_interest","cumulative","NZ dollars, millions",11308,"Other"
+2006,"2005/06","cum_interest","cumulative","NZ dollars, millions",13664,"Other"
+2007,"2006/07","cum_interest","cumulative","NZ dollars, millions",15993,"Other"
+2008,"2007/08","cum_interest","cumulative","NZ dollars, millions",18453,"Other"
+2009,"2008/09","cum_interest","cumulative","NZ dollars, millions",20882,"GFC and earthquakes"
+2010,"2009/10","cum_interest","cumulative","NZ dollars, millions",23193,"GFC and earthquakes"
+2011,"2010/11","cum_interest","cumulative","NZ dollars, millions",26259,"GFC and earthquakes"
+2012,"2011/12","cum_interest","cumulative","NZ dollars, millions",29770,"GFC and earthquakes"
+2013,"2012/13","cum_interest","cumulative","NZ dollars, millions",33389,"GFC and earthquakes"
+2014,"2013/14","cum_interest","cumulative","NZ dollars, millions",37009,"Other"
+2015,"2014/15","cum_interest","cumulative","NZ dollars, millions",40792,"Other"
+2016,"2015/16","cum_interest","cumulative","NZ dollars, millions",44382,"Other"
+2017,"2016/17","cum_interest","cumulative","NZ dollars, millions",47916,"Other"
+2018,"2017/18","cum_interest","cumulative","NZ dollars, millions",51413,"Other"
+2019,"2018/19","cum_interest","cumulative","NZ dollars, millions",55104,"Other"
+2020,"2019/20","cum_interest","cumulative","NZ dollars, millions",58332,"Covid"
+2021,"2020/21","cum_interest","cumulative","NZ dollars, millions",60250,"Covid"
+2022,"2021/22","cum_interest","cumulative","NZ dollars, millions",63134,"Covid"
+2023,"2022/23","cum_interest","cumulative","NZ dollars, millions",69703,"Covid"
+2024,"2023/24","cum_interest","cumulative","NZ dollars, millions",78646,"Other"
+2025,"2024/25","cum_interest","cumulative","NZ dollars, millions",87508,"Other"
+2026,"2025/26","cum_interest","cumulative","NZ dollars, millions",96565,"Other"
+2001,"2000/01","cum_deficit_gfc_earthquakes_pct_gdp","cumulative","percent of that year's nominal GDP",0,"Other"
+2002,"2001/02","cum_deficit_gfc_earthquakes_pct_gdp","cumulative","percent of that year's nominal GDP",0,"Other"
+2003,"2002/03","cum_deficit_gfc_earthquakes_pct_gdp","cumulative","percent of that year's nominal GDP",0,"Other"
+2004,"2003/04","cum_deficit_gfc_earthquakes_pct_gdp","cumulative","percent of that year's nominal GDP",0,"Other"
+2005,"2004/05","cum_deficit_gfc_earthquakes_pct_gdp","cumulative","percent of that year's nominal GDP",0,"Other"
+2006,"2005/06","cum_deficit_gfc_earthquakes_pct_gdp","cumulative","percent of that year's nominal GDP",0,"Other"
+2007,"2006/07","cum_deficit_gfc_earthquakes_pct_gdp","cumulative","percent of that year's nominal GDP",0,"Other"
+2008,"2007/08","cum_deficit_gfc_earthquakes_pct_gdp","cumulative","percent of that year's nominal GDP",0,"Other"
+2009,"2008/09","cum_deficit_gfc_earthquakes_pct_gdp","cumulative","percent of that year's nominal GDP",0.771025453319781,"GFC and earthquakes"
+2010,"2009/10","cum_deficit_gfc_earthquakes_pct_gdp","cumulative","percent of that year's nominal GDP",2.77065577591536,"GFC and earthquakes"
+2011,"2010/11","cum_deficit_gfc_earthquakes_pct_gdp","cumulative","percent of that year's nominal GDP",10.0903855577172,"GFC and earthquakes"
+2012,"2011/12","cum_deficit_gfc_earthquakes_pct_gdp","cumulative","percent of that year's nominal GDP",12.3270738360449,"GFC and earthquakes"
+2013,"2012/13","cum_deficit_gfc_earthquakes_pct_gdp","cumulative","percent of that year's nominal GDP",12.4653828079732,"GFC and earthquakes"
+2014,"2013/14","cum_deficit_gfc_earthquakes_pct_gdp","cumulative","percent of that year's nominal GDP",11.5220471644007,"Other"
+2015,"2014/15","cum_deficit_gfc_earthquakes_pct_gdp","cumulative","percent of that year's nominal GDP",11.1122408723203,"Other"
+2016,"2015/16","cum_deficit_gfc_earthquakes_pct_gdp","cumulative","percent of that year's nominal GDP",10.5526609529916,"Other"
+2017,"2016/17","cum_deficit_gfc_earthquakes_pct_gdp","cumulative","percent of that year's nominal GDP",9.90771127590521,"Other"
+2018,"2017/18","cum_deficit_gfc_earthquakes_pct_gdp","cumulative","percent of that year's nominal GDP",9.24323976873294,"Other"
+2019,"2018/19","cum_deficit_gfc_earthquakes_pct_gdp","cumulative","percent of that year's nominal GDP",8.80437479658292,"Other"
+2020,"2019/20","cum_deficit_gfc_earthquakes_pct_gdp","cumulative","percent of that year's nominal GDP",8.60166983591281,"Covid"
+2021,"2020/21","cum_deficit_gfc_earthquakes_pct_gdp","cumulative","percent of that year's nominal GDP",7.95903088705237,"Covid"
+2022,"2021/22","cum_deficit_gfc_earthquakes_pct_gdp","cumulative","percent of that year's nominal GDP",7.47029326683837,"Covid"
+2023,"2022/23","cum_deficit_gfc_earthquakes_pct_gdp","cumulative","percent of that year's nominal GDP",6.8025754278686,"Covid"
+2024,"2023/24","cum_deficit_gfc_earthquakes_pct_gdp","cumulative","percent of that year's nominal GDP",6.50314779773168,"Other"
+2025,"2024/25","cum_deficit_gfc_earthquakes_pct_gdp","cumulative","percent of that year's nominal GDP",6.26503371909847,"Other"
+2026,"2025/26","cum_deficit_gfc_earthquakes_pct_gdp","cumulative","percent of that year's nominal GDP",5.9806104066386,"Other"
+2001,"2000/01","cum_deficit_covid_pct_gdp","cumulative","percent of that year's nominal GDP",0,"Other"
+2002,"2001/02","cum_deficit_covid_pct_gdp","cumulative","percent of that year's nominal GDP",0,"Other"
+2003,"2002/03","cum_deficit_covid_pct_gdp","cumulative","percent of that year's nominal GDP",0,"Other"
+2004,"2003/04","cum_deficit_covid_pct_gdp","cumulative","percent of that year's nominal GDP",0,"Other"
+2005,"2004/05","cum_deficit_covid_pct_gdp","cumulative","percent of that year's nominal GDP",0,"Other"
+2006,"2005/06","cum_deficit_covid_pct_gdp","cumulative","percent of that year's nominal GDP",0,"Other"
+2007,"2006/07","cum_deficit_covid_pct_gdp","cumulative","percent of that year's nominal GDP",0,"Other"
+2008,"2007/08","cum_deficit_covid_pct_gdp","cumulative","percent of that year's nominal GDP",0,"Other"
+2009,"2008/09","cum_deficit_covid_pct_gdp","cumulative","percent of that year's nominal GDP",0,"GFC and earthquakes"
+2010,"2009/10","cum_deficit_covid_pct_gdp","cumulative","percent of that year's nominal GDP",0,"GFC and earthquakes"
+2011,"2010/11","cum_deficit_covid_pct_gdp","cumulative","percent of that year's nominal GDP",0,"GFC and earthquakes"
+2012,"2011/12","cum_deficit_covid_pct_gdp","cumulative","percent of that year's nominal GDP",0,"GFC and earthquakes"
+2013,"2012/13","cum_deficit_covid_pct_gdp","cumulative","percent of that year's nominal GDP",0,"GFC and earthquakes"
+2014,"2013/14","cum_deficit_covid_pct_gdp","cumulative","percent of that year's nominal GDP",0,"Other"
+2015,"2014/15","cum_deficit_covid_pct_gdp","cumulative","percent of that year's nominal GDP",0,"Other"
+2016,"2015/16","cum_deficit_covid_pct_gdp","cumulative","percent of that year's nominal GDP",0,"Other"
+2017,"2016/17","cum_deficit_covid_pct_gdp","cumulative","percent of that year's nominal GDP",0,"Other"
+2018,"2017/18","cum_deficit_covid_pct_gdp","cumulative","percent of that year's nominal GDP",0,"Other"
+2019,"2018/19","cum_deficit_covid_pct_gdp","cumulative","percent of that year's nominal GDP",0,"Other"
+2020,"2019/20","cum_deficit_covid_pct_gdp","cumulative","percent of that year's nominal GDP",6.24268030072158,"Covid"
+2021,"2020/21","cum_deficit_covid_pct_gdp","cumulative","percent of that year's nominal GDP",6.54591109958839,"Covid"
+2022,"2021/22","cum_deficit_covid_pct_gdp","cumulative","percent of that year's nominal GDP",8.00509648878171,"Covid"
+2023,"2022/23","cum_deficit_covid_pct_gdp","cumulative","percent of that year's nominal GDP",8.00588583863241,"Covid"
+2024,"2023/24","cum_deficit_covid_pct_gdp","cumulative","percent of that year's nominal GDP",7.65349232984636,"Other"
+2025,"2024/25","cum_deficit_covid_pct_gdp","cumulative","percent of that year's nominal GDP",7.37325815231723,"Other"
+2026,"2025/26","cum_deficit_covid_pct_gdp","cumulative","percent of that year's nominal GDP",7.0385230812336,"Other"
+2001,"2000/01","cum_deficit_other_pct_gdp","cumulative","percent of that year's nominal GDP",-3.04849070035758,"Other"
+2002,"2001/02","cum_deficit_other_pct_gdp","cumulative","percent of that year's nominal GDP",-6.39876348860655,"Other"
+2003,"2002/03","cum_deficit_other_pct_gdp","cumulative","percent of that year's nominal GDP",-10.9644895827259,"Other"
+2004,"2003/04","cum_deficit_other_pct_gdp","cumulative","percent of that year's nominal GDP",-15.4953856808864,"Other"
+2005,"2004/05","cum_deficit_other_pct_gdp","cumulative","percent of that year's nominal GDP",-20.5446016530296,"Other"
+2006,"2005/06","cum_deficit_other_pct_gdp","cumulative","percent of that year's nominal GDP",-25.3318844423621,"Other"
+2007,"2006/07","cum_deficit_other_pct_gdp","cumulative","percent of that year's nominal GDP",-28.4183272490363,"Other"
+2008,"2007/08","cum_deficit_other_pct_gdp","cumulative","percent of that year's nominal GDP",-30.6717781961605,"Other"
+2009,"2008/09","cum_deficit_other_pct_gdp","cumulative","percent of that year's nominal GDP",-30.5184814961486,"GFC and earthquakes"
+2010,"2009/10","cum_deficit_other_pct_gdp","cumulative","percent of that year's nominal GDP",-29.3622511377738,"GFC and earthquakes"
+2011,"2010/11","cum_deficit_other_pct_gdp","cumulative","percent of that year's nominal GDP",-28.1139241840518,"GFC and earthquakes"
+2012,"2011/12","cum_deficit_other_pct_gdp","cumulative","percent of that year's nominal GDP",-26.9281887005813,"GFC and earthquakes"
+2013,"2012/13","cum_deficit_other_pct_gdp","cumulative","percent of that year's nominal GDP",-26.4379888542643,"GFC and earthquakes"
+2014,"2013/14","cum_deficit_other_pct_gdp","cumulative","percent of that year's nominal GDP",-24.7822176674378,"Other"
+2015,"2014/15","cum_deficit_other_pct_gdp","cumulative","percent of that year's nominal GDP",-25.6077638091381,"Other"
+2016,"2015/16","cum_deficit_other_pct_gdp","cumulative","percent of that year's nominal GDP",-26.4120014639942,"Other"
+2017,"2016/17","cum_deficit_other_pct_gdp","cumulative","percent of that year's nominal GDP",-27.554830058362,"Other"
+2018,"2017/18","cum_deficit_other_pct_gdp","cumulative","percent of that year's nominal GDP",-28.7620909812077,"Other"
+2019,"2018/19","cum_deficit_other_pct_gdp","cumulative","percent of that year's nominal GDP",-30.9798426511867,"Other"
+2020,"2019/20","cum_deficit_other_pct_gdp","cumulative","percent of that year's nominal GDP",-30.2665872603993,"Covid"
+2021,"2020/21","cum_deficit_other_pct_gdp","cumulative","percent of that year's nominal GDP",-28.005341689056,"Covid"
+2022,"2021/22","cum_deficit_other_pct_gdp","cumulative","percent of that year's nominal GDP",-26.2856267834818,"Covid"
+2023,"2022/23","cum_deficit_other_pct_gdp","cumulative","percent of that year's nominal GDP",-23.9361364375344,"Covid"
+2024,"2023/24","cum_deficit_other_pct_gdp","cumulative","percent of that year's nominal GDP",-21.9516529473722,"Other"
+2025,"2024/25","cum_deficit_other_pct_gdp","cumulative","percent of that year's nominal GDP",-19.975917870421,"Other"
+2026,"2025/26","cum_deficit_other_pct_gdp","cumulative","percent of that year's nominal GDP",-18.6951703562147,"Other"
+2001,"2000/01","cum_interest_pct_gdp","cumulative","percent of that year's nominal GDP",1.88529486371707,"Other"
+2002,"2001/02","cum_interest_pct_gdp","cumulative","percent of that year's nominal GDP",3.40303055955304,"Other"
+2003,"2002/03","cum_interest_pct_gdp","cumulative","percent of that year's nominal GDP",4.94401353006357,"Other"
+2004,"2003/04","cum_interest_pct_gdp","cumulative","percent of that year's nominal GDP",6.12204791109003,"Other"
+2005,"2004/05","cum_interest_pct_gdp","cumulative","percent of that year's nominal GDP",7.21159671689955,"Other"
+2006,"2005/06","cum_interest_pct_gdp","cumulative","percent of that year's nominal GDP",8.30825170403069,"Other"
+2007,"2006/07","cum_interest_pct_gdp","cumulative","percent of that year's nominal GDP",9.11713231898847,"Other"
+2008,"2007/08","cum_interest_pct_gdp","cumulative","percent of that year's nominal GDP",9.76721290650407,"Other"
+2009,"2008/09","cum_interest_pct_gdp","cumulative","percent of that year's nominal GDP",10.9976458444151,"GFC and earthquakes"
+2010,"2009/10","cum_interest_pct_gdp","cumulative","percent of that year's nominal GDP",11.7519786779087,"GFC and earthquakes"
+2011,"2010/11","cum_interest_pct_gdp","cumulative","percent of that year's nominal GDP",12.7398516376621,"GFC and earthquakes"
+2012,"2011/12","cum_interest_pct_gdp","cumulative","percent of that year's nominal GDP",13.8340931164118,"GFC and earthquakes"
+2013,"2012/13","cum_interest_pct_gdp","cumulative","percent of that year's nominal GDP",15.2333894508242,"GFC and earthquakes"
+2014,"2013/14","cum_interest_pct_gdp","cumulative","percent of that year's nominal GDP",15.6071826186701,"Other"
+2015,"2014/15","cum_interest_pct_gdp","cumulative","percent of that year's nominal GDP",16.5906789277391,"Other"
+2016,"2015/16","cum_interest_pct_gdp","cumulative","percent of that year's nominal GDP",17.1417977606204,"Other"
+2017,"2016/17","cum_interest_pct_gdp","cumulative","percent of that year's nominal GDP",17.3756640617917,"Other"
+2018,"2017/18","cum_interest_pct_gdp","cumulative","percent of that year's nominal GDP",17.3934077384476,"Other"
+2019,"2018/19","cum_interest_pct_gdp","cumulative","percent of that year's nominal GDP",17.7569822410843,"Other"
+2020,"2019/20","cum_interest_pct_gdp","cumulative","percent of that year's nominal GDP",18.3644171315594,"Covid"
+2021,"2020/21","cum_interest_pct_gdp","cumulative","percent of that year's nominal GDP",17.551116717111,"Covid"
+2022,"2021/22","cum_interest_pct_gdp","cumulative","percent of that year's nominal GDP",17.2618949970198,"Covid"
+2023,"2022/23","cum_interest_pct_gdp","cumulative","percent of that year's nominal GDP",17.3545097375274,"Covid"
+2024,"2023/24","cum_interest_pct_gdp","cumulative","percent of that year's nominal GDP",18.7192212027087,"Other"
+2025,"2024/25","cum_interest_pct_gdp","cumulative","percent of that year's nominal GDP",20.0659018626334,"Other"
+2026,"2025/26","cum_interest_pct_gdp","cumulative","percent of that year's nominal GDP",21.1374586017516,"Other"

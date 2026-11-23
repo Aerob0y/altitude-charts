@@ -1,0 +1,158 @@
+{
+  "years": [2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026, 2027, 2028, 2029, 2030, 2031, 2032, 2033, 2034, 2035, 2036, 2037, 2038, 2039, 2040, 2041, 2042, 2043, 2044, 2045, 2046, 2047, 2048, 2049, 2050, 2051, 2052, 2053, 2054, 2055, 2056, 2057, 2058, 2059, 2060, 2061, 2062, 2063, 2064, 2065, 2066, 2067, 2068, 2069, 2070, 2071, 2072, 2073, 2074, 2075, 2076, 2077, 2078, 2079, 2080],
+  "year_labels": ["1999/00", "2000/01", "2001/02", "2002/03", "2003/04", "2004/05", "2005/06", "2006/07", "2007/08", "2008/09", "2009/10", "2010/11", "2011/12", "2012/13", "2013/14", "2014/15", "2015/16", "2016/17", "2017/18", "2018/19", "2019/20", "2020/21", "2021/22", "2022/23", "2023/24", "2024/25", "2025/26", "2026/27", "2027/28", "2028/29", "2029/30", "2030/31", "2031/32", "2032/33", "2033/34", "2034/35", "2035/36", "2036/37", "2037/38", "2038/39", "2039/40", "2040/41", "2041/42", "2042/43", "2043/44", "2044/45", "2045/46", "2046/47", "2047/48", "2048/49", "2049/50", "2050/51", "2051/52", "2052/53", "2053/54", "2054/55", "2055/56", "2056/57", "2057/58", "2058/59", "2059/60", "2060/61", "2061/62", "2062/63", "2063/64", "2064/65", "2065/66", "2066/67", "2067/68", "2068/69", "2069/70", "2070/71", "2071/72", "2072/73", "2073/74", "2074/75", "2075/76", "2076/77", "2077/78", "2078/79", "2079/80"],
+  "actual_last_year": 2026,
+  "projection_bridge_year": 2026,
+  "source_note": "Treasury's PREFU 2026 NZSF model. Fiscal years ending 30 June. Projection traces include the last actual year as a bridge point and then run as far as the model, to 2079/80.",
+  "sources": {
+    "super": {
+      "name": "The Treasury PREFU 2026 NZSF model",
+      "release_date": "2026-09-29",
+      "url": "https://www.treasury.govt.nz/publications/new-zealand-superannuation-fund-contribution-rate-model-prefu-2026",
+      "path": "Budget/E14/nzsf-model-prefu26.xlsx",
+      "md5": "202935c4c8664c397e5abb4c6a420f47"
+    },
+    "population": {
+      "name": "Stats NZ DPE403901",
+      "release_date": "2026-11-19",
+      "url": "https://www.stats.govt.nz/information-releases/national-population-estimates-at-30-june-2026/",
+      "path": "Budget/E14/DPE403901_20261119_111942_92.csv",
+      "md5": "58dc41c1411336e804669d079ba9d41e"
+    },
+    "projections": {
+      "name": "Stats NZ national projections 2024 base",
+      "release_date": "2025-06-04",
+      "url": "https://www.stats.govt.nz/information-releases/national-population-projections-2024base2078/",
+      "path": "Budget/E14/national-population-projections-2024base-2078.xlsx",
+      "md5": "ff4a990e8310fc4e3b84df7ae65c027a"
+    },
+    "life": {
+      "name": "Stats NZ period life tables 2022-2024",
+      "release_date": "2025-07-30",
+      "url": "https://www.stats.govt.nz/information-releases/national-and-subnational-period-life-tables-2022-2024/",
+      "path": "Budget/E14/new-zealand-period-life-tables-2022-2024.csv",
+      "md5": "028ee22d6a34bf51942ae7099c033b6a"
+    },
+    "hlfs": {
+      "name": "Stats NZ June 2026 HLFS",
+      "release_date": "2026-08-05",
+      "url": "https://www.stats.govt.nz/information-releases/labour-market-statistics-june-2026-quarter/",
+      "path": "Budget/E14/labour-market-statistics-june-2026-quarter.zip",
+      "md5": "9283a1354226374735fd5711e3f1dafc"
+    },
+    "earnings": {
+      "name": "Stats NZ INC_INC_001",
+      "release_date": "2026-08-13",
+      "url": "https://www.stats.govt.nz/information-releases/labour-market-statistics-income-june-2026-quarter/",
+      "path": "Budget/E14/STATSNZ,INC_INC_001,1.0,filtered,2026-11-19 09-40-12.xlsx",
+      "md5": "156cb1f240dc160f53fd8845eec11b92"
+    },
+    "rates": {
+      "name": "Inland Revenue historical tax rates",
+      "release_date": "2026",
+      "url": "https://www.ird.govt.nz/about-us/tax-statistics/revenue-refunds/income-distribution/individuals-taxable-income-distribution",
+      "path": "Budget/E14/Taxable income distribution of individuals 2026.xlsx",
+      "md5": "a516c01a2b185a664a8760c1c622c19d"
+    },
+    "history": {
+      "name": "The Treasury fiscal time series",
+      "release_date": "2026-11-11",
+      "url": "https://www.treasury.govt.nz/publications/information-release/data-fiscal-time-series-historical-fiscal-indicators",
+      "path": "app/www/publish/budget/history.json",
+      "md5": "b0dfc5355c49ff7f8f565934f7a54965"
+    },
+    "cpi": {
+      "name": "RBNZ HM1 CPI",
+      "release_date": {},
+      "latest_observation": "2026-09-30",
+      "path": "app/data/RBNZ/hm1.rds",
+      "md5": "801b674d0c8aecfc811a05632b762c5f"
+    },
+    "tax": {
+      "name": "The Treasury June 2026 tax outturn",
+      "release_date": "2026-10",
+      "url": "https://www.treasury.govt.nz/publications/tax-outturn-data/tax-outturn-data-june-2026",
+      "path": "app/data/Treasury/treasury_tax.rds",
+      "md5": "5294e6f3bd76bff4cc92a3a4832848e3"
+    },
+    "super_model": {
+      "name": "The Treasury PREFU 2026 NZSF model",
+      "release_date": "2026-09-29",
+      "url": "https://www.treasury.govt.nz/publications/new-zealand-superannuation-fund-contribution-rate-model-prefu-2026",
+      "path": "Budget/E14/nzsf-model-prefu26.xlsx",
+      "md5": "202935c4c8664c397e5abb4c6a420f47",
+      "sheets": {
+        "nzs_data": {
+          "range": "NZS data!H5:CJ15",
+          "fiscal_years": "row 5 (labels), row 6 (end year)",
+          "nominal_gdp": "row 7",
+          "gross_nzs_expense": "row 9",
+          "gross_nzs_share_of_gdp": "row 10",
+          "average_nzs_recipients": "row 15"
+        }
+      }
+    }
+  },
+  "history_audit": {
+    "first_clean_annual_year": 2000,
+    "checked": ["MSD New Zealand Superannuation and Veteran's Pension, June 2025 workbook: only the last five years in the benefit-type time-series sheet.", "Treasury PREFU 2026 NZSF model: annual NZ Super data begins in 1999/00."],
+    "decision": "No clean annual spreadsheet history before 1999/00 was found; the long-run annual series therefore starts at 1999/00."
+  },
+  "checks": {
+    "actual_projection_bridge_percent_difference": [0, 0],
+    "maximum_actual_projection_bridge_percent_difference": 0,
+    "projected_last_year": 2080
+  },
+  "limitations": ["The Treasury model's annual recipient series starts in 1999/00.", "NZ Super cost per employed person is actual-only because the stacked E14i branch has no projected employed series.", "Real values use the frozen E14b 2025/26 CPI basis, described as 2026 NZ dollars in the charts."],
+  "series": [
+    {
+      "id": "super_recipients_actual",
+      "group": "super",
+      "unit": "people",
+      "values": [455761, 448613, 448194, 453574, 460542, 469169, 482303, 495443, 508489, 522008, 540217, 560571, 584907, 612339, 639870, 665108, 690642, 716929, 741270, 767005, 794899, 824803, 848312, 870162, 898739, 927929, 958530, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null],
+      "status": "actual"
+    },
+    {
+      "id": "super_recipients_projection",
+      "group": "super",
+      "unit": "people",
+      "values": [null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, 958530, 992447, 1025827, 1056806, 1085574, 1111976, 1138642, 1165491, 1192921, 1219309, 1247432, 1274000, 1297796, 1319031, 1337283, 1353355, 1369459, 1384441, 1401211, 1419008, 1437894, 1458177, 1480428, 1503621, 1528115, 1553784, 1582711, 1614559, 1647602, 1683735, 1720852, 1757218, 1791795, 1823622, 1854465, 1883287, 1910278, 1936328, 1960335, 1986533, 2011673, 2034972, 2058493, 2083442, 2108306, 2134049, 2163971, 2195861, 2226397, 2257451, 2287511, 2316343, 2344223, 2369870, 2394692],
+      "status": "projection"
+    },
+    {
+      "id": "super_gdp_share_actual",
+      "group": "super",
+      "unit": "percent of nominal GDP",
+      "values": [4.41863709283672, 4.31396290630037, 4.19421121893783, 4.11176539179104, 3.99067554838753, 3.87921688667815, 3.8999653417486, 3.88348407258294, 3.88984764586929, 4.07963291732738, 4.20059487314609, 4.28439035987909, 4.45440095185863, 4.67102050502699, 4.60545750723757, 4.71627483052985, 4.73945917543378, 4.73102132459892, 4.63601260275271, 4.6947842178906, 4.88273692489186, 4.82022697453591, 4.8627992028557, 4.85706535399563, 5.1261945834462, 5.33039434942802, 5.42267516594206, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null],
+      "status": "actual"
+    },
+    {
+      "id": "super_gdp_share_projection",
+      "group": "super",
+      "unit": "percent of nominal GDP",
+      "values": [null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, 5.42267516594206, 5.5152993320406, 5.58048161481455, 5.58019487289306, 5.60454722428057, 5.64738528533995, 5.71429377702885, 5.78231261922216, 5.85194828327811, 5.91829904826502, 5.99253152239982, 6.05870112513183, 6.11275651883085, 6.15600233884523, 6.1855120301993, 6.20567514589802, 6.22598765294851, 6.24171522132429, 6.26626329190251, 6.29598834757742, 6.33142276345357, 6.37367246931331, 6.42540219635079, 6.48229812825585, 6.54563230284142, 6.61455045792339, 6.69844408437103, 6.79537408401697, 6.89776134803676, 7.01334699278382, 7.13330414969065, 7.24988893368506, 7.35886274839571, 7.45597802569563, 7.54867757117788, 7.63226746250983, 7.70807286751783, 7.77927962322992, 7.84149306084494, 7.91217708553661, 7.97819571060893, 8.03652766612764, 8.0957255624714, 8.16059748111032, 8.2254623757463, 8.29434431096398, 8.37994283677085, 8.47400340949915, 8.56330325709416, 8.65506815166208, 8.74341734345225, 8.82745990095254, 8.90797810058357, 8.97989592595722, 9.04883854048359],
+      "status": "projection"
+    },
+    {
+      "id": "super_cost_per_employed_actual",
+      "group": "super",
+      "unit": "2026 NZ dollars per employed person",
+      "values": [null, 5545.7521057402, 5425.40334914266, 5374.16658200143, 5352.26570141759, 5224.50073251376, 5155.60771198918, 5279.62279157062, 5503.91849408952, 5701.8851852603, 6035.87593021009, 6123.09386465671, 6514.4027967586, 6869.03158829416, 6954.38333695605, 7130.38326790368, 7206.11632344291, 7337.44843074858, 7322.48066179281, 7559.23310597351, 7837.51917184075, 8124.27527477419, 8101.54479249116, 8029.44509331666, 8483.09785253042, 9056.3663602228, 9296.40493381468, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null],
+      "status": "actual"
+    },
+    {
+      "id": "gross_super_nominal",
+      "group": "super",
+      "unit": "NZ dollars, millions",
+      "values": [5068, 5273, 5450, 5642, 5889, 6083, 6414, 6810, 7348, 7744, 8290, 8830, 9584, 10235, 10913, 11591, 12267, 13043, 13699, 14562, 15521, 16569, 17764, 19517, 21574, 23191, 24721, 26480, 28321, 29706, 31237, 32888, 34726.2525199287, 36635.3309645997, 38630.3636159772, 40676.701600594, 42872.2027097892, 45107.5259588908, 47337.1903556615, 49565.2191006629, 51768.2151729106, 53972.6748224085, 56264.2212911264, 58597.2820919115, 61098.4011927092, 63742.8995360089, 66542.7711272655, 69518.6595120569, 72710.7797258441, 76080.9282094929, 79655.8838524613, 83438.9425295575, 87559.3471958122, 92018.7852301861, 96737.82233895, 101844.901064171, 107233.576285677, 112806.59728142, 118499.917863658, 124246.418004161, 130163.035819273, 136177.272372936, 142300.806945426, 148598.224746663, 154983.282413966, 161797.713832009, 168793.306069994, 175905.341916367, 183311.991548972, 191136.475006359, 199258.75456552, 207782.537981576, 217059.620418556, 226910.79230692, 237013.469365252, 247578.083164879, 258451.262660723, 269611.910230337, 281097.801381087, 292754.287856128, 304754.477562487],
+      "status": ["actual", "actual", "actual", "actual", "actual", "actual", "actual", "actual", "actual", "actual", "actual", "actual", "actual", "actual", "actual", "actual", "actual", "actual", "actual", "actual", "actual", "actual", "actual", "actual", "actual", "actual", "actual", "projection", "projection", "projection", "projection", "projection", "projection", "projection", "projection", "projection", "projection", "projection", "projection", "projection", "projection", "projection", "projection", "projection", "projection", "projection", "projection", "projection", "projection", "projection", "projection", "projection", "projection", "projection", "projection", "projection", "projection", "projection", "projection", "projection", "projection", "projection", "projection", "projection", "projection", "projection", "projection", "projection", "projection", "projection", "projection", "projection", "projection", "projection", "projection", "projection", "projection", "projection", "projection", "projection", "projection"]
+    },
+    {
+      "id": "nominal_gdp",
+      "group": "economy",
+      "unit": "NZ dollars, millions",
+      "values": [114696, 122231, 129941, 137216, 147569, 156810, 164463, 175358, 188902, 189821, 197353, 206097, 215158, 219117, 236958, 245766, 258827, 275691, 295491, 310174, 317875, 343739, 365304, 401827, 420858, 435071, 455882, 480119, 507501, 532347, 557351, 582358, 607708.561634096, 633575.757263845, 660128.246969699, 687303.924132028, 715427.237212433, 744508.187931275, 774400.063372972, 805152.700932217, 836926.917612714, 869730.908458602, 903699.532145406, 938800.954771516, 975037.248620924, 1012436.7457023, 1050992.38533502, 1090715.90745777, 1131614.45002056, 1173672.15614262, 1216931.84351164, 1261445.40071666, 1307159.48499306, 1354138.62566622, 1402452.44011644, 1452158.30856453, 1503280.58408007, 1555976.90272589, 1610302.0523041, 1666400.0024674, 1724315.74394246, 1784230.87295941, 1846126.90345843, 1910179.75884206, 1976451.18361256, 2044920.2802573, 2115682.69559423, 2188822.70085092, 2264305.89987801, 2342187.26568478, 2422462.65879298, 2505111.07559058, 2590227.93647359, 2677728.35744388, 2767780.86971171, 2860498.36727554, 2955952.48983821, 3054241.12095081, 3155573.55672745, 3260107.80380978, 3367885.01860262],
+      "status": ["actual", "actual", "actual", "actual", "actual", "actual", "actual", "actual", "actual", "actual", "actual", "actual", "actual", "actual", "actual", "actual", "actual", "actual", "actual", "actual", "actual", "actual", "actual", "actual", "actual", "actual", "actual", "projection", "projection", "projection", "projection", "projection", "projection", "projection", "projection", "projection", "projection", "projection", "projection", "projection", "projection", "projection", "projection", "projection", "projection", "projection", "projection", "projection", "projection", "projection", "projection", "projection", "projection", "projection", "projection", "projection", "projection", "projection", "projection", "projection", "projection", "projection", "projection", "projection", "projection", "projection", "projection", "projection", "projection", "projection", "projection", "projection", "projection", "projection", "projection", "projection", "projection", "projection", "projection", "projection", "projection"]
+    }
+  ]
+}

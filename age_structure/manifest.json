@@ -1,0 +1,24 @@
+{
+  "name": "age_structure",
+  "title": "New Zealand's population by age",
+  "source": "Stats NZ estimated resident population; national population projections, 2024 base, median; Household Labour Force Survey",
+  "note": "Population is people at 30 June. Dependency is people under 15 and aged 65+ per 100 people aged 15-64. Employment is employed people per dependant, using June-quarter HLFS counts. Projections show only 2027, 2028, 2033, 2038, 2043 and 2048. Dashed lines join those years; projected employment is if employment rates stay at 2026 levels.",
+  "updated": "2026-11-23",
+  "views": [
+    {
+      "label": "Population by age",
+      "spec": "population-by-age.json"
+    },
+    {
+      "label": "Dependants per 100 working-age people",
+      "spec": "dependants-per-100-working-age-people.json"
+    },
+    {
+      "label": "Employed people per dependant",
+      "spec": "employed-people-per-dependant.json"
+    }
+  ],
+  "data": "data.csv",
+  "image": "age_structure.png",
+  "image_alt": "New Zealand's population by age, 1991 to 2048 People at 30 June. Sources: Stats NZ estimated resident population and national population projections, 2024 base, median. Shading marks projections; only published years are shown."
+}

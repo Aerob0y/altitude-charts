@@ -1,0 +1,32 @@
+{
+  "name": "welfare",
+  "title": "Welfare by type, excluding NZ Super",
+  "source": "welfare",
+  "note": "welfare",
+  "updated": null,
+  "views": [
+    {
+      "label": "People on main benefits, by type",
+      "spec": "people-on-main-benefits-by-type.json"
+    },
+    {
+      "label": "Share of people aged 18 to 64 on each benefit type",
+      "spec": "share-of-people-aged-18-to-64-on-each-benefit-type.json"
+    },
+    {
+      "label": "Health condition or disability: recipients by age group",
+      "spec": "health-condition-or-disability-recipients-by-age-group.json"
+    },
+    {
+      "label": "All main benefits: recipients by age group",
+      "spec": "all-main-benefits-recipients-by-age-group.json"
+    },
+    {
+      "label": "Welfare spending and people on main benefits",
+      "spec": "welfare-spending-and-people-on-main-benefits.json"
+    }
+  ],
+  "data": "data.csv",
+  "image": "welfare.png",
+  "image_alt": "People on main benefits, by type Number of people receiving a main benefit. Out of work is Jobseeker Support. Source: Ministry of Social Development (MSD), national benefit tables. People aged 18 to 64 at the end of June."
+}

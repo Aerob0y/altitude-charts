@@ -1,0 +1,5 @@
+{
+  "built": "dev/build_tax_sources.R",
+  "sources": ["Treasury monthly tax revenue (app/data/Treasury/treasury_tax.rds)", "Inland Revenue, Taxable income distribution of individuals 2026"],
+  "notes": ["Treasury shows individuals' income tax, company tax and GST separately. Excise, withholding taxes and everything else are the remainder of total tax.", "IRD groups rank individuals by taxable income. A band that straddles a cut-off is split pro rata by number of people.", "Income at the 99th percentile uses a Pareto curve for the open top band.", "IRD income years end 31 March and Treasury years end 30 June; both are plotted at 30 June of the year they end."]
+}

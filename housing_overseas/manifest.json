@@ -1,0 +1,24 @@
+{
+  "name": "housing_overseas",
+  "title": "Overseas buyers and home transfers",
+  "source": "Stats NZ",
+  "note": "Home transfers where no buyer was an NZ citizen or resident visa holder, as a share of transfers where buyer affiliation was known. Counts include buyers on temporary visas; corporate-only transfers are separate. Stats NZ discontinued this release after June 2024.",
+  "updated": "2026-11-23",
+  "views": [
+    {
+      "label": "Home transfers to overseas buyers",
+      "spec": "home-transfers-to-overseas-buyers.json"
+    },
+    {
+      "label": "Where overseas buyers bought",
+      "spec": "where-overseas-buyers-bought.json"
+    },
+    {
+      "label": "Before and after",
+      "spec": "before-and-after.json"
+    }
+  ],
+  "data": "data.csv",
+  "image": "housing_overseas.png",
+  "image_alt": "Home transfers to overseas buyers Percent of home transfers where buyer affiliation was known, quarterly. Source: Stats NZ."
+}

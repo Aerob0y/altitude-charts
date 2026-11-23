@@ -1,0 +1,55 @@
+{
+  "years": [2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026],
+  "files_used": ["msd-national-benefit-tables-june-2015.xls", "msd-national-benefit-tables-june-2015.xls", "msd-national-benefit-tables-june-2015.xls", "msd-national-benefit-tables-june-2016.xlsx", "msd-national-benefit-tables-june-2017.xlsx", "msd-national-benefit-tables-june-2018.xlsx", "msd-national-benefit-tables-june-2019.xlsx", "msd-national-benefit-tables-june-2020.xlsx", "msd-national-benefit-tables-june-2021.xlsx", "msd-national-benefit-tables-june-2022.xlsx", "msd-national-benefit-tables-june-2023.xlsx", "msd-national-benefit-tables-june-2024.xlsx", "msd-national-benefit-tables-june-2025.xlsx", "msd-national-benefit-tables-june-2026.xlsx"],
+  "sources": [
+    {
+      "path": "Budget/E14/welfare/msd-national-benefit-tables-june-2015.xls",
+      "md5": "5bc7769eebac33adb473e668d9fe4e78"
+    },
+    {
+      "path": "Budget/E14/welfare/msd-national-benefit-tables-june-2016.xlsx",
+      "md5": "7c79b7498dca738bfceb414965dafd6a"
+    },
+    {
+      "path": "Budget/E14/welfare/msd-national-benefit-tables-june-2017.xlsx",
+      "md5": "65e57dbad0d74021e57c347ecf037098"
+    },
+    {
+      "path": "Budget/E14/welfare/msd-national-benefit-tables-june-2018.xlsx",
+      "md5": "78fb14cdb2f6ac644f566c900fb00d3a"
+    },
+    {
+      "path": "Budget/E14/welfare/msd-national-benefit-tables-june-2019.xlsx",
+      "md5": "1e16be3797d05e89b38924f506d7e0fc"
+    },
+    {
+      "path": "Budget/E14/welfare/msd-national-benefit-tables-june-2020.xlsx",
+      "md5": "91e7a6b0ace02a46de82bf1f83db10af"
+    },
+    {
+      "path": "Budget/E14/welfare/msd-national-benefit-tables-june-2021.xlsx",
+      "md5": "503089992329d8f2b3c52d6da0f0607c"
+    },
+    {
+      "path": "Budget/E14/welfare/msd-national-benefit-tables-june-2022.xlsx",
+      "md5": "6fd05591e9c91e7030e895e8e6a6fef8"
+    },
+    {
+      "path": "Budget/E14/welfare/msd-national-benefit-tables-june-2023.xlsx",
+      "md5": "e20be39a9892869d6b61f01ac18f9996"
+    },
+    {
+      "path": "Budget/E14/welfare/msd-national-benefit-tables-june-2024.xlsx",
+      "md5": "627c5f20df324852cf8ee3266deb55dc"
+    },
+    {
+      "path": "Budget/E14/welfare/msd-national-benefit-tables-june-2025.xlsx",
+      "md5": "1806ce14d650c38ad2908a98929975c4"
+    },
+    {
+      "path": "Budget/E14/welfare/msd-national-benefit-tables-june-2026.xlsx",
+      "md5": "5b762a858da5ebb3d6821f989781343b"
+    }
+  ],
+  "notes": ["Working-age main benefit recipients aged 18 to 64, MSD national benefit tables, at the end of June.", "Out of work is Jobseeker Support, health condition or disability is Supported Living Payment, sole parents is Sole Parent Support; other main benefits is the rest of all main benefits.", "Share of people uses the Stats NZ estimated resident population aged 18 to 64 in the June quarter.", "Welfare spending is Treasury's welfare and GSF excluding NZ Super, in 2025/26 dollars; it covers more than main benefits (for example Working for Families and housing support)."]
+}

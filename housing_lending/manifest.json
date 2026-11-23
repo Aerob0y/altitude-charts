@@ -1,0 +1,28 @@
+{
+  "name": "housing_lending",
+  "title": "Who is borrowing",
+  "source": "Reserve Bank of New Zealand mortgage lending and debt-to-income data",
+  "note": "Monthly new lending by buyer, three-month rolling totals and shares; two-year advertised mortgage rate. High debt-to-income means more than six times income by value of commitments, excluding unknown income. Investor DTI restrictions began above seven times income in July 2024. Shading marks the interest deductibility phase-out; dotted rules mark LVR and DTI changes. These dates overlap with rate changes, so the charts do not isolate policy effects.",
+  "updated": "2026-11-23",
+  "views": [
+    {
+      "label": "New mortgage lending by buyer",
+      "spec": "new-mortgage-lending-by-buyer.json"
+    },
+    {
+      "label": "Investors' share of new lending",
+      "spec": "investors-share-of-new-lending.json"
+    },
+    {
+      "label": "First-home buyers' share",
+      "spec": "first-home-buyers-share.json"
+    },
+    {
+      "label": "Lending at high debt-to-income",
+      "spec": "lending-at-high-debt-to-income.json"
+    }
+  ],
+  "data": "data.csv",
+  "image": "housing_lending.png",
+  "image_alt": "New mortgage lending by buyer NZ$ billions, three-month rolling total, monthly. Source: Reserve Bank of New Zealand (RBNZ)."
+}

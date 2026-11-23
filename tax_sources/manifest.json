@@ -1,0 +1,32 @@
+{
+  "name": "tax_sources",
+  "title": "Where tax revenue comes from, and who pays income tax",
+  "source": "tax_sources",
+  "note": "tax_sources",
+  "updated": "2026-11-11",
+  "views": [
+    {
+      "label": "Where tax revenue comes from",
+      "spec": "where-tax-revenue-comes-from.json"
+    },
+    {
+      "label": "Share of taxable income by group",
+      "spec": "share-of-taxable-income-by-group.json"
+    },
+    {
+      "label": "Share of income tax paid by group",
+      "spec": "share-of-income-tax-paid-by-group.json"
+    },
+    {
+      "label": "Taxable income at the median, 90th and 99th percentile",
+      "spec": "taxable-income-at-the-median-90th-and-99th-percentile.json"
+    },
+    {
+      "label": "Average income tax rate by group",
+      "spec": "average-income-tax-rate-by-group.json"
+    }
+  ],
+  "data": "data.csv",
+  "image": "tax_sources.png",
+  "image_alt": "Where New Zealand's tax revenue comes from Percent of total tax revenue. Everything else is excise, withholding taxes and other tax. Source: Treasury, monthly tax revenue. June years."
+}

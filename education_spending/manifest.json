@@ -1,0 +1,28 @@
+{
+  "name": "education_spending",
+  "title": "Education spending per child and student numbers",
+  "source": "education_spending",
+  "note": "education_spending",
+  "updated": "2026-11-23",
+  "views": [
+    {
+      "label": "Education spending per child, after inflation",
+      "spec": "education-spending-per-child-after-inflation.json"
+    },
+    {
+      "label": "Where education money goes",
+      "spec": "where-education-money-goes.json"
+    },
+    {
+      "label": "Students by sector",
+      "spec": "students-by-sector.json"
+    },
+    {
+      "label": "Spending per student by sector",
+      "spec": "spending-per-student-by-sector.json"
+    }
+  ],
+  "data": "data.csv",
+  "image": "education_spending.png",
+  "image_alt": "Education spending per child, after inflation 2026 NZ dollars, June years. Education spending includes early childhood, schools, tertiary and departmental costs, so 'per child' is a simple ratio (total education spending divided by people aged 0-17), not the cost of a school place. Sources: Treasury, Stats NZ, Ministry of Education (Education Counts)."
+}

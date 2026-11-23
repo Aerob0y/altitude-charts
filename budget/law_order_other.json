@@ -1,0 +1,1621 @@
+{
+  "years": [1972, 1973, 1974, 1975, 1976, 1977, 1978, 1979, 1980, 1981, 1982, 1983, 1984, 1985, 1986, 1987, 1988, 1989, 1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026],
+  "data": [
+    {
+      "Date": "1972-06-30",
+      "year": 1972,
+      "law_and_order_gdp_share": 0.4607,
+      "law_and_order_real_per_person": null,
+      "country": null,
+      "homicide_rate": null,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "1973-06-30",
+      "year": 1973,
+      "law_and_order_gdp_share": 0.4926,
+      "law_and_order_real_per_person": null,
+      "country": null,
+      "homicide_rate": null,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "1974-06-30",
+      "year": 1974,
+      "law_and_order_gdp_share": 0.4946,
+      "law_and_order_real_per_person": null,
+      "country": null,
+      "homicide_rate": null,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "1975-06-30",
+      "year": 1975,
+      "law_and_order_gdp_share": 0.5979,
+      "law_and_order_real_per_person": null,
+      "country": null,
+      "homicide_rate": null,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "1976-06-30",
+      "year": 1976,
+      "law_and_order_gdp_share": 0.6762,
+      "law_and_order_real_per_person": null,
+      "country": null,
+      "homicide_rate": null,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "1977-06-30",
+      "year": 1977,
+      "law_and_order_gdp_share": 0.5697,
+      "law_and_order_real_per_person": null,
+      "country": null,
+      "homicide_rate": null,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "1978-06-30",
+      "year": 1978,
+      "law_and_order_gdp_share": 0.6862,
+      "law_and_order_real_per_person": null,
+      "country": null,
+      "homicide_rate": null,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "1979-06-30",
+      "year": 1979,
+      "law_and_order_gdp_share": 0.7821,
+      "law_and_order_real_per_person": null,
+      "country": null,
+      "homicide_rate": null,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "1980-06-30",
+      "year": 1980,
+      "law_and_order_gdp_share": 0.8016,
+      "law_and_order_real_per_person": null,
+      "country": null,
+      "homicide_rate": null,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "1981-06-30",
+      "year": 1981,
+      "law_and_order_gdp_share": 0.8704,
+      "law_and_order_real_per_person": null,
+      "country": null,
+      "homicide_rate": null,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "1982-06-30",
+      "year": 1982,
+      "law_and_order_gdp_share": 0.8733,
+      "law_and_order_real_per_person": null,
+      "country": null,
+      "homicide_rate": null,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "1983-06-30",
+      "year": 1983,
+      "law_and_order_gdp_share": 0.7967,
+      "law_and_order_real_per_person": null,
+      "country": null,
+      "homicide_rate": null,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "1984-06-30",
+      "year": 1984,
+      "law_and_order_gdp_share": 0.7283,
+      "law_and_order_real_per_person": null,
+      "country": null,
+      "homicide_rate": null,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "1985-06-30",
+      "year": 1985,
+      "law_and_order_gdp_share": 0.6915,
+      "law_and_order_real_per_person": null,
+      "country": null,
+      "homicide_rate": null,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "1986-06-30",
+      "year": 1986,
+      "law_and_order_gdp_share": 0.8018,
+      "law_and_order_real_per_person": null,
+      "country": null,
+      "homicide_rate": null,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "1987-06-30",
+      "year": 1987,
+      "law_and_order_gdp_share": 0.8983,
+      "law_and_order_real_per_person": null,
+      "country": null,
+      "homicide_rate": null,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "1988-06-30",
+      "year": 1988,
+      "law_and_order_gdp_share": 1.0456,
+      "law_and_order_real_per_person": null,
+      "country": null,
+      "homicide_rate": null,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "1989-06-30",
+      "year": 1989,
+      "law_and_order_gdp_share": 1.2229,
+      "law_and_order_real_per_person": null,
+      "country": null,
+      "homicide_rate": null,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "1990-06-30",
+      "year": 1990,
+      "law_and_order_gdp_share": 1.2759,
+      "law_and_order_real_per_person": null,
+      "country": null,
+      "homicide_rate": null,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "1991-06-30",
+      "year": 1991,
+      "law_and_order_gdp_share": 1.3216,
+      "law_and_order_real_per_person": null,
+      "country": null,
+      "homicide_rate": null,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "1992-06-30",
+      "year": 1992,
+      "law_and_order_gdp_share": 1.3472,
+      "law_and_order_real_per_person": null,
+      "country": null,
+      "homicide_rate": null,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "1993-06-30",
+      "year": 1993,
+      "law_and_order_gdp_share": 1.6149,
+      "law_and_order_real_per_person": null,
+      "country": null,
+      "homicide_rate": null,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "1994-06-30",
+      "year": 1994,
+      "law_and_order_gdp_share": 1.3309,
+      "law_and_order_real_per_person": null,
+      "country": null,
+      "homicide_rate": null,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "1995-06-30",
+      "year": 1995,
+      "law_and_order_gdp_share": 1.2797,
+      "law_and_order_real_per_person": null,
+      "country": null,
+      "homicide_rate": null,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "1996-06-30",
+      "year": 1996,
+      "law_and_order_gdp_share": 1.2525,
+      "law_and_order_real_per_person": null,
+      "country": null,
+      "homicide_rate": null,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "1997-06-30",
+      "year": 1997,
+      "law_and_order_gdp_share": 1.2399,
+      "law_and_order_real_per_person": null,
+      "country": null,
+      "homicide_rate": null,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "1998-06-30",
+      "year": 1998,
+      "law_and_order_gdp_share": 1.2667,
+      "law_and_order_real_per_person": null,
+      "country": null,
+      "homicide_rate": null,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "1999-06-30",
+      "year": 1999,
+      "law_and_order_gdp_share": 1.3697,
+      "law_and_order_real_per_person": null,
+      "country": null,
+      "homicide_rate": null,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "2000-06-30",
+      "year": 2000,
+      "law_and_order_gdp_share": 1.316,
+      "law_and_order_real_per_person": null,
+      "country": null,
+      "homicide_rate": null,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "2001-06-30",
+      "year": 2001,
+      "law_and_order_gdp_share": 1.261,
+      "law_and_order_real_per_person": 748.563,
+      "country": null,
+      "homicide_rate": null,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "2002-06-30",
+      "year": 2002,
+      "law_and_order_gdp_share": 1.3337,
+      "law_and_order_real_per_person": 807.9525,
+      "country": null,
+      "homicide_rate": null,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "2003-06-30",
+      "year": 2003,
+      "law_and_order_gdp_share": 1.2641,
+      "law_and_order_real_per_person": 774.7398,
+      "country": "Australia",
+      "homicide_rate": 1.5238,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "2003-06-30",
+      "year": 2003,
+      "law_and_order_gdp_share": 1.2641,
+      "law_and_order_real_per_person": 774.7398,
+      "country": "Canada",
+      "homicide_rate": 1.7244,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "2003-06-30",
+      "year": 2003,
+      "law_and_order_gdp_share": 1.2641,
+      "law_and_order_real_per_person": 774.7398,
+      "country": "Ireland",
+      "homicide_rate": 0.9266,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "2003-06-30",
+      "year": 2003,
+      "law_and_order_gdp_share": 1.2641,
+      "law_and_order_real_per_person": 774.7398,
+      "country": "New Zealand",
+      "homicide_rate": 1.0938,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "2003-06-30",
+      "year": 2003,
+      "law_and_order_gdp_share": 1.2641,
+      "law_and_order_real_per_person": 774.7398,
+      "country": "United Kingdom",
+      "homicide_rate": 1.4679,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "2004-06-30",
+      "year": 2004,
+      "law_and_order_gdp_share": 1.2489,
+      "law_and_order_real_per_person": 797.3327,
+      "country": "Australia",
+      "homicide_rate": 1.3119,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "2004-06-30",
+      "year": 2004,
+      "law_and_order_gdp_share": 1.2489,
+      "law_and_order_real_per_person": 797.3327,
+      "country": "Canada",
+      "homicide_rate": 1.9451,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "2004-06-30",
+      "year": 2004,
+      "law_and_order_gdp_share": 1.2489,
+      "law_and_order_real_per_person": 797.3327,
+      "country": "Ireland",
+      "homicide_rate": 0.7378,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "2004-06-30",
+      "year": 2004,
+      "law_and_order_gdp_share": 1.2489,
+      "law_and_order_real_per_person": 797.3327,
+      "country": "New Zealand",
+      "homicide_rate": 1.1019,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "2004-06-30",
+      "year": 2004,
+      "law_and_order_gdp_share": 1.2489,
+      "law_and_order_real_per_person": 797.3327,
+      "country": "United Kingdom",
+      "homicide_rate": 1.4637,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "2005-06-30",
+      "year": 2005,
+      "law_and_order_gdp_share": 1.2047,
+      "law_and_order_real_per_person": 786.9673,
+      "country": "Australia",
+      "homicide_rate": 1.2762,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "2005-06-30",
+      "year": 2005,
+      "law_and_order_gdp_share": 1.2047,
+      "law_and_order_real_per_person": 786.9673,
+      "country": "Canada",
+      "homicide_rate": 2.0468,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "2005-06-30",
+      "year": 2005,
+      "law_and_order_gdp_share": 1.2047,
+      "law_and_order_real_per_person": 786.9673,
+      "country": "Ireland",
+      "homicide_rate": 1.2514,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "2005-06-30",
+      "year": 2005,
+      "law_and_order_gdp_share": 1.2047,
+      "law_and_order_real_per_person": 786.9673,
+      "country": "New Zealand",
+      "homicide_rate": 1.4752,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "2005-06-30",
+      "year": 2005,
+      "law_and_order_gdp_share": 1.2047,
+      "law_and_order_real_per_person": 786.9673,
+      "country": "United Kingdom",
+      "homicide_rate": 1.3234,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "2006-06-30",
+      "year": 2006,
+      "law_and_order_gdp_share": 1.3049,
+      "law_and_order_real_per_person": 853.4968,
+      "country": "Australia",
+      "homicide_rate": 1.3647,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "2006-06-30",
+      "year": 2006,
+      "law_and_order_gdp_share": 1.3049,
+      "law_and_order_real_per_person": 853.4968,
+      "country": "Canada",
+      "homicide_rate": 1.856,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "2006-06-30",
+      "year": 2006,
+      "law_and_order_gdp_share": 1.3049,
+      "law_and_order_real_per_person": 853.4968,
+      "country": "Ireland",
+      "homicide_rate": 1.4524,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "2006-06-30",
+      "year": 2006,
+      "law_and_order_gdp_share": 1.3049,
+      "law_and_order_real_per_person": 853.4968,
+      "country": "New Zealand",
+      "homicide_rate": 1.1717,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "2006-06-30",
+      "year": 2006,
+      "law_and_order_gdp_share": 1.3049,
+      "law_and_order_real_per_person": 853.4968,
+      "country": "United Kingdom",
+      "homicide_rate": 1.3197,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "2006-06-30",
+      "year": 2006,
+      "law_and_order_gdp_share": 1.3049,
+      "law_and_order_real_per_person": 853.4968,
+      "country": "United States of America",
+      "homicide_rate": 5.7942,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "2007-06-30",
+      "year": 2007,
+      "law_and_order_gdp_share": 1.4856,
+      "law_and_order_real_per_person": 1000.0428,
+      "country": "Australia",
+      "homicide_rate": 1.2169,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "2007-06-30",
+      "year": 2007,
+      "law_and_order_gdp_share": 1.4856,
+      "law_and_order_real_per_person": 1000.0428,
+      "country": "Canada",
+      "homicide_rate": 1.8041,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "2007-06-30",
+      "year": 2007,
+      "law_and_order_gdp_share": 1.4856,
+      "law_and_order_real_per_person": 1000.0428,
+      "country": "Ireland",
+      "homicide_rate": 1.7753,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "2007-06-30",
+      "year": 2007,
+      "law_and_order_gdp_share": 1.4856,
+      "law_and_order_real_per_person": 1000.0428,
+      "country": "New Zealand",
+      "homicide_rate": 1.1366,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "2007-06-30",
+      "year": 2007,
+      "law_and_order_gdp_share": 1.4856,
+      "law_and_order_real_per_person": 1000.0428,
+      "country": "United Kingdom",
+      "homicide_rate": 1.3422,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "2007-06-30",
+      "year": 2007,
+      "law_and_order_gdp_share": 1.4856,
+      "law_and_order_real_per_person": 1000.0428,
+      "country": "United States of America",
+      "homicide_rate": 5.6745,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "2008-06-30",
+      "year": 2008,
+      "law_and_order_gdp_share": 1.4805,
+      "law_and_order_real_per_person": 1032.33,
+      "country": "Australia",
+      "homicide_rate": 1.2213,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "2008-06-30",
+      "year": 2008,
+      "law_and_order_gdp_share": 1.4805,
+      "law_and_order_real_per_person": 1032.33,
+      "country": "Canada",
+      "homicide_rate": 1.8356,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "2008-06-30",
+      "year": 2008,
+      "law_and_order_gdp_share": 1.4805,
+      "law_and_order_real_per_person": 1032.33,
+      "country": "Ireland",
+      "homicide_rate": 1.1369,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "2008-06-30",
+      "year": 2008,
+      "law_and_order_gdp_share": 1.4805,
+      "law_and_order_real_per_person": 1032.33,
+      "country": "New Zealand",
+      "homicide_rate": 1.1967,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "2008-06-30",
+      "year": 2008,
+      "law_and_order_gdp_share": 1.4805,
+      "law_and_order_real_per_person": 1032.33,
+      "country": "United Kingdom",
+      "homicide_rate": 1.1615,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "2008-06-30",
+      "year": 2008,
+      "law_and_order_gdp_share": 1.4805,
+      "law_and_order_real_per_person": 1032.33,
+      "country": "United States of America",
+      "homicide_rate": 5.3989,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "2009-06-30",
+      "year": 2009,
+      "law_and_order_gdp_share": 1.5758,
+      "law_and_order_real_per_person": 1058.44,
+      "country": "Australia",
+      "homicide_rate": 1.2074,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "2009-06-30",
+      "year": 2009,
+      "law_and_order_gdp_share": 1.5758,
+      "law_and_order_real_per_person": 1058.44,
+      "country": "Canada",
+      "homicide_rate": 1.8033,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "2009-06-30",
+      "year": 2009,
+      "law_and_order_gdp_share": 1.5758,
+      "law_and_order_real_per_person": 1058.44,
+      "country": "Ireland",
+      "homicide_rate": 1.169,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "2009-06-30",
+      "year": 2009,
+      "law_and_order_gdp_share": 1.5758,
+      "law_and_order_real_per_person": 1058.44,
+      "country": "New Zealand",
+      "homicide_rate": 1.5566,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "2009-06-30",
+      "year": 2009,
+      "law_and_order_gdp_share": 1.5758,
+      "law_and_order_real_per_person": 1058.44,
+      "country": "United Kingdom",
+      "homicide_rate": 1.0718,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "2009-06-30",
+      "year": 2009,
+      "law_and_order_gdp_share": 1.5758,
+      "law_and_order_real_per_person": 1058.44,
+      "country": "United States of America",
+      "homicide_rate": 4.9993,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "2010-06-30",
+      "year": 2010,
+      "law_and_order_gdp_share": 1.5723,
+      "law_and_order_real_per_person": 1065.8389,
+      "country": "Australia",
+      "homicide_rate": 1.0433,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "2010-06-30",
+      "year": 2010,
+      "law_and_order_gdp_share": 1.5723,
+      "law_and_order_real_per_person": 1065.8389,
+      "country": "Canada",
+      "homicide_rate": 1.6288,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "2010-06-30",
+      "year": 2010,
+      "law_and_order_gdp_share": 1.5723,
+      "law_and_order_real_per_person": 1065.8389,
+      "country": "Ireland",
+      "homicide_rate": 1.1844,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "2010-06-30",
+      "year": 2010,
+      "law_and_order_gdp_share": 1.5723,
+      "law_and_order_real_per_person": 1065.8389,
+      "country": "New Zealand",
+      "homicide_rate": 0.989,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "2010-06-30",
+      "year": 2010,
+      "law_and_order_gdp_share": 1.5723,
+      "law_and_order_real_per_person": 1065.8389,
+      "country": "United Kingdom",
+      "homicide_rate": 1.1366,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "2010-06-30",
+      "year": 2010,
+      "law_and_order_gdp_share": 1.5723,
+      "law_and_order_real_per_person": 1065.8389,
+      "country": "United States of America",
+      "homicide_rate": 4.7328,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "2011-06-30",
+      "year": 2011,
+      "law_and_order_gdp_share": 1.6069,
+      "law_and_order_real_per_person": 1087.6227,
+      "country": "Australia",
+      "homicide_rate": 1.1032,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "2011-06-30",
+      "year": 2011,
+      "law_and_order_gdp_share": 1.6069,
+      "law_and_order_real_per_person": 1087.6227,
+      "country": "Canada",
+      "homicide_rate": 1.7624,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "2011-06-30",
+      "year": 2011,
+      "law_and_order_gdp_share": 1.6069,
+      "law_and_order_real_per_person": 1087.6227,
+      "country": "Ireland",
+      "homicide_rate": 0.9171,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "2011-06-30",
+      "year": 2011,
+      "law_and_order_gdp_share": 1.6069,
+      "law_and_order_real_per_person": 1087.6227,
+      "country": "New Zealand",
+      "homicide_rate": 0.8899,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "2011-06-30",
+      "year": 2011,
+      "law_and_order_gdp_share": 1.6069,
+      "law_and_order_real_per_person": 1087.6227,
+      "country": "United Kingdom",
+      "homicide_rate": 0.9346,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "2011-06-30",
+      "year": 2011,
+      "law_and_order_gdp_share": 1.6069,
+      "law_and_order_real_per_person": 1087.6227,
+      "country": "United States of America",
+      "homicide_rate": 4.6675,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "2012-06-30",
+      "year": 2012,
+      "law_and_order_gdp_share": 1.5512,
+      "law_and_order_real_per_person": 1066.3249,
+      "country": "Australia",
+      "homicide_rate": 1.0633,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "2012-06-30",
+      "year": 2012,
+      "law_and_order_gdp_share": 1.5512,
+      "law_and_order_real_per_person": 1066.3249,
+      "country": "Canada",
+      "homicide_rate": 1.5721,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "2012-06-30",
+      "year": 2012,
+      "law_and_order_gdp_share": 1.5512,
+      "law_and_order_real_per_person": 1066.3249,
+      "country": "Ireland",
+      "homicide_rate": 1.1087,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "2012-06-30",
+      "year": 2012,
+      "law_and_order_gdp_share": 1.5512,
+      "law_and_order_real_per_person": 1066.3249,
+      "country": "New Zealand",
+      "homicide_rate": 0.9294,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "2012-06-30",
+      "year": 2012,
+      "law_and_order_gdp_share": 1.5512,
+      "law_and_order_real_per_person": 1066.3249,
+      "country": "United Kingdom",
+      "homicide_rate": 0.9599,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "2012-06-30",
+      "year": 2012,
+      "law_and_order_gdp_share": 1.5512,
+      "law_and_order_real_per_person": 1066.3249,
+      "country": "United States of America",
+      "homicide_rate": 4.6847,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "2013-06-30",
+      "year": 2013,
+      "law_and_order_gdp_share": 1.5485,
+      "law_and_order_real_per_person": 1067.198,
+      "country": "Australia",
+      "homicide_rate": 1.0544,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "2013-06-30",
+      "year": 2013,
+      "law_and_order_gdp_share": 1.5485,
+      "law_and_order_real_per_person": 1067.198,
+      "country": "Canada",
+      "homicide_rate": 1.4422,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "2013-06-30",
+      "year": 2013,
+      "law_and_order_gdp_share": 1.5485,
+      "law_and_order_real_per_person": 1067.198,
+      "country": "Ireland",
+      "homicide_rate": 1.0163,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "2013-06-30",
+      "year": 2013,
+      "law_and_order_gdp_share": 1.5485,
+      "law_and_order_real_per_person": 1067.198,
+      "country": "New Zealand",
+      "homicide_rate": 1.0328,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "2013-06-30",
+      "year": 2013,
+      "law_and_order_gdp_share": 1.5485,
+      "law_and_order_real_per_person": 1067.198,
+      "country": "United Kingdom",
+      "homicide_rate": 0.9131,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "2013-06-30",
+      "year": 2013,
+      "law_and_order_gdp_share": 1.5485,
+      "law_and_order_real_per_person": 1067.198,
+      "country": "United States of America",
+      "homicide_rate": 4.4731,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "2014-06-30",
+      "year": 2014,
+      "law_and_order_gdp_share": 1.4604,
+      "law_and_order_real_per_person": 1054.9642,
+      "country": "Australia",
+      "homicide_rate": 1.0299,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "2014-06-30",
+      "year": 2014,
+      "law_and_order_gdp_share": 1.4604,
+      "law_and_order_real_per_person": 1054.9642,
+      "country": "Canada",
+      "homicide_rate": 1.4733,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "2014-06-30",
+      "year": 2014,
+      "law_and_order_gdp_share": 1.4604,
+      "law_and_order_real_per_person": 1054.9642,
+      "country": "Ireland",
+      "homicide_rate": 1.009,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "2014-06-30",
+      "year": 2014,
+      "law_and_order_gdp_share": 1.4604,
+      "law_and_order_real_per_person": 1054.9642,
+      "country": "New Zealand",
+      "homicide_rate": 0.9507,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "2014-06-30",
+      "year": 2014,
+      "law_and_order_gdp_share": 1.4604,
+      "law_and_order_real_per_person": 1054.9642,
+      "country": "United Kingdom",
+      "homicide_rate": 0.8779,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "2014-06-30",
+      "year": 2014,
+      "law_and_order_gdp_share": 1.4604,
+      "law_and_order_real_per_person": 1054.9642,
+      "country": "United States of America",
+      "homicide_rate": 4.3836,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "2015-06-30",
+      "year": 2015,
+      "law_and_order_gdp_share": 1.4296,
+      "law_and_order_real_per_person": 1042.7803,
+      "country": "Australia",
+      "homicide_rate": 0.9855,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "2015-06-30",
+      "year": 2015,
+      "law_and_order_gdp_share": 1.4296,
+      "law_and_order_real_per_person": 1042.7803,
+      "country": "Canada",
+      "homicide_rate": 1.699,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "2015-06-30",
+      "year": 2015,
+      "law_and_order_gdp_share": 1.4296,
+      "law_and_order_real_per_person": 1042.7803,
+      "country": "Ireland",
+      "homicide_rate": 0.5742,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "2015-06-30",
+      "year": 2015,
+      "law_and_order_gdp_share": 1.4296,
+      "law_and_order_real_per_person": 1042.7803,
+      "country": "New Zealand",
+      "homicide_rate": 1.0403,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "2015-06-30",
+      "year": 2015,
+      "law_and_order_gdp_share": 1.4296,
+      "law_and_order_real_per_person": 1042.7803,
+      "country": "United Kingdom",
+      "homicide_rate": 0.9294,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "2015-06-30",
+      "year": 2015,
+      "law_and_order_gdp_share": 1.4296,
+      "law_and_order_real_per_person": 1042.7803,
+      "country": "United States of America",
+      "homicide_rate": 4.8702,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "2016-06-30",
+      "year": 2016,
+      "law_and_order_gdp_share": 1.409,
+      "law_and_order_real_per_person": 1054.692,
+      "country": "Australia",
+      "homicide_rate": 0.933,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "2016-06-30",
+      "year": 2016,
+      "law_and_order_gdp_share": 1.409,
+      "law_and_order_real_per_person": 1054.692,
+      "country": "Canada",
+      "homicide_rate": 1.6945,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "2016-06-30",
+      "year": 2016,
+      "law_and_order_gdp_share": 1.409,
+      "law_and_order_real_per_person": 1054.692,
+      "country": "Ireland",
+      "homicide_rate": 0.6942,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "2016-06-30",
+      "year": 2016,
+      "law_and_order_gdp_share": 1.409,
+      "law_and_order_real_per_person": 1054.692,
+      "country": "New Zealand",
+      "homicide_rate": 1.0605,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "2016-06-30",
+      "year": 2016,
+      "law_and_order_gdp_share": 1.409,
+      "law_and_order_real_per_person": 1054.692,
+      "country": "United Kingdom",
+      "homicide_rate": 1.1802,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "2016-06-30",
+      "year": 2016,
+      "law_and_order_gdp_share": 1.409,
+      "law_and_order_real_per_person": 1054.692,
+      "country": "United States of America",
+      "homicide_rate": 5.2898,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "2017-06-30",
+      "year": 2017,
+      "law_and_order_gdp_share": 1.4077,
+      "law_and_order_real_per_person": 1083.9409,
+      "country": "Australia",
+      "homicide_rate": 0.841,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "2017-06-30",
+      "year": 2017,
+      "law_and_order_gdp_share": 1.4077,
+      "law_and_order_real_per_person": 1083.9409,
+      "country": "Canada",
+      "homicide_rate": 1.8066,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "2017-06-30",
+      "year": 2017,
+      "law_and_order_gdp_share": 1.4077,
+      "law_and_order_real_per_person": 1083.9409,
+      "country": "Ireland",
+      "homicide_rate": 0.7692,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "2017-06-30",
+      "year": 2017,
+      "law_and_order_gdp_share": 1.4077,
+      "law_and_order_real_per_person": 1083.9409,
+      "country": "New Zealand",
+      "homicide_rate": 0.7272,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "2017-06-30",
+      "year": 2017,
+      "law_and_order_gdp_share": 1.4077,
+      "law_and_order_real_per_person": 1083.9409,
+      "country": "United Kingdom",
+      "homicide_rate": 1.1882,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "2017-06-30",
+      "year": 2017,
+      "law_and_order_gdp_share": 1.4077,
+      "law_and_order_real_per_person": 1083.9409,
+      "country": "United States of America",
+      "homicide_rate": 5.2058,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "2018-06-30",
+      "year": 2018,
+      "law_and_order_gdp_share": 1.4155,
+      "law_and_order_real_per_person": 1130.1865,
+      "country": "Australia",
+      "homicide_rate": 0.8798,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "2018-06-30",
+      "year": 2018,
+      "law_and_order_gdp_share": 1.4155,
+      "law_and_order_real_per_person": 1130.1865,
+      "country": "Canada",
+      "homicide_rate": 1.775,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "2018-06-30",
+      "year": 2018,
+      "law_and_order_gdp_share": 1.4155,
+      "law_and_order_real_per_person": 1130.1865,
+      "country": "Ireland",
+      "homicide_rate": 0.7388,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "2018-06-30",
+      "year": 2018,
+      "law_and_order_gdp_share": 1.4155,
+      "law_and_order_real_per_person": 1130.1865,
+      "country": "New Zealand",
+      "homicide_rate": 1.1223,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "2018-06-30",
+      "year": 2018,
+      "law_and_order_gdp_share": 1.4155,
+      "law_and_order_real_per_person": 1130.1865,
+      "country": "United Kingdom",
+      "homicide_rate": 1.0843,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "2018-06-30",
+      "year": 2018,
+      "law_and_order_gdp_share": 1.4155,
+      "law_and_order_real_per_person": 1130.1865,
+      "country": "United States of America",
+      "homicide_rate": 4.8869,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "2019-06-30",
+      "year": 2019,
+      "law_and_order_gdp_share": 1.4904,
+      "law_and_order_real_per_person": 1210.7957,
+      "country": "Australia",
+      "homicide_rate": 0.883,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "2019-06-30",
+      "year": 2019,
+      "law_and_order_gdp_share": 1.4904,
+      "law_and_order_real_per_person": 1210.7957,
+      "country": "Canada",
+      "homicide_rate": 1.8236,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "2019-06-30",
+      "year": 2019,
+      "law_and_order_gdp_share": 1.4904,
+      "law_and_order_real_per_person": 1210.7957,
+      "country": "Ireland",
+      "homicide_rate": 0.6284,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "2019-06-30",
+      "year": 2019,
+      "law_and_order_gdp_share": 1.4904,
+      "law_and_order_real_per_person": 1210.7957,
+      "country": "New Zealand",
+      "homicide_rate": 2.2848,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "2019-06-30",
+      "year": 2019,
+      "law_and_order_gdp_share": 1.4904,
+      "law_and_order_real_per_person": 1210.7957,
+      "country": "United Kingdom",
+      "homicide_rate": 1.1373,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "2019-06-30",
+      "year": 2019,
+      "law_and_order_gdp_share": 1.4904,
+      "law_and_order_real_per_person": 1210.7957,
+      "country": "United States of America",
+      "homicide_rate": 4.9347,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "2020-06-30",
+      "year": 2020,
+      "law_and_order_gdp_share": 1.5461,
+      "law_and_order_real_per_person": 1237.197,
+      "country": "Australia",
+      "homicide_rate": 0.8585,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "2020-06-30",
+      "year": 2020,
+      "law_and_order_gdp_share": 1.5461,
+      "law_and_order_real_per_person": 1237.197,
+      "country": "Canada",
+      "homicide_rate": 2.0041,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "2020-06-30",
+      "year": 2020,
+      "law_and_order_gdp_share": 1.5461,
+      "law_and_order_real_per_person": 1237.197,
+      "country": "Ireland",
+      "homicide_rate": 0.6422,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "2020-06-30",
+      "year": 2020,
+      "law_and_order_gdp_share": 1.5461,
+      "law_and_order_real_per_person": 1237.197,
+      "country": "New Zealand",
+      "homicide_rate": 1.0257,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "2020-06-30",
+      "year": 2020,
+      "law_and_order_gdp_share": 1.5461,
+      "law_and_order_real_per_person": 1237.197,
+      "country": "United Kingdom",
+      "homicide_rate": 0.9293,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "2020-06-30",
+      "year": 2020,
+      "law_and_order_gdp_share": 1.5461,
+      "law_and_order_real_per_person": 1237.197,
+      "country": "United States of America",
+      "homicide_rate": 6.3547,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "2021-06-30",
+      "year": 2021,
+      "law_and_order_gdp_share": 1.5154,
+      "law_and_order_real_per_person": 1282.5216,
+      "country": "Australia",
+      "homicide_rate": 0.7436,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "2021-06-30",
+      "year": 2021,
+      "law_and_order_gdp_share": 1.5154,
+      "law_and_order_real_per_person": 1282.5216,
+      "country": "Canada",
+      "homicide_rate": 2.083,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "2021-06-30",
+      "year": 2021,
+      "law_and_order_gdp_share": 1.5154,
+      "law_and_order_real_per_person": 1282.5216,
+      "country": "Ireland",
+      "homicide_rate": 0.4375,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "2021-06-30",
+      "year": 2021,
+      "law_and_order_gdp_share": 1.5154,
+      "law_and_order_real_per_person": 1282.5216,
+      "country": "New Zealand",
+      "homicide_rate": 1.1551,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "2021-06-30",
+      "year": 2021,
+      "law_and_order_gdp_share": 1.5154,
+      "law_and_order_real_per_person": 1282.5216,
+      "country": "United Kingdom",
+      "homicide_rate": 1.1276,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "2021-06-30",
+      "year": 2021,
+      "law_and_order_gdp_share": 1.5154,
+      "law_and_order_real_per_person": 1282.5216,
+      "country": "United States of America",
+      "homicide_rate": 6.7797,
+      "housing_and_community_real_per_person": null,
+      "heritage_culture_recreation_real_per_person": null
+    },
+    {
+      "Date": "2022-06-30",
+      "year": 2022,
+      "law_and_order_gdp_share": 1.4885,
+      "law_and_order_real_per_person": 1263.5181,
+      "country": "Australia",
+      "homicide_rate": 0.8397,
+      "housing_and_community_real_per_person": 471.8465,
+      "heritage_culture_recreation_real_per_person": 340.7136
+    },
+    {
+      "Date": "2022-06-30",
+      "year": 2022,
+      "law_and_order_gdp_share": 1.4885,
+      "law_and_order_real_per_person": 1263.5181,
+      "country": "Canada",
+      "homicide_rate": 2.2797,
+      "housing_and_community_real_per_person": 471.8465,
+      "heritage_culture_recreation_real_per_person": 340.7136
+    },
+    {
+      "Date": "2022-06-30",
+      "year": 2022,
+      "law_and_order_gdp_share": 1.4885,
+      "law_and_order_real_per_person": 1263.5181,
+      "country": "Ireland",
+      "homicide_rate": 0.8219,
+      "housing_and_community_real_per_person": 471.8465,
+      "heritage_culture_recreation_real_per_person": 340.7136
+    },
+    {
+      "Date": "2022-06-30",
+      "year": 2022,
+      "law_and_order_gdp_share": 1.4885,
+      "law_and_order_real_per_person": 1263.5181,
+      "country": "New Zealand",
+      "homicide_rate": 1.4615,
+      "housing_and_community_real_per_person": 471.8465,
+      "heritage_culture_recreation_real_per_person": 340.7136
+    },
+    {
+      "Date": "2022-06-30",
+      "year": 2022,
+      "law_and_order_gdp_share": 1.4885,
+      "law_and_order_real_per_person": 1263.5181,
+      "country": "United Kingdom",
+      "homicide_rate": 0.9749,
+      "housing_and_community_real_per_person": 471.8465,
+      "heritage_culture_recreation_real_per_person": 340.7136
+    },
+    {
+      "Date": "2022-06-30",
+      "year": 2022,
+      "law_and_order_gdp_share": 1.4885,
+      "law_and_order_real_per_person": 1263.5181,
+      "country": "United States of America",
+      "homicide_rate": 6.5127,
+      "housing_and_community_real_per_person": 471.8465,
+      "heritage_culture_recreation_real_per_person": 340.7136
+    },
+    {
+      "Date": "2023-06-30",
+      "year": 2023,
+      "law_and_order_gdp_share": 1.5349,
+      "law_and_order_real_per_person": 1309.5748,
+      "country": "Australia",
+      "homicide_rate": 0.8393,
+      "housing_and_community_real_per_person": 491.1171,
+      "heritage_culture_recreation_real_per_person": 326.4909
+    },
+    {
+      "Date": "2023-06-30",
+      "year": 2023,
+      "law_and_order_gdp_share": 1.5349,
+      "law_and_order_real_per_person": 1309.5748,
+      "country": "Canada",
+      "homicide_rate": 2.0255,
+      "housing_and_community_real_per_person": 491.1171,
+      "heritage_culture_recreation_real_per_person": 326.4909
+    },
+    {
+      "Date": "2023-06-30",
+      "year": 2023,
+      "law_and_order_gdp_share": 1.5349,
+      "law_and_order_real_per_person": 1309.5748,
+      "country": "Ireland",
+      "homicide_rate": 0.635,
+      "housing_and_community_real_per_person": 491.1171,
+      "heritage_culture_recreation_real_per_person": 326.4909
+    },
+    {
+      "Date": "2023-06-30",
+      "year": 2023,
+      "law_and_order_gdp_share": 1.5349,
+      "law_and_order_real_per_person": 1309.5748,
+      "country": "United Kingdom",
+      "homicide_rate": 0.9301,
+      "housing_and_community_real_per_person": 491.1171,
+      "heritage_culture_recreation_real_per_person": 326.4909
+    },
+    {
+      "Date": "2023-06-30",
+      "year": 2023,
+      "law_and_order_gdp_share": 1.5349,
+      "law_and_order_real_per_person": 1309.5748,
+      "country": "United States of America",
+      "homicide_rate": 5.7634,
+      "housing_and_community_real_per_person": 491.1171,
+      "heritage_culture_recreation_real_per_person": 326.4909
+    },
+    {
+      "Date": "2024-06-30",
+      "year": 2024,
+      "law_and_order_gdp_share": 1.5535,
+      "law_and_order_real_per_person": 1305.4349,
+      "country": "Australia",
+      "homicide_rate": 0.9434,
+      "housing_and_community_real_per_person": 502.4134,
+      "heritage_culture_recreation_real_per_person": 300.8081
+    },
+    {
+      "Date": "2024-06-30",
+      "year": 2024,
+      "law_and_order_gdp_share": 1.5535,
+      "law_and_order_real_per_person": 1305.4349,
+      "country": "Canada",
+      "homicide_rate": 1.9828,
+      "housing_and_community_real_per_person": 502.4134,
+      "heritage_culture_recreation_real_per_person": 300.8081
+    },
+    {
+      "Date": "2024-06-30",
+      "year": 2024,
+      "law_and_order_gdp_share": 1.5535,
+      "law_and_order_real_per_person": 1305.4349,
+      "country": "Ireland",
+      "homicide_rate": 0.7041,
+      "housing_and_community_real_per_person": 502.4134,
+      "heritage_culture_recreation_real_per_person": 300.8081
+    },
+    {
+      "Date": "2025-06-30",
+      "year": 2025,
+      "law_and_order_gdp_share": 1.5441,
+      "law_and_order_real_per_person": 1307.6879,
+      "country": null,
+      "homicide_rate": null,
+      "housing_and_community_real_per_person": 417.5125,
+      "heritage_culture_recreation_real_per_person": 282.9375
+    },
+    {
+      "Date": "2026-06-30",
+      "year": 2026,
+      "law_and_order_gdp_share": 1.5491,
+      "law_and_order_real_per_person": 1320.9766,
+      "country": null,
+      "homicide_rate": null,
+      "housing_and_community_real_per_person": 365.4758,
+      "heritage_culture_recreation_real_per_person": 268.6004
+    }
+  ],
+  "sources": {
+    "history": {
+      "path": "app/www/publish/budget/history.json",
+      "md5": "b0dfc5355c49ff7f8f565934f7a54965"
+    },
+    "demographics": {
+      "path": "app/www/publish/budget/demographics.json",
+      "md5": "b70cfb0013269bf968f36ad043926160"
+    },
+    "budget_prefu": {
+      "path": "app/www/publish/budget/data.json",
+      "md5": "468ad4697d2c1c0a6205dddff9b4cbe4",
+      "coverage": "2021/22 to 2025/26 actual years used"
+    },
+    "unodc": {
+      "path": "Budget/E14/crime/data_cts_intentional_homicide_2026-07.xlsx",
+      "md5": "c2375d1ab9677ad11d746fa92e394f6d",
+      "release": "8 July 2026",
+      "licence": "UNODC data portal terms",
+      "years": "all years in workbook",
+      "url": "https://data.unodc.org/datareport/hom-victim"
+    },
+    "nz_police": {
+      "path": "Budget/E14/crime/nz-police-homicide-victims-report-2023.pdf",
+      "md5": "1d93dba7478d1d7d2d0c749c00a57e88",
+      "release": "July 2025",
+      "licence": "New Zealand Police copyright",
+      "years": "1926-2023",
+      "url": "https://www.police.govt.nz/sites/default/files/publications/homicide-victims-report-2023.pdf"
+    }
+  },
+  "notes": {
+    "real_dollars": "Nominal Treasury spending converted with the June-year average CPI and population in demographics.json; base is 2025/26 (2026 NZ dollars).",
+    "other_functions": "The Treasury Fiscal Time Series workbook combines housing/community and heritage/culture/recreation. The separate series therefore cover only the five actual years in Treasury PREFU 2026: 2021/22 to 2025/26.",
+    "police_cross_check": "NZ Police's downloadable Homicide Victims Report 2023 was used as a cross-check. It reports annual NZ homicide victims and identifies the 2019 Christchurch mosque attacks as a spike; it is not the source of the international series."
+  }
+}

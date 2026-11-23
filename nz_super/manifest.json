@@ -1,6 +1,6 @@
 {
   "name": "nz_super",
-  "title": "NZ Super: more people, or bigger payments?",
+  "title": "Why NZ Super costs more: more people, or bigger payments?",
   "source": "nz_super",
   "note": "nz_super",
   "updated": "2026-11-11",
@@ -12,9 +12,21 @@
     {
       "label": "Recipients and life expectancy",
       "spec": "recipients-and-life-expectancy.json"
+    },
+    {
+      "label": "NZ Super recipients, actual and projected",
+      "spec": "nz-super-recipients-actual-and-projected.json"
+    },
+    {
+      "label": "NZ Super cost as a share of GDP, actual and projected",
+      "spec": "nz-super-cost-as-a-share-of-gdp-actual-and-projected.json"
+    },
+    {
+      "label": "NZ Super cost per employed person",
+      "spec": "nz-super-cost-per-employed-person.json"
     }
   ],
   "data": "data.csv",
   "image": "nz_super.png",
-  "image_alt": "NZ Super: more people, or bigger payments? Change since 2000/01, 2026 NZ dollars, millions. NZ Super is set with reference to the average wage, so payments rise faster than prices. Source: Treasury, MSD, Stats NZ."
+  "image_alt": "Why NZ Super costs more: more people, or bigger payments? Rise in yearly NZ Super spending since 2000/01, in 2026 dollars. Navy: more people on Super at 2000/01 payment levels. Teal: higher real payment per person."
 }

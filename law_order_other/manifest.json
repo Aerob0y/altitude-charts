@@ -1,0 +1,28 @@
+{
+  "name": "law_order_other",
+  "title": "law_order_other",
+  "source": "law_order_other",
+  "note": "law_order_other",
+  "updated": "2026-11-11",
+  "views": [
+    {
+      "label": "Law and order spending per person",
+      "spec": "law-and-order-spending-per-person.json"
+    },
+    {
+      "label": "Murder rate",
+      "spec": "murder-rate.json"
+    },
+    {
+      "label": "Spending and murder rate",
+      "spec": "spending-and-murder-rate.json"
+    },
+    {
+      "label": "Housing and heritage spending",
+      "spec": "housing-and-heritage-spending.json"
+    }
+  ],
+  "data": "data.csv",
+  "image": "law_order_other.png",
+  "image_alt": "Law and order spending per person, after inflation 2026 NZ dollars per person, June years. Sources: Treasury, Stats NZ."
+}

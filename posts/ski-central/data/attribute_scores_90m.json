@@ -1,0 +1,112 @@
+{
+  "source": "COPERNICUS DEM GLO-30 surface model, DLR and Airbus; public AWS Open Data bucket",
+  "attribution": ["Contains modified Copernicus data; COPERNICUS DEM GLO-30, DLR and Airbus, ESA licence", "Natural Earth 1:10m land mask", "Contains data from OpenStreetMap contributors, ODbL"],
+  "built_utc": "2026-11-23T16:11:09Z",
+  "crs": "EPSG:2193",
+  "pixel_size_m": 90,
+  "grid": {
+    "columns": 6877,
+    "rows": 7712,
+    "origin": "top-left"
+  },
+  "bounds_nztm_m": {
+    "west": 1092690,
+    "south": 4822470,
+    "east": 1711620,
+    "north": 5516550
+  },
+  "bounds_wgs84_degrees": {
+    "xmin": 166.3805,
+    "ymin": -46.742,
+    "xmax": 174.4612,
+    "ymax": -40.3473
+  },
+  "channels": {
+    "red": "height score x 25",
+    "green": "slope score x 25",
+    "blue": "aspect score x 25",
+    "missing": 255
+  },
+  "display_mask": "Land with height score at least 5; sea, missing DEM and other land are 255",
+  "scoring": {
+    "height_m": [
+      {
+        "value": 0,
+        "score": 0
+      },
+      {
+        "value": 1000,
+        "score": 0
+      },
+      {
+        "value": 1100,
+        "score": 1
+      },
+      {
+        "value": 1800,
+        "score": 10
+      },
+      {
+        "value": 2200,
+        "score": 10
+      },
+      {
+        "value": 3000,
+        "score": 0
+      },
+      {
+        "value": 9000,
+        "score": 0
+      }
+    ],
+    "slope_degrees": [
+      {
+        "value": 0,
+        "score": 1
+      },
+      {
+        "value": 10,
+        "score": 7
+      },
+      {
+        "value": 15,
+        "score": 10
+      },
+      {
+        "value": 30,
+        "score": 7
+      },
+      {
+        "value": 45,
+        "score": 0
+      },
+      {
+        "value": 90,
+        "score": 0
+      }
+    ],
+    "aspect_degrees_clockwise_from_north": [
+      {
+        "value": 0,
+        "score": 3
+      },
+      {
+        "value": 90,
+        "score": 6.5
+      },
+      {
+        "value": 180,
+        "score": 10
+      },
+      {
+        "value": 270,
+        "score": 6.5
+      },
+      {
+        "value": 360,
+        "score": 3
+      }
+    ]
+  },
+  "combination": "For selected attributes, multiply their 0-10 scores / 10^attribute_count * 100; no selected attributes = 100"
+}

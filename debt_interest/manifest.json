@@ -1,0 +1,24 @@
+{
+  "name": "debt_interest",
+  "title": "Government debt and interest",
+  "source": "debt_interest",
+  "note": "debt_interest",
+  "updated": "2026-11-11",
+  "views": [
+    {
+      "label": "Government debt and interest, 1972 to 2026",
+      "spec": "government-debt-and-interest-1972-to-2026.json"
+    },
+    {
+      "label": "Where the debt since 2000 came from",
+      "spec": "where-the-debt-since-2000-came-from.json"
+    },
+    {
+      "label": "Interest rate paid on debt versus the 10-year bond rate",
+      "spec": "interest-rate-paid-on-debt-versus-the-10-year-bond-rate.json"
+    }
+  ],
+  "data": "data.csv",
+  "image": "debt_interest.png",
+  "image_alt": "Government debt and interest, 1972 to 2026 Net core Crown debt and finance costs, percent of GDP (finance costs on the right axis). Treasury changed its net debt measure; the dashed line is the earlier definition, to 2022. Sources: Treasury Fiscal Time Series (June years from 1990, March years before), Reserve Bank of New Zealand."
+}

@@ -1,0 +1,436 @@
+{
+  "years": [2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026],
+  "year_labels": ["2000/01", "2001/02", "2002/03", "2003/04", "2004/05", "2005/06", "2006/07", "2007/08", "2008/09", "2009/10", "2010/11", "2011/12", "2012/13", "2013/14", "2014/15", "2015/16", "2016/17", "2017/18", "2018/19", "2019/20", "2020/21", "2021/22", "2022/23", "2023/24", "2024/25", "2025/26"],
+  "source_note": "Treasury, Stats NZ and Ministry of Education (Education Counts). June years. Dollar values use the mean of the four quarterly CPI levels in each June year, scaled to 2025/26. Rolls and counts at 1 July or in the calendar year that starts the June year.",
+  "sources": {
+    "population": {
+      "name": "Stats NZ DPE403901",
+      "release_date": "2026-11-19",
+      "licence": "CC BY 4.0",
+      "url": "https://www.stats.govt.nz/information-releases/national-population-estimates-at-30-june-2026/",
+      "years": "1991-2026 (June quarters)",
+      "path": "Budget/E14/DPE403901_20261119_111942_92.csv",
+      "md5": "58dc41c1411336e804669d079ba9d41e"
+    },
+    "schools": {
+      "name": "Ministry of Education, Education Counts: School rolls, time series for trend analysis",
+      "release_date": "2025-10 (page last updated)",
+      "licence": "CC BY 4.0",
+      "url": "https://www.educationcounts.govt.nz/statistics/school-rolls",
+      "years": "1996-2025 (1 July rolls)",
+      "path": "Budget/E14/education/school-rolls-time-series-1996-2025.xlsx",
+      "md5": "3806f3b06ca3b0e248ee261c7a1b8485"
+    },
+    "ece": {
+      "name": "Ministry of Education, Education Counts: Participation in ECE time series",
+      "release_date": "2026-03 (page updated)",
+      "licence": "CC BY 4.0",
+      "url": "https://www.educationcounts.govt.nz/statistics/participation",
+      "years": "2000-2025",
+      "path": "Budget/E14/education/ece-participation-time-series-2000-2025.xlsx",
+      "md5": "5669cae286ecdef50efce6688fbf7885"
+    },
+    "tertiary": {
+      "name": "Ministry of Education, Education Counts: Provider-based enrolments (table ENR.2)",
+      "release_date": "2026-03 (page updated)",
+      "licence": "CC BY 4.0",
+      "url": "https://www.educationcounts.govt.nz/statistics/tertiary-participation",
+      "years": "1965-2025 (domestic from 1994 or 2000)",
+      "path": "Budget/E14/education/tertiary-provider-based-enrolments-2025.xlsx",
+      "md5": "5108ff1570c40693faa228937c351222"
+    },
+    "efts": {
+      "name": "Ministry of Education, Education Counts: Provider-based EFTS (table EFT.1)",
+      "release_date": "2026-03 (page updated)",
+      "licence": "CC BY 4.0",
+      "url": "https://www.educationcounts.govt.nz/statistics/tertiary-participation",
+      "years": "1994-2025",
+      "path": "Budget/E14/education/tertiary-provider-based-efts-2025.xlsx",
+      "md5": "5204b77afbd308d5609251e8284f2723"
+    },
+    "demographics": {
+      "name": "E14b frozen dataset (Treasury, Stats NZ, RBNZ)",
+      "release_date": null,
+      "licence": "CC BY 4.0",
+      "path": "app/www/publish/budget/demographics.json",
+      "md5": "b70cfb0013269bf968f36ad043926160"
+    },
+    "budget": {
+      "name": "The Treasury PREFU 2026 expense tables via the Budget explorer",
+      "release_date": "29 September 2026",
+      "licence": "CC BY 4.0",
+      "url": "https://www.budget.govt.nz/budget/forecasts/prefu2026.htm",
+      "years": "2021/22 to 2025/26 actual",
+      "path": "app/www/publish/budget/data.json",
+      "md5": "468ad4697d2c1c0a6205dddff9b4cbe4"
+    }
+  },
+  "checks": {
+    "sector_sum_tolerance_nzd_m": 1,
+    "maximum_sector_difference_nzd_m": 0,
+    "maximum_total_difference_nzd_m": 0,
+    "coverage": [
+      {
+        "id": "education_real_spending",
+        "first_year": 2001,
+        "last_year": 2026,
+        "first_label": "2000/01",
+        "last_label": "2025/26"
+      },
+      {
+        "id": "population_0_17",
+        "first_year": 2001,
+        "last_year": 2026,
+        "first_label": "2000/01",
+        "last_label": "2025/26"
+      },
+      {
+        "id": "population_5_17",
+        "first_year": 2001,
+        "last_year": 2026,
+        "first_label": "2000/01",
+        "last_label": "2025/26"
+      },
+      {
+        "id": "school_roll",
+        "first_year": 2001,
+        "last_year": 2026,
+        "first_label": "2000/01",
+        "last_label": "2025/26"
+      },
+      {
+        "id": "ece_enrolments",
+        "first_year": 2001,
+        "last_year": 2026,
+        "first_label": "2000/01",
+        "last_label": "2025/26"
+      },
+      {
+        "id": "tertiary_domestic_students",
+        "first_year": 2001,
+        "last_year": 2026,
+        "first_label": "2000/01",
+        "last_label": "2025/26"
+      },
+      {
+        "id": "tertiary_domestic_efts",
+        "first_year": 2001,
+        "last_year": 2026,
+        "first_label": "2000/01",
+        "last_label": "2025/26"
+      },
+      {
+        "id": "education_real_per_person_0_17",
+        "first_year": 2001,
+        "last_year": 2026,
+        "first_label": "2000/01",
+        "last_label": "2025/26"
+      },
+      {
+        "id": "education_real_per_school_student",
+        "first_year": 2001,
+        "last_year": 2026,
+        "first_label": "2000/01",
+        "last_label": "2025/26"
+      },
+      {
+        "id": "sector_real_early_childhood",
+        "first_year": 2022,
+        "last_year": 2026,
+        "first_label": "2021/22",
+        "last_label": "2025/26"
+      },
+      {
+        "id": "sector_real_schools",
+        "first_year": 2022,
+        "last_year": 2026,
+        "first_label": "2021/22",
+        "last_label": "2025/26"
+      },
+      {
+        "id": "sector_real_tertiary",
+        "first_year": 2022,
+        "last_year": 2026,
+        "first_label": "2021/22",
+        "last_label": "2025/26"
+      },
+      {
+        "id": "sector_real_departmental",
+        "first_year": 2022,
+        "last_year": 2026,
+        "first_label": "2021/22",
+        "last_label": "2025/26"
+      },
+      {
+        "id": "sector_real_other",
+        "first_year": 2022,
+        "last_year": 2026,
+        "first_label": "2021/22",
+        "last_label": "2025/26"
+      },
+      {
+        "id": "sector_real_total",
+        "first_year": 2022,
+        "last_year": 2026,
+        "first_label": "2021/22",
+        "last_label": "2025/26"
+      },
+      {
+        "id": "real_per_school_student_primary_secondary",
+        "first_year": 2022,
+        "last_year": 2026,
+        "first_label": "2021/22",
+        "last_label": "2025/26"
+      },
+      {
+        "id": "real_per_early_childhood_enrolment",
+        "first_year": 2022,
+        "last_year": 2026,
+        "first_label": "2021/22",
+        "last_label": "2025/26"
+      },
+      {
+        "id": "real_per_domestic_tertiary_student",
+        "first_year": 2022,
+        "last_year": 2026,
+        "first_label": "2021/22",
+        "last_label": "2025/26"
+      }
+    ]
+  },
+  "limitations": ["Education spending includes early childhood, schools, tertiary and departmental costs, so per child figures are simple ratios, not the cost of a school place.", "Sector spending is available for 2021/22 to 2025/26 only; no earlier split was built.", "Early childhood counts are enrolments to 2013 and attendances from 2014 for services filing through the Ministry's ELI system.", "Domestic tertiary students are counted once in each calendar year and include private training establishments.", "School rolls include international fee-paying students."],
+  "government": [
+    {
+      "year": 2001,
+      "party": "Labour"
+    },
+    {
+      "year": 2002,
+      "party": "Labour"
+    },
+    {
+      "year": 2003,
+      "party": "Labour"
+    },
+    {
+      "year": 2004,
+      "party": "Labour"
+    },
+    {
+      "year": 2005,
+      "party": "Labour"
+    },
+    {
+      "year": 2006,
+      "party": "Labour"
+    },
+    {
+      "year": 2007,
+      "party": "Labour"
+    },
+    {
+      "year": 2008,
+      "party": "Labour"
+    },
+    {
+      "year": 2009,
+      "party": "National"
+    },
+    {
+      "year": 2010,
+      "party": "National"
+    },
+    {
+      "year": 2011,
+      "party": "National"
+    },
+    {
+      "year": 2012,
+      "party": "National"
+    },
+    {
+      "year": 2013,
+      "party": "National"
+    },
+    {
+      "year": 2014,
+      "party": "National"
+    },
+    {
+      "year": 2015,
+      "party": "National"
+    },
+    {
+      "year": 2016,
+      "party": "National"
+    },
+    {
+      "year": 2017,
+      "party": "National"
+    },
+    {
+      "year": 2018,
+      "party": "Labour"
+    },
+    {
+      "year": 2019,
+      "party": "Labour"
+    },
+    {
+      "year": 2020,
+      "party": "Labour"
+    },
+    {
+      "year": 2021,
+      "party": "Labour"
+    },
+    {
+      "year": 2022,
+      "party": "Labour"
+    },
+    {
+      "year": 2023,
+      "party": "Labour"
+    },
+    {
+      "year": 2024,
+      "party": "National-led"
+    },
+    {
+      "year": 2025,
+      "party": "National-led"
+    },
+    {
+      "year": 2026,
+      "party": "National-led"
+    }
+  ],
+  "series": [
+    {
+      "id": "education_real_spending",
+      "group": "spending",
+      "unit": "2025/26 NZ dollars millions",
+      "values": [11566.4141093474, 11915.8498105408, 12624.0754208754, 13413.0509596294, 13657.0802449243, 16499.662410464, 15023.8204428268, 15016.3412768461, 17435.3517516377, 17520.4295302013, 16771.9827586207, 16410.7973649539, 17465.0747516989, 16923.5839340886, 17611.406345957, 17933.2700841622, 17850.5191146881, 18041.4604904632, 18597.9527635744, 20857.1898613104, 20106.126202205, 21256.8775104833, 20327.7453493179, 21396.1021579885, 21589.8839907193, 21206],
+      "note": "Core Crown education expenses from Treasury, adjusted with the June-year average CPI."
+    },
+    {
+      "id": "population_0_17",
+      "group": "population",
+      "unit": "people",
+      "values": [1044420, 1055390, 1067400, 1075050, 1077830, 1081230, 1084770, 1087450, 1089620, 1096190, 1097940, 1096520, 1095200, 1097020, 1103170, 1113300, 1126320, 1134810, 1143950, 1156300, 1158840, 1158480, 1174970, 1190040, 1187400, 1179400],
+      "note": {}
+    },
+    {
+      "id": "population_5_17",
+      "group": "population",
+      "unit": "people",
+      "values": [763430, 774250, 785560, 790400, 793510, 795230, 791670, 786410, 782410, 781850, 780480, 780790, 783270, 788640, 797960, 808590, 820800, 829780, 838620, 851100, 854470, 855750, 872660, 889170, 890060, 887590],
+      "note": {}
+    },
+    {
+      "id": "school_roll",
+      "group": "students",
+      "unit": "students at 1 July",
+      "values": [729689, 733807, 747910, 761709, 764654, 762790, 760745, 759878, 758094, 760859, 764398, 762682, 759960, 762400, 767263, 776815, 787960, 800334, 808439, 816632, 826347, 826572, 815151, 831038, 850999, 856412],
+      "note": "All students on school rolls, including international fee-paying students. The roll at 1 July 2000 is matched to 2000/01."
+    },
+    {
+      "id": "ece_enrolments",
+      "group": "students",
+      "unit": "children",
+      "values": [153967, 152504, 156187, 160173, 163085, 164521, 165254, 171138, 176993, 180910, 188953, 194101, 196526, 200942, 200002, 198887, 201675, 202772, 200588, 198923, 190348, 194697, 181473, 192026, 194978, 193525],
+      "note": "Enrolments to 2013; from 2014 most services report attendance, so the count is not strictly comparable."
+    },
+    {
+      "id": "tertiary_domestic_students",
+      "group": "students",
+      "unit": "students in the calendar year",
+      "values": [314615, 342430, 379820, 407005, 432340, 451825, 444935, 441345, 418345, 422620, 417675, 381050, 372570, 368595, 362990, 357910, 353420, 343215, 335230, 328015, 328945, 358400, 343770, 346755, 347540, 335205],
+      "note": "Domestic students at public providers and private training establishments. The 2000 count is matched to 2000/01."
+    },
+    {
+      "id": "tertiary_domestic_efts",
+      "group": "students",
+      "unit": "equivalent full-time students",
+      "values": [190530, 203490, 224120, 239255, 242925, 242505, 235115, 237260, 234960, 250455, 254245, 245310, 245565, 244660, 239625, 233335, 230670, 222970, 219910, 215565, 212660, 233250, 218330, 213210, 218285, 220300],
+      "note": {}
+    },
+    {
+      "id": "education_real_per_person_0_17",
+      "group": "per_head",
+      "unit": "2025/26 NZ dollars per person aged 0-17",
+      "values": [11074.4854649924, 11290.4706416972, 11826.9396860365, 12476.6763961019, 12670.9038020136, 15260.0856528805, 13849.7750148205, 13808.7647954813, 16001.3139917014, 15983.0225875088, 15275.8645815078, 14966.2544823203, 15946.9272751086, 15426.8690945367, 15964.3630138211, 16108.2099022386, 15848.5324904895, 15898.2212797413, 16257.6622785737, 18037.8706748339, 17350.2176333273, 18348.9378413812, 17300.650526667, 17979.3134331522, 18182.486096277, 17980.3289808377],
+      "note": {}
+    },
+    {
+      "id": "education_real_per_school_student",
+      "group": "per_head",
+      "unit": "2025/26 NZ dollars per school student",
+      "values": [15851.1559162155, 16238.3975766663, 16879.1370898576, 17609.1538364774, 17860.4705460565, 21630.6747734816, 19748.8257469018, 19761.5160286863, 22998.9312033042, 23027.1699883964, 21941.426794184, 21517.2212861375, 22981.5710717655, 22197.7753595076, 22953.5457150377, 23085.6382589963, 22654.0929929033, 22542.4141551692, 23004.7693933301, 25540.5003248837, 24331.335628017, 25716.9097313765, 24937.3985302329, 25746.2380276094, 25370.0462523685, 24761.446593462],
+      "note": {}
+    },
+    {
+      "id": "sector_real_early_childhood",
+      "group": "sector",
+      "unit": "2025/26 NZ dollars millions",
+      "values": [null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, 2650.18053409843, 2601.30632492766, 2867.20253415165, 3176.22892498066, 3018],
+      "note": {}
+    },
+    {
+      "id": "sector_real_schools",
+      "group": "sector",
+      "unit": "2025/26 NZ dollars millions",
+      "values": [null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, 9999.21253586405, 9517.1360066143, 10306.0589982182, 10280.8971384377, 10223],
+      "note": {}
+    },
+    {
+      "id": "sector_real_tertiary",
+      "group": "sector",
+      "unit": "2025/26 NZ dollars millions",
+      "values": [null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, 5665.98455087177, 5150.69698222406, 5304.85369233815, 5342.96674400619, 5293],
+      "note": {}
+    },
+    {
+      "id": "sector_real_departmental",
+      "group": "sector",
+      "unit": "2025/26 NZ dollars millions",
+      "values": [null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, 2314.04281615537, 2416.84001653576, 2658.77489606019, 2661.66744006187, 2550],
+      "note": {}
+    },
+    {
+      "id": "sector_real_other",
+      "group": "sector",
+      "unit": "2025/26 NZ dollars millions",
+      "values": [null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, 627.45707349371, 641.766019016122, 259.212037220352, 128.123743232792, 122],
+      "note": {}
+    },
+    {
+      "id": "sector_real_total",
+      "group": "sector",
+      "unit": "2025/26 NZ dollars millions",
+      "values": [null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, 21256.8775104833, 20327.7453493179, 21396.1021579885, 21589.8839907193, 21206],
+      "note": {}
+    },
+    {
+      "id": "real_per_school_student_primary_secondary",
+      "group": "per_student",
+      "unit": "2025/26 NZ dollars per school student",
+      "values": [null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, 12097.2069412756, 11675.3043382322, 12401.4292947112, 12080.9744058897, 11937.0116252458],
+      "note": {}
+    },
+    {
+      "id": "real_per_early_childhood_enrolment",
+      "group": "per_student",
+      "unit": "2025/26 NZ dollars per child enrolled",
+      "values": [null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, 13611.820079911, 14334.3986429257, 14931.3245818361, 16290.191329179, 15594.8843818628],
+      "note": {}
+    },
+    {
+      "id": "real_per_domestic_tertiary_student",
+      "group": "per_student",
+      "unit": "2025/26 NZ dollars per domestic student",
+      "values": [null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, 15809.1086798878, 14982.9740297992, 15298.5643821665, 15373.674236077, 15790.3372563058],
+      "note": {}
+    }
+  ]
+}

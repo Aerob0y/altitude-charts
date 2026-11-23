@@ -1,0 +1,20 @@
+{
+  "name": "health_ageing",
+  "title": "Why health spending has risen: more people, older people, or more per person?",
+  "source": "health_ageing",
+  "note": "health_ageing",
+  "updated": "2026-11-11",
+  "views": [
+    {
+      "label": "More people, older people, or more per person",
+      "spec": "more-people-older-people-or-more-per-person.json"
+    },
+    {
+      "label": "Actual versus population size and age alone",
+      "spec": "actual-versus-population-size-and-age-alone.json"
+    }
+  ],
+  "data": "data.csv",
+  "image": "health_ageing.png",
+  "image_alt": "Why health spending has risen: more people, older people, or more per person? Change since 2000/01, millions of 2026 NZ dollars. The age effect uses Australian health spending by age (AIHW, 2023-24) as the relative cost of each age group, applied to New Zealand's population. It assumes those relative costs did not change over time. Much health spending happens in the last years of life, so this may overstate the pure effect of age. Sources: Treasury, Stats NZ, AIHW."
+}
