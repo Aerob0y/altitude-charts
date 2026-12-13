@@ -1,0 +1,20 @@
+{
+  "name": "housing_leverage",
+  "title": "How mortgage rates change borrowing power",
+  "source": "Reserve Bank of New Zealand",
+  "note": "For a fixed NZ$1,000 monthly repayment over 30 years, this shows the maximum loan at different mortgage rates. It also shows why a one-point rate rise has a larger effect when rates start low.",
+  "updated": "2026-11-23",
+  "views": [
+    {
+      "label": "How much NZ$1,000 a month can borrow",
+      "spec": "how-much-nz-1-000-a-month-can-borrow.json"
+    },
+    {
+      "label": "What a one-point rise costs",
+      "spec": "what-a-one-point-rise-costs.json"
+    }
+  ],
+  "data": "data.csv",
+  "image": "housing_leverage.png",
+  "image_alt": "How much NZ$1,000 a month can borrow Maximum loan over 30 years, by mortgage rate. Markers show advertised two-year fixed rates. Source: RBNZ."
+}

@@ -1,0 +1,28 @@
+{
+  "name": "housing_downturn",
+  "title": "Did dearer places fall further after 2021?",
+  "source": "HUD median prices of homes sold",
+  "note": "Nominal median sale prices by territorial authority and Auckland local board. Places with fewer than 20 sales a quarter on average in 2021 are excluded. The chart uses the three-month median where HUD provides it and otherwise the 12-month median. The frozen district dataset does not include CPI, so changes are nominal rather than adjusted for inflation.",
+  "updated": "2026-11-23",
+  "views": [
+    {
+      "label": "Fall from the 2021–22 peak",
+      "spec": "fall-from-the-2021-22-peak.json"
+    },
+    {
+      "label": "Rose most, fell most?",
+      "spec": "rose-most-fell-most.json"
+    },
+    {
+      "label": "Dearer places fell further?",
+      "spec": "dearer-places-fell-further.json"
+    },
+    {
+      "label": "Auckland local boards",
+      "spec": "auckland-local-boards.json"
+    }
+  ],
+  "data": "data.csv",
+  "image": "housing_downturn.png",
+  "image_alt": "Fall from the 2021–22 peak Median sale price of homes sold. Latest: 2026 Q2. Source: HUD."
+}

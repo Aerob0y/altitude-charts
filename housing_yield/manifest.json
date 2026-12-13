@@ -1,0 +1,28 @@
+{
+  "name": "housing_yield",
+  "title": "Gross rental yield by place",
+  "source": "Tenancy Services and HUD",
+  "note": "Gross yield is median weekly rent for new tenancies multiplied by 52, divided by the median sale price of homes sold. It ignores costs and tax. The charts average the latest four matched quarters and use HUD's 12-month median where its 3-month median is blank.",
+  "updated": "2026-11-23",
+  "views": [
+    {
+      "label": "Gross rental yield by district",
+      "spec": "gross-rental-yield-by-district.json"
+    },
+    {
+      "label": "Houses only",
+      "spec": "houses-only.json"
+    },
+    {
+      "label": "Auckland local boards",
+      "spec": "auckland-local-boards.json"
+    },
+    {
+      "label": "Dearer places, lower yields",
+      "spec": "dearer-places-lower-yields.json"
+    }
+  ],
+  "data": "data.csv",
+  "image": "housing_yield.png",
+  "image_alt": "Gross rental yield by district Gross yield (annual rent ÷ median sale price), latest four quarters to Jul 2026. New tenancies and homes sold. Source: Tenancy Services, HUD."
+}

@@ -1,0 +1,28 @@
+{
+  "name": "housing_rents_rates",
+  "title": "Rents and interest rates",
+  "source": "Stats NZ rental price indexes, MBIE bond data and Reserve Bank of New Zealand mortgage rates",
+  "note": "The rental price index tracks the same kinds of homes over time; the bond median does not adjust for the mix of homes let.",
+  "updated": "2026-11-23",
+  "views": [
+    {
+      "label": "Rents for new and existing tenancies",
+      "spec": "rents-for-new-and-existing-tenancies.json"
+    },
+    {
+      "label": "Rents after inflation",
+      "spec": "rents-after-inflation.json"
+    },
+    {
+      "label": "New-tenancy rents by region",
+      "spec": "new-tenancy-rents-by-region.json"
+    },
+    {
+      "label": "Median weekly rent for new bonds",
+      "spec": "median-weekly-rent-for-new-bonds.json"
+    }
+  ],
+  "data": "data.csv",
+  "image": "housing_rents_rates.png",
+  "image_alt": "Rents for new and existing tenancies Annual change, per cent; floating mortgage rate, per cent a year. Monthly and quarterly series. Source: Stats NZ and RBNZ."
+}

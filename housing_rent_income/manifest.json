@@ -1,0 +1,28 @@
+{
+  "name": "housing_rent_income",
+  "title": "Rent against household income",
+  "source": "Stats NZ Census; MBIE tenancy bonds; Ministry of Housing and Urban Development",
+  "note": "Rent share is the Census median weekly rent paid × 52 divided by the approximate, household-weighted median household income. It is a ratio in each Census year's dollars. Gross yield is the average of quarterly bond rents for new tenancies × 52 divided by the HUD median sale price in 2023, before costs and tax.",
+  "updated": "2026-11-23",
+  "views": [
+    {
+      "label": "Rent as a share of household income",
+      "spec": "rent-as-a-share-of-household-income.json"
+    },
+    {
+      "label": "Change since 2013",
+      "spec": "change-since-2013.json"
+    },
+    {
+      "label": "Who rents, and the yield",
+      "spec": "who-rents-and-the-yield.json"
+    },
+    {
+      "label": "Auckland local boards",
+      "spec": "auckland-local-boards.json"
+    }
+  ],
+  "data": "data.csv",
+  "image": "housing_rent_income.png",
+  "image_alt": "Rent as a share of household income Median weekly rent paid × 52 divided by approximate median household income, 2023. Teal is New Zealand. Source: Stats NZ Census."
+}

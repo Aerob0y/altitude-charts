@@ -75,7 +75,7 @@
       <span id="smoothing-control" hidden><label for="smoothing">Smoothing</label> <select id="smoothing"><option value="off">Off</option><option value="week">1 week</option><option value="month">1 month</option><option value="quarter">3 months</option><option value="year">12 months</option></select></span>
     </div>
     <section class="chart-area" aria-label="Interactive chart">
-      <img id="preview" width="1200" height="750" src="donut_curve.png" alt="Auckland: where homes were consented Cumulative shares ordered by distance. 2017 period ends August 2026" fetchpriority="high" decoding="async">
+      <img id="preview" width="1200" height="750" src="donut_curve.png" alt="Auckland: where homes were consented Cumulative shares ordered by distance. 2017 period ends October 2026" fetchpriority="high" decoding="async">
       <div id="chart"></div><div id="status" role="status" aria-live="polite">Loading chart…</div>
     </section>
     <footer>
@@ -89,6 +89,7 @@
   <script>
     (() => {
       const chart = document.getElementById("chart");
+      const chartArea = document.querySelector(".chart-area");
       const embedded = document.documentElement.classList.contains("embed");
       const preview = document.getElementById("preview");
       const plotlyReady = new Promise((resolve, reject) => {
@@ -207,7 +208,13 @@
       function frameLayout(spec) {
         const layout = structuredClone(spec.layout || {});
         delete layout.width;
-        delete layout.height;
+        chartArea.style.height = "";
+        chartArea.style.maxHeight = "";
+        chartArea.style.flex = "";
+        const requestedHeight = Number(layout.height);
+        const tallCategoryChart = layout.yaxis?.type === "category" &&
+          Number.isFinite(requestedHeight) && requestedHeight > chartArea.clientHeight;
+        if (!tallCategoryChart) delete layout.height;
         layout.autosize = true;
         if (innerWidth < 600) {
           layout.legend = {...layout.legend, orientation: "h", x: 0, xanchor: "left", y: -0.25, yanchor: "top"};
@@ -221,6 +228,24 @@
           }
         }
         return layout;
+      }
+
+      function sizeChartArea(layout) {
+        chartArea.style.height = "";
+        chartArea.style.maxHeight = "";
+        chartArea.style.flex = "";
+        const requestedHeight = Number(layout.height);
+        const tallCategoryChart = layout.yaxis?.type === "category" &&
+          Number.isFinite(requestedHeight) && requestedHeight > chartArea.clientHeight;
+        if (tallCategoryChart) {
+          chartArea.style.height = `${requestedHeight}px`;
+          chartArea.style.maxHeight = "none";
+          chartArea.style.flex = "0 0 auto";
+          layout.margin = {...layout.margin, t: Math.max(layout.margin?.t || 0, 120)};
+        } else {
+          delete layout.height;
+        }
+        layout.autosize = true;
       }
 
       function showError() {
@@ -250,6 +275,14 @@
         if (limit) layout.yaxis = {...layout.yaxis, range: [-limit, limit], autorange: false};
         if (xRange) layout.xaxis = {...layout.xaxis, range: xRange, autorange: false};
         const phone = AltitudePhone.prepare(chart, spec, layout);
+        sizeChartArea(phone.layout);
+        const hasLegendTrace = phone.data.some(trace => trace.mode !== "text" && trace.showlegend !== false &&
+          String(trace.name || "").trim());
+        if (!hasLegendTrace) {
+          phone.layout.showlegend = false;
+          const legendControl = document.querySelector(".legend-control");
+          if (legendControl) legendControl.hidden = true;
+        }
         chart._altitudeSmoothingRange = JSON.stringify(phone.layout.xaxis?.range || null);
         await Plotly.react(chart, phone.data, phone.layout, config);
         await AltitudeZeroAxes.attach(chart, Plotly);

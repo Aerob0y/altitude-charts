@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <link rel="canonical" href="https://csv.co.nz/buy-or-rent/">
+  <title>Buy or rent? · Altitude</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Inter+Tight:wght@600&display=swap">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="../topics.css">
+  <script defer src="../topics.js"></script>
+  <link rel="stylesheet" href="buy-or-rent.css">
+  <script defer src="calc.js"></script>
+  <script defer src="ui.js"></script>
+</head>
+<body>
+  <header class="bar"><a href="../">Altitude</a><span>Housing · Beta</span></header>
+  <main>
+    <header class="intro"><p class="eyebrow">HOUSING · BETA</p><h1>Buy or rent?</h1><p>Compare buying a home with renting and investing the difference, for any district. Change any number; the result updates as you type.</p></header>
+    <noscript>Enable JavaScript to use this calculator.</noscript>
+    <p id="status" role="status" aria-live="polite"></p>
+    <section class="layout" aria-label="Buy or rent calculator">
+      <section class="results" aria-labelledby="result-title"><h2 id="result-title">Wealth after <span id="result-years">10</span> years</h2><p class="result-caption">In today's dollars</p><div id="result-cards" class="result-cards"></div><p id="breakeven" class="breakeven"></p><div class="chart-wrap"><svg id="chart" viewBox="0 0 760 300" role="img" aria-label="Wealth over time"></svg></div><button id="download" type="button">Download CSV</button></section>
+      <form id="calculator" novalidate>
+        <fieldset><legend>Choice</legend><div class="switch" role="group" aria-label="Ownership type"><button type="button" data-mode="owner" class="selected">Owner-occupier</button><button type="button" data-mode="investor">Investor</button></div><div class="fields top-fields"><label>Place<select name="place" id="place"></select></label><label>Dwelling type<select name="dwelling"><option value="all">All</option><option value="house">House</option><option value="flat">Flat</option><option value="apartment">Apartment</option></select></label><label>Bedrooms<select name="bedrooms"><option value="all">All</option><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5plus">5+</option></select></label><label>House price <span class="suffix">NZ$</span><input name="price" inputmode="decimal" type="number" min="0" step="1000"></label><label>Weekly rent <span class="suffix">NZ$</span><input name="rent" inputmode="decimal" type="number" min="0" step="5"></label><label>Years<input name="years" inputmode="numeric" type="number" min="1" max="40" step="1"></label></div></fieldset>
+        <div class="tabs" role="tablist"><button type="button" class="selected" data-view="forward" role="tab" aria-selected="true">Forward</button><button type="button" data-view="backtest" role="tab" aria-selected="false">Backtest</button></div>
+        <fieldset id="backtest-controls" hidden><legend>Backtest</legend><p>Price and rent use the chosen place in the start year.</p><div class="fields"><label>Start year<select name="start_year" id="start_year"></select></label><label>Mortgage rate<select name="rate_type"><option value="floating">Floating</option><option value="fixed_2y">Two-year fixed</option></select></label><label>Alternative return<select name="alternative_type"><option value="slider">Your return above</option><option value="term_deposit">Term deposits (actual)</option></select></label></div></fieldset>
+        <fieldset><legend>Mortgage</legend><div class="fields" data-group="mortgage"></div></fieldset>
+        <fieldset><legend>Running costs</legend><div class="fields" data-group="costs"></div></fieldset>
+        <fieldset><legend>Growth and returns</legend><div class="fields" data-group="growth"></div></fieldset>
+        <fieldset id="investor-fields" hidden><legend>Investor</legend><div class="fields" data-group="investor"></div></fieldset>
+      </form>
+    </section>
+    <section id="range" class="notes" hidden><h2>How often did buying win?</h2><p id="range-copy"></p><div class="chart-wrap"><svg id="range-chart" viewBox="0 0 760 180" role="img" aria-label="Buying advantage by start year"></svg></div></section>
+    <section class="notes"><h2>What is counted</h2><p>This compares the wealth left after selling with the money built up by renting and investing the difference. It includes mortgage payments, council rates, insurance, maintenance and selling costs. The alternative investment return is taxed each year at the PIE rate.</p><p>For investors it also includes gross rent, vacancy, property management and tax. A loss offsets other income. It assumes the property is held beyond the bright-line test, so no tax is charged on the gain.</p><p>The price is the latest median for all dwellings because local sale data are not split by dwelling type or bedrooms. Bond rents are for new tenancies, not every existing rental. This is a comparison, not financial advice.</p></section>
+    <footer>Sources: Ministry of Housing and Urban Development sales data; Ministry of Business, Innovation and Employment tenancy bond data. Calculations run in your browser.</footer>
+  </main>
+</body>
+</html>

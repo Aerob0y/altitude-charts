@@ -1,0 +1,1426 @@
+{
+  "name": "housing_yield_history",
+  "title": "Rents, prices and gross rental yields by place",
+  "source": "Tenancy Services bond data (MBIE) and Ministry of Housing and Urban Development (HUD)",
+  "note": "Quarterly gross yield is median rent for new tenancies × 52 divided by the median sale price of homes sold. It ignores costs and tax. Rents are bond medians for new tenancies; sale prices are nominal NZ dollars.",
+  "updated": "2026-11-23",
+  "views": [
+    {
+      "label": "Gross rental yield: New Zealand",
+      "spec": "gross-rental-yield-new-zealand.json"
+    },
+    {
+      "label": "Gross rental yield: Albert-Eden Local Board Area",
+      "spec": "gross-rental-yield-albert-eden-local-board-area.json"
+    },
+    {
+      "label": "Gross rental yield: Ashburton District",
+      "spec": "gross-rental-yield-ashburton-district.json"
+    },
+    {
+      "label": "Gross rental yield: Auckland",
+      "spec": "gross-rental-yield-auckland.json"
+    },
+    {
+      "label": "Gross rental yield: Buller District",
+      "spec": "gross-rental-yield-buller-district.json"
+    },
+    {
+      "label": "Gross rental yield: Carterton District",
+      "spec": "gross-rental-yield-carterton-district.json"
+    },
+    {
+      "label": "Gross rental yield: Central Hawke's Bay District",
+      "spec": "gross-rental-yield-central-hawke-s-bay-district.json"
+    },
+    {
+      "label": "Gross rental yield: Central Otago District",
+      "spec": "gross-rental-yield-central-otago-district.json"
+    },
+    {
+      "label": "Gross rental yield: Christchurch City",
+      "spec": "gross-rental-yield-christchurch-city.json"
+    },
+    {
+      "label": "Gross rental yield: Clutha District",
+      "spec": "gross-rental-yield-clutha-district.json"
+    },
+    {
+      "label": "Gross rental yield: Devonport-Takapuna Local Board Area",
+      "spec": "gross-rental-yield-devonport-takapuna-local-board-area.json"
+    },
+    {
+      "label": "Gross rental yield: Dunedin City",
+      "spec": "gross-rental-yield-dunedin-city.json"
+    },
+    {
+      "label": "Gross rental yield: Far North District",
+      "spec": "gross-rental-yield-far-north-district.json"
+    },
+    {
+      "label": "Gross rental yield: Franklin Local Board Area",
+      "spec": "gross-rental-yield-franklin-local-board-area.json"
+    },
+    {
+      "label": "Gross rental yield: Gisborne District",
+      "spec": "gross-rental-yield-gisborne-district.json"
+    },
+    {
+      "label": "Gross rental yield: Gore District",
+      "spec": "gross-rental-yield-gore-district.json"
+    },
+    {
+      "label": "Gross rental yield: Grey District",
+      "spec": "gross-rental-yield-grey-district.json"
+    },
+    {
+      "label": "Gross rental yield: Hamilton City",
+      "spec": "gross-rental-yield-hamilton-city.json"
+    },
+    {
+      "label": "Gross rental yield: Hastings District",
+      "spec": "gross-rental-yield-hastings-district.json"
+    },
+    {
+      "label": "Gross rental yield: Hauraki District",
+      "spec": "gross-rental-yield-hauraki-district.json"
+    },
+    {
+      "label": "Gross rental yield: Henderson-Massey Local Board Area",
+      "spec": "gross-rental-yield-henderson-massey-local-board-area.json"
+    },
+    {
+      "label": "Gross rental yield: Hibiscus and Bays Local Board Area",
+      "spec": "gross-rental-yield-hibiscus-and-bays-local-board-area.json"
+    },
+    {
+      "label": "Gross rental yield: Horowhenua District",
+      "spec": "gross-rental-yield-horowhenua-district.json"
+    },
+    {
+      "label": "Gross rental yield: Howick Local Board Area",
+      "spec": "gross-rental-yield-howick-local-board-area.json"
+    },
+    {
+      "label": "Gross rental yield: Hurunui District",
+      "spec": "gross-rental-yield-hurunui-district.json"
+    },
+    {
+      "label": "Gross rental yield: Invercargill City",
+      "spec": "gross-rental-yield-invercargill-city.json"
+    },
+    {
+      "label": "Gross rental yield: Kaikoura District",
+      "spec": "gross-rental-yield-kaikoura-district.json"
+    },
+    {
+      "label": "Gross rental yield: Kaipara District",
+      "spec": "gross-rental-yield-kaipara-district.json"
+    },
+    {
+      "label": "Gross rental yield: Kaipātiki Local Board Area",
+      "spec": "gross-rental-yield-kaip-tiki-local-board-area.json"
+    },
+    {
+      "label": "Gross rental yield: Kapiti Coast District",
+      "spec": "gross-rental-yield-kapiti-coast-district.json"
+    },
+    {
+      "label": "Gross rental yield: Kawerau District",
+      "spec": "gross-rental-yield-kawerau-district.json"
+    },
+    {
+      "label": "Gross rental yield: Lower Hutt City",
+      "spec": "gross-rental-yield-lower-hutt-city.json"
+    },
+    {
+      "label": "Gross rental yield: Mackenzie District",
+      "spec": "gross-rental-yield-mackenzie-district.json"
+    },
+    {
+      "label": "Gross rental yield: Manawatu District",
+      "spec": "gross-rental-yield-manawatu-district.json"
+    },
+    {
+      "label": "Gross rental yield: Manurewa Local Board Area",
+      "spec": "gross-rental-yield-manurewa-local-board-area.json"
+    },
+    {
+      "label": "Gross rental yield: Marlborough District",
+      "spec": "gross-rental-yield-marlborough-district.json"
+    },
+    {
+      "label": "Gross rental yield: Masterton District",
+      "spec": "gross-rental-yield-masterton-district.json"
+    },
+    {
+      "label": "Gross rental yield: Matamata-Piako District",
+      "spec": "gross-rental-yield-matamata-piako-district.json"
+    },
+    {
+      "label": "Gross rental yield: Maungakiekie-Tāmaki Local Board Area",
+      "spec": "gross-rental-yield-maungakiekie-t-maki-local-board-area.json"
+    },
+    {
+      "label": "Gross rental yield: Māngere-Ōtāhuhu Local Board Area",
+      "spec": "gross-rental-yield-m-ngere-t-huhu-local-board-area.json"
+    },
+    {
+      "label": "Gross rental yield: Napier City",
+      "spec": "gross-rental-yield-napier-city.json"
+    },
+    {
+      "label": "Gross rental yield: Nelson City",
+      "spec": "gross-rental-yield-nelson-city.json"
+    },
+    {
+      "label": "Gross rental yield: New Plymouth District",
+      "spec": "gross-rental-yield-new-plymouth-district.json"
+    },
+    {
+      "label": "Gross rental yield: Palmerston North City",
+      "spec": "gross-rental-yield-palmerston-north-city.json"
+    },
+    {
+      "label": "Gross rental yield: Papakura Local Board Area",
+      "spec": "gross-rental-yield-papakura-local-board-area.json"
+    },
+    {
+      "label": "Gross rental yield: Porirua City",
+      "spec": "gross-rental-yield-porirua-city.json"
+    },
+    {
+      "label": "Gross rental yield: Puketāpapa Local Board Area",
+      "spec": "gross-rental-yield-puket-papa-local-board-area.json"
+    },
+    {
+      "label": "Gross rental yield: Queenstown-Lakes District",
+      "spec": "gross-rental-yield-queenstown-lakes-district.json"
+    },
+    {
+      "label": "Gross rental yield: Rangitikei District",
+      "spec": "gross-rental-yield-rangitikei-district.json"
+    },
+    {
+      "label": "Gross rental yield: Rodney Local Board Area",
+      "spec": "gross-rental-yield-rodney-local-board-area.json"
+    },
+    {
+      "label": "Gross rental yield: Rotorua District",
+      "spec": "gross-rental-yield-rotorua-district.json"
+    },
+    {
+      "label": "Gross rental yield: Ruapehu District",
+      "spec": "gross-rental-yield-ruapehu-district.json"
+    },
+    {
+      "label": "Gross rental yield: Selwyn District",
+      "spec": "gross-rental-yield-selwyn-district.json"
+    },
+    {
+      "label": "Gross rental yield: South Taranaki District",
+      "spec": "gross-rental-yield-south-taranaki-district.json"
+    },
+    {
+      "label": "Gross rental yield: South Waikato District",
+      "spec": "gross-rental-yield-south-waikato-district.json"
+    },
+    {
+      "label": "Gross rental yield: South Wairarapa District",
+      "spec": "gross-rental-yield-south-wairarapa-district.json"
+    },
+    {
+      "label": "Gross rental yield: Southland District",
+      "spec": "gross-rental-yield-southland-district.json"
+    },
+    {
+      "label": "Gross rental yield: Stratford District",
+      "spec": "gross-rental-yield-stratford-district.json"
+    },
+    {
+      "label": "Gross rental yield: Tararua District",
+      "spec": "gross-rental-yield-tararua-district.json"
+    },
+    {
+      "label": "Gross rental yield: Tasman District",
+      "spec": "gross-rental-yield-tasman-district.json"
+    },
+    {
+      "label": "Gross rental yield: Taupo District",
+      "spec": "gross-rental-yield-taupo-district.json"
+    },
+    {
+      "label": "Gross rental yield: Tauranga City",
+      "spec": "gross-rental-yield-tauranga-city.json"
+    },
+    {
+      "label": "Gross rental yield: Thames-Coromandel District",
+      "spec": "gross-rental-yield-thames-coromandel-district.json"
+    },
+    {
+      "label": "Gross rental yield: Timaru District",
+      "spec": "gross-rental-yield-timaru-district.json"
+    },
+    {
+      "label": "Gross rental yield: Upper Harbour Local Board Area",
+      "spec": "gross-rental-yield-upper-harbour-local-board-area.json"
+    },
+    {
+      "label": "Gross rental yield: Upper Hutt City",
+      "spec": "gross-rental-yield-upper-hutt-city.json"
+    },
+    {
+      "label": "Gross rental yield: Waiheke Local Board Area",
+      "spec": "gross-rental-yield-waiheke-local-board-area.json"
+    },
+    {
+      "label": "Gross rental yield: Waikato District",
+      "spec": "gross-rental-yield-waikato-district.json"
+    },
+    {
+      "label": "Gross rental yield: Waimakariri District",
+      "spec": "gross-rental-yield-waimakariri-district.json"
+    },
+    {
+      "label": "Gross rental yield: Waimate District",
+      "spec": "gross-rental-yield-waimate-district.json"
+    },
+    {
+      "label": "Gross rental yield: Waipa District",
+      "spec": "gross-rental-yield-waipa-district.json"
+    },
+    {
+      "label": "Gross rental yield: Wairoa District",
+      "spec": "gross-rental-yield-wairoa-district.json"
+    },
+    {
+      "label": "Gross rental yield: Waitaki District",
+      "spec": "gross-rental-yield-waitaki-district.json"
+    },
+    {
+      "label": "Gross rental yield: Waitematā Local Board Area",
+      "spec": "gross-rental-yield-waitemat-local-board-area.json"
+    },
+    {
+      "label": "Gross rental yield: Waitomo District",
+      "spec": "gross-rental-yield-waitomo-district.json"
+    },
+    {
+      "label": "Gross rental yield: Waitākere Ranges Local Board Area",
+      "spec": "gross-rental-yield-wait-kere-ranges-local-board-area.json"
+    },
+    {
+      "label": "Gross rental yield: Wellington City",
+      "spec": "gross-rental-yield-wellington-city.json"
+    },
+    {
+      "label": "Gross rental yield: Western Bay of Plenty District",
+      "spec": "gross-rental-yield-western-bay-of-plenty-district.json"
+    },
+    {
+      "label": "Gross rental yield: Westland District",
+      "spec": "gross-rental-yield-westland-district.json"
+    },
+    {
+      "label": "Gross rental yield: Whakatane District",
+      "spec": "gross-rental-yield-whakatane-district.json"
+    },
+    {
+      "label": "Gross rental yield: Whanganui District",
+      "spec": "gross-rental-yield-whanganui-district.json"
+    },
+    {
+      "label": "Gross rental yield: Whangarei District",
+      "spec": "gross-rental-yield-whangarei-district.json"
+    },
+    {
+      "label": "Gross rental yield: Whau Local Board Area",
+      "spec": "gross-rental-yield-whau-local-board-area.json"
+    },
+    {
+      "label": "Gross rental yield: Ōpōtiki District",
+      "spec": "gross-rental-yield-p-tiki-district.json"
+    },
+    {
+      "label": "Gross rental yield: Ōrākei Local Board Area",
+      "spec": "gross-rental-yield-r-kei-local-board-area.json"
+    },
+    {
+      "label": "Gross rental yield: Ōtara-Papatoetoe Local Board Area",
+      "spec": "gross-rental-yield-tara-papatoetoe-local-board-area.json"
+    },
+    {
+      "label": "Gross rental yield: Ōtorohanga District",
+      "spec": "gross-rental-yield-torohanga-district.json"
+    },
+    {
+      "label": "Weekly rent: New Zealand",
+      "spec": "weekly-rent-new-zealand.json"
+    },
+    {
+      "label": "Weekly rent: Albert-Eden Local Board Area",
+      "spec": "weekly-rent-albert-eden-local-board-area.json"
+    },
+    {
+      "label": "Weekly rent: Ashburton District",
+      "spec": "weekly-rent-ashburton-district.json"
+    },
+    {
+      "label": "Weekly rent: Auckland",
+      "spec": "weekly-rent-auckland.json"
+    },
+    {
+      "label": "Weekly rent: Buller District",
+      "spec": "weekly-rent-buller-district.json"
+    },
+    {
+      "label": "Weekly rent: Carterton District",
+      "spec": "weekly-rent-carterton-district.json"
+    },
+    {
+      "label": "Weekly rent: Central Hawke's Bay District",
+      "spec": "weekly-rent-central-hawke-s-bay-district.json"
+    },
+    {
+      "label": "Weekly rent: Central Otago District",
+      "spec": "weekly-rent-central-otago-district.json"
+    },
+    {
+      "label": "Weekly rent: Christchurch City",
+      "spec": "weekly-rent-christchurch-city.json"
+    },
+    {
+      "label": "Weekly rent: Clutha District",
+      "spec": "weekly-rent-clutha-district.json"
+    },
+    {
+      "label": "Weekly rent: Devonport-Takapuna Local Board Area",
+      "spec": "weekly-rent-devonport-takapuna-local-board-area.json"
+    },
+    {
+      "label": "Weekly rent: Dunedin City",
+      "spec": "weekly-rent-dunedin-city.json"
+    },
+    {
+      "label": "Weekly rent: Far North District",
+      "spec": "weekly-rent-far-north-district.json"
+    },
+    {
+      "label": "Weekly rent: Franklin Local Board Area",
+      "spec": "weekly-rent-franklin-local-board-area.json"
+    },
+    {
+      "label": "Weekly rent: Gisborne District",
+      "spec": "weekly-rent-gisborne-district.json"
+    },
+    {
+      "label": "Weekly rent: Gore District",
+      "spec": "weekly-rent-gore-district.json"
+    },
+    {
+      "label": "Weekly rent: Grey District",
+      "spec": "weekly-rent-grey-district.json"
+    },
+    {
+      "label": "Weekly rent: Hamilton City",
+      "spec": "weekly-rent-hamilton-city.json"
+    },
+    {
+      "label": "Weekly rent: Hastings District",
+      "spec": "weekly-rent-hastings-district.json"
+    },
+    {
+      "label": "Weekly rent: Hauraki District",
+      "spec": "weekly-rent-hauraki-district.json"
+    },
+    {
+      "label": "Weekly rent: Henderson-Massey Local Board Area",
+      "spec": "weekly-rent-henderson-massey-local-board-area.json"
+    },
+    {
+      "label": "Weekly rent: Hibiscus and Bays Local Board Area",
+      "spec": "weekly-rent-hibiscus-and-bays-local-board-area.json"
+    },
+    {
+      "label": "Weekly rent: Horowhenua District",
+      "spec": "weekly-rent-horowhenua-district.json"
+    },
+    {
+      "label": "Weekly rent: Howick Local Board Area",
+      "spec": "weekly-rent-howick-local-board-area.json"
+    },
+    {
+      "label": "Weekly rent: Hurunui District",
+      "spec": "weekly-rent-hurunui-district.json"
+    },
+    {
+      "label": "Weekly rent: Invercargill City",
+      "spec": "weekly-rent-invercargill-city.json"
+    },
+    {
+      "label": "Weekly rent: Kaikoura District",
+      "spec": "weekly-rent-kaikoura-district.json"
+    },
+    {
+      "label": "Weekly rent: Kaipara District",
+      "spec": "weekly-rent-kaipara-district.json"
+    },
+    {
+      "label": "Weekly rent: Kaipātiki Local Board Area",
+      "spec": "weekly-rent-kaip-tiki-local-board-area.json"
+    },
+    {
+      "label": "Weekly rent: Kapiti Coast District",
+      "spec": "weekly-rent-kapiti-coast-district.json"
+    },
+    {
+      "label": "Weekly rent: Kawerau District",
+      "spec": "weekly-rent-kawerau-district.json"
+    },
+    {
+      "label": "Weekly rent: Lower Hutt City",
+      "spec": "weekly-rent-lower-hutt-city.json"
+    },
+    {
+      "label": "Weekly rent: Mackenzie District",
+      "spec": "weekly-rent-mackenzie-district.json"
+    },
+    {
+      "label": "Weekly rent: Manawatu District",
+      "spec": "weekly-rent-manawatu-district.json"
+    },
+    {
+      "label": "Weekly rent: Manurewa Local Board Area",
+      "spec": "weekly-rent-manurewa-local-board-area.json"
+    },
+    {
+      "label": "Weekly rent: Marlborough District",
+      "spec": "weekly-rent-marlborough-district.json"
+    },
+    {
+      "label": "Weekly rent: Masterton District",
+      "spec": "weekly-rent-masterton-district.json"
+    },
+    {
+      "label": "Weekly rent: Matamata-Piako District",
+      "spec": "weekly-rent-matamata-piako-district.json"
+    },
+    {
+      "label": "Weekly rent: Maungakiekie-Tāmaki Local Board Area",
+      "spec": "weekly-rent-maungakiekie-t-maki-local-board-area.json"
+    },
+    {
+      "label": "Weekly rent: Māngere-Ōtāhuhu Local Board Area",
+      "spec": "weekly-rent-m-ngere-t-huhu-local-board-area.json"
+    },
+    {
+      "label": "Weekly rent: Napier City",
+      "spec": "weekly-rent-napier-city.json"
+    },
+    {
+      "label": "Weekly rent: Nelson City",
+      "spec": "weekly-rent-nelson-city.json"
+    },
+    {
+      "label": "Weekly rent: New Plymouth District",
+      "spec": "weekly-rent-new-plymouth-district.json"
+    },
+    {
+      "label": "Weekly rent: Palmerston North City",
+      "spec": "weekly-rent-palmerston-north-city.json"
+    },
+    {
+      "label": "Weekly rent: Papakura Local Board Area",
+      "spec": "weekly-rent-papakura-local-board-area.json"
+    },
+    {
+      "label": "Weekly rent: Porirua City",
+      "spec": "weekly-rent-porirua-city.json"
+    },
+    {
+      "label": "Weekly rent: Puketāpapa Local Board Area",
+      "spec": "weekly-rent-puket-papa-local-board-area.json"
+    },
+    {
+      "label": "Weekly rent: Queenstown-Lakes District",
+      "spec": "weekly-rent-queenstown-lakes-district.json"
+    },
+    {
+      "label": "Weekly rent: Rangitikei District",
+      "spec": "weekly-rent-rangitikei-district.json"
+    },
+    {
+      "label": "Weekly rent: Rodney Local Board Area",
+      "spec": "weekly-rent-rodney-local-board-area.json"
+    },
+    {
+      "label": "Weekly rent: Rotorua District",
+      "spec": "weekly-rent-rotorua-district.json"
+    },
+    {
+      "label": "Weekly rent: Ruapehu District",
+      "spec": "weekly-rent-ruapehu-district.json"
+    },
+    {
+      "label": "Weekly rent: Selwyn District",
+      "spec": "weekly-rent-selwyn-district.json"
+    },
+    {
+      "label": "Weekly rent: South Taranaki District",
+      "spec": "weekly-rent-south-taranaki-district.json"
+    },
+    {
+      "label": "Weekly rent: South Waikato District",
+      "spec": "weekly-rent-south-waikato-district.json"
+    },
+    {
+      "label": "Weekly rent: South Wairarapa District",
+      "spec": "weekly-rent-south-wairarapa-district.json"
+    },
+    {
+      "label": "Weekly rent: Southland District",
+      "spec": "weekly-rent-southland-district.json"
+    },
+    {
+      "label": "Weekly rent: Stratford District",
+      "spec": "weekly-rent-stratford-district.json"
+    },
+    {
+      "label": "Weekly rent: Tararua District",
+      "spec": "weekly-rent-tararua-district.json"
+    },
+    {
+      "label": "Weekly rent: Tasman District",
+      "spec": "weekly-rent-tasman-district.json"
+    },
+    {
+      "label": "Weekly rent: Taupo District",
+      "spec": "weekly-rent-taupo-district.json"
+    },
+    {
+      "label": "Weekly rent: Tauranga City",
+      "spec": "weekly-rent-tauranga-city.json"
+    },
+    {
+      "label": "Weekly rent: Thames-Coromandel District",
+      "spec": "weekly-rent-thames-coromandel-district.json"
+    },
+    {
+      "label": "Weekly rent: Timaru District",
+      "spec": "weekly-rent-timaru-district.json"
+    },
+    {
+      "label": "Weekly rent: Upper Harbour Local Board Area",
+      "spec": "weekly-rent-upper-harbour-local-board-area.json"
+    },
+    {
+      "label": "Weekly rent: Upper Hutt City",
+      "spec": "weekly-rent-upper-hutt-city.json"
+    },
+    {
+      "label": "Weekly rent: Waiheke Local Board Area",
+      "spec": "weekly-rent-waiheke-local-board-area.json"
+    },
+    {
+      "label": "Weekly rent: Waikato District",
+      "spec": "weekly-rent-waikato-district.json"
+    },
+    {
+      "label": "Weekly rent: Waimakariri District",
+      "spec": "weekly-rent-waimakariri-district.json"
+    },
+    {
+      "label": "Weekly rent: Waimate District",
+      "spec": "weekly-rent-waimate-district.json"
+    },
+    {
+      "label": "Weekly rent: Waipa District",
+      "spec": "weekly-rent-waipa-district.json"
+    },
+    {
+      "label": "Weekly rent: Wairoa District",
+      "spec": "weekly-rent-wairoa-district.json"
+    },
+    {
+      "label": "Weekly rent: Waitaki District",
+      "spec": "weekly-rent-waitaki-district.json"
+    },
+    {
+      "label": "Weekly rent: Waitematā Local Board Area",
+      "spec": "weekly-rent-waitemat-local-board-area.json"
+    },
+    {
+      "label": "Weekly rent: Waitomo District",
+      "spec": "weekly-rent-waitomo-district.json"
+    },
+    {
+      "label": "Weekly rent: Waitākere Ranges Local Board Area",
+      "spec": "weekly-rent-wait-kere-ranges-local-board-area.json"
+    },
+    {
+      "label": "Weekly rent: Wellington City",
+      "spec": "weekly-rent-wellington-city.json"
+    },
+    {
+      "label": "Weekly rent: Western Bay of Plenty District",
+      "spec": "weekly-rent-western-bay-of-plenty-district.json"
+    },
+    {
+      "label": "Weekly rent: Westland District",
+      "spec": "weekly-rent-westland-district.json"
+    },
+    {
+      "label": "Weekly rent: Whakatane District",
+      "spec": "weekly-rent-whakatane-district.json"
+    },
+    {
+      "label": "Weekly rent: Whanganui District",
+      "spec": "weekly-rent-whanganui-district.json"
+    },
+    {
+      "label": "Weekly rent: Whangarei District",
+      "spec": "weekly-rent-whangarei-district.json"
+    },
+    {
+      "label": "Weekly rent: Whau Local Board Area",
+      "spec": "weekly-rent-whau-local-board-area.json"
+    },
+    {
+      "label": "Weekly rent: Ōpōtiki District",
+      "spec": "weekly-rent-p-tiki-district.json"
+    },
+    {
+      "label": "Weekly rent: Ōrākei Local Board Area",
+      "spec": "weekly-rent-r-kei-local-board-area.json"
+    },
+    {
+      "label": "Weekly rent: Ōtara-Papatoetoe Local Board Area",
+      "spec": "weekly-rent-tara-papatoetoe-local-board-area.json"
+    },
+    {
+      "label": "Weekly rent: Ōtorohanga District",
+      "spec": "weekly-rent-torohanga-district.json"
+    },
+    {
+      "label": "Median sale price: New Zealand",
+      "spec": "median-sale-price-new-zealand.json"
+    },
+    {
+      "label": "Median sale price: Albert-Eden Local Board Area",
+      "spec": "median-sale-price-albert-eden-local-board-area.json"
+    },
+    {
+      "label": "Median sale price: Ashburton District",
+      "spec": "median-sale-price-ashburton-district.json"
+    },
+    {
+      "label": "Median sale price: Auckland",
+      "spec": "median-sale-price-auckland.json"
+    },
+    {
+      "label": "Median sale price: Buller District",
+      "spec": "median-sale-price-buller-district.json"
+    },
+    {
+      "label": "Median sale price: Carterton District",
+      "spec": "median-sale-price-carterton-district.json"
+    },
+    {
+      "label": "Median sale price: Central Hawke's Bay District",
+      "spec": "median-sale-price-central-hawke-s-bay-district.json"
+    },
+    {
+      "label": "Median sale price: Central Otago District",
+      "spec": "median-sale-price-central-otago-district.json"
+    },
+    {
+      "label": "Median sale price: Christchurch City",
+      "spec": "median-sale-price-christchurch-city.json"
+    },
+    {
+      "label": "Median sale price: Clutha District",
+      "spec": "median-sale-price-clutha-district.json"
+    },
+    {
+      "label": "Median sale price: Devonport-Takapuna Local Board Area",
+      "spec": "median-sale-price-devonport-takapuna-local-board-area.json"
+    },
+    {
+      "label": "Median sale price: Dunedin City",
+      "spec": "median-sale-price-dunedin-city.json"
+    },
+    {
+      "label": "Median sale price: Far North District",
+      "spec": "median-sale-price-far-north-district.json"
+    },
+    {
+      "label": "Median sale price: Franklin Local Board Area",
+      "spec": "median-sale-price-franklin-local-board-area.json"
+    },
+    {
+      "label": "Median sale price: Gisborne District",
+      "spec": "median-sale-price-gisborne-district.json"
+    },
+    {
+      "label": "Median sale price: Gore District",
+      "spec": "median-sale-price-gore-district.json"
+    },
+    {
+      "label": "Median sale price: Grey District",
+      "spec": "median-sale-price-grey-district.json"
+    },
+    {
+      "label": "Median sale price: Hamilton City",
+      "spec": "median-sale-price-hamilton-city.json"
+    },
+    {
+      "label": "Median sale price: Hastings District",
+      "spec": "median-sale-price-hastings-district.json"
+    },
+    {
+      "label": "Median sale price: Hauraki District",
+      "spec": "median-sale-price-hauraki-district.json"
+    },
+    {
+      "label": "Median sale price: Henderson-Massey Local Board Area",
+      "spec": "median-sale-price-henderson-massey-local-board-area.json"
+    },
+    {
+      "label": "Median sale price: Hibiscus and Bays Local Board Area",
+      "spec": "median-sale-price-hibiscus-and-bays-local-board-area.json"
+    },
+    {
+      "label": "Median sale price: Horowhenua District",
+      "spec": "median-sale-price-horowhenua-district.json"
+    },
+    {
+      "label": "Median sale price: Howick Local Board Area",
+      "spec": "median-sale-price-howick-local-board-area.json"
+    },
+    {
+      "label": "Median sale price: Hurunui District",
+      "spec": "median-sale-price-hurunui-district.json"
+    },
+    {
+      "label": "Median sale price: Invercargill City",
+      "spec": "median-sale-price-invercargill-city.json"
+    },
+    {
+      "label": "Median sale price: Kaikoura District",
+      "spec": "median-sale-price-kaikoura-district.json"
+    },
+    {
+      "label": "Median sale price: Kaipara District",
+      "spec": "median-sale-price-kaipara-district.json"
+    },
+    {
+      "label": "Median sale price: Kaipātiki Local Board Area",
+      "spec": "median-sale-price-kaip-tiki-local-board-area.json"
+    },
+    {
+      "label": "Median sale price: Kapiti Coast District",
+      "spec": "median-sale-price-kapiti-coast-district.json"
+    },
+    {
+      "label": "Median sale price: Kawerau District",
+      "spec": "median-sale-price-kawerau-district.json"
+    },
+    {
+      "label": "Median sale price: Lower Hutt City",
+      "spec": "median-sale-price-lower-hutt-city.json"
+    },
+    {
+      "label": "Median sale price: Mackenzie District",
+      "spec": "median-sale-price-mackenzie-district.json"
+    },
+    {
+      "label": "Median sale price: Manawatu District",
+      "spec": "median-sale-price-manawatu-district.json"
+    },
+    {
+      "label": "Median sale price: Manurewa Local Board Area",
+      "spec": "median-sale-price-manurewa-local-board-area.json"
+    },
+    {
+      "label": "Median sale price: Marlborough District",
+      "spec": "median-sale-price-marlborough-district.json"
+    },
+    {
+      "label": "Median sale price: Masterton District",
+      "spec": "median-sale-price-masterton-district.json"
+    },
+    {
+      "label": "Median sale price: Matamata-Piako District",
+      "spec": "median-sale-price-matamata-piako-district.json"
+    },
+    {
+      "label": "Median sale price: Maungakiekie-Tāmaki Local Board Area",
+      "spec": "median-sale-price-maungakiekie-t-maki-local-board-area.json"
+    },
+    {
+      "label": "Median sale price: Māngere-Ōtāhuhu Local Board Area",
+      "spec": "median-sale-price-m-ngere-t-huhu-local-board-area.json"
+    },
+    {
+      "label": "Median sale price: Napier City",
+      "spec": "median-sale-price-napier-city.json"
+    },
+    {
+      "label": "Median sale price: Nelson City",
+      "spec": "median-sale-price-nelson-city.json"
+    },
+    {
+      "label": "Median sale price: New Plymouth District",
+      "spec": "median-sale-price-new-plymouth-district.json"
+    },
+    {
+      "label": "Median sale price: Palmerston North City",
+      "spec": "median-sale-price-palmerston-north-city.json"
+    },
+    {
+      "label": "Median sale price: Papakura Local Board Area",
+      "spec": "median-sale-price-papakura-local-board-area.json"
+    },
+    {
+      "label": "Median sale price: Porirua City",
+      "spec": "median-sale-price-porirua-city.json"
+    },
+    {
+      "label": "Median sale price: Puketāpapa Local Board Area",
+      "spec": "median-sale-price-puket-papa-local-board-area.json"
+    },
+    {
+      "label": "Median sale price: Queenstown-Lakes District",
+      "spec": "median-sale-price-queenstown-lakes-district.json"
+    },
+    {
+      "label": "Median sale price: Rangitikei District",
+      "spec": "median-sale-price-rangitikei-district.json"
+    },
+    {
+      "label": "Median sale price: Rodney Local Board Area",
+      "spec": "median-sale-price-rodney-local-board-area.json"
+    },
+    {
+      "label": "Median sale price: Rotorua District",
+      "spec": "median-sale-price-rotorua-district.json"
+    },
+    {
+      "label": "Median sale price: Ruapehu District",
+      "spec": "median-sale-price-ruapehu-district.json"
+    },
+    {
+      "label": "Median sale price: Selwyn District",
+      "spec": "median-sale-price-selwyn-district.json"
+    },
+    {
+      "label": "Median sale price: South Taranaki District",
+      "spec": "median-sale-price-south-taranaki-district.json"
+    },
+    {
+      "label": "Median sale price: South Waikato District",
+      "spec": "median-sale-price-south-waikato-district.json"
+    },
+    {
+      "label": "Median sale price: South Wairarapa District",
+      "spec": "median-sale-price-south-wairarapa-district.json"
+    },
+    {
+      "label": "Median sale price: Southland District",
+      "spec": "median-sale-price-southland-district.json"
+    },
+    {
+      "label": "Median sale price: Stratford District",
+      "spec": "median-sale-price-stratford-district.json"
+    },
+    {
+      "label": "Median sale price: Tararua District",
+      "spec": "median-sale-price-tararua-district.json"
+    },
+    {
+      "label": "Median sale price: Tasman District",
+      "spec": "median-sale-price-tasman-district.json"
+    },
+    {
+      "label": "Median sale price: Taupo District",
+      "spec": "median-sale-price-taupo-district.json"
+    },
+    {
+      "label": "Median sale price: Tauranga City",
+      "spec": "median-sale-price-tauranga-city.json"
+    },
+    {
+      "label": "Median sale price: Thames-Coromandel District",
+      "spec": "median-sale-price-thames-coromandel-district.json"
+    },
+    {
+      "label": "Median sale price: Timaru District",
+      "spec": "median-sale-price-timaru-district.json"
+    },
+    {
+      "label": "Median sale price: Upper Harbour Local Board Area",
+      "spec": "median-sale-price-upper-harbour-local-board-area.json"
+    },
+    {
+      "label": "Median sale price: Upper Hutt City",
+      "spec": "median-sale-price-upper-hutt-city.json"
+    },
+    {
+      "label": "Median sale price: Waiheke Local Board Area",
+      "spec": "median-sale-price-waiheke-local-board-area.json"
+    },
+    {
+      "label": "Median sale price: Waikato District",
+      "spec": "median-sale-price-waikato-district.json"
+    },
+    {
+      "label": "Median sale price: Waimakariri District",
+      "spec": "median-sale-price-waimakariri-district.json"
+    },
+    {
+      "label": "Median sale price: Waimate District",
+      "spec": "median-sale-price-waimate-district.json"
+    },
+    {
+      "label": "Median sale price: Waipa District",
+      "spec": "median-sale-price-waipa-district.json"
+    },
+    {
+      "label": "Median sale price: Wairoa District",
+      "spec": "median-sale-price-wairoa-district.json"
+    },
+    {
+      "label": "Median sale price: Waitaki District",
+      "spec": "median-sale-price-waitaki-district.json"
+    },
+    {
+      "label": "Median sale price: Waitematā Local Board Area",
+      "spec": "median-sale-price-waitemat-local-board-area.json"
+    },
+    {
+      "label": "Median sale price: Waitomo District",
+      "spec": "median-sale-price-waitomo-district.json"
+    },
+    {
+      "label": "Median sale price: Waitākere Ranges Local Board Area",
+      "spec": "median-sale-price-wait-kere-ranges-local-board-area.json"
+    },
+    {
+      "label": "Median sale price: Wellington City",
+      "spec": "median-sale-price-wellington-city.json"
+    },
+    {
+      "label": "Median sale price: Western Bay of Plenty District",
+      "spec": "median-sale-price-western-bay-of-plenty-district.json"
+    },
+    {
+      "label": "Median sale price: Westland District",
+      "spec": "median-sale-price-westland-district.json"
+    },
+    {
+      "label": "Median sale price: Whakatane District",
+      "spec": "median-sale-price-whakatane-district.json"
+    },
+    {
+      "label": "Median sale price: Whanganui District",
+      "spec": "median-sale-price-whanganui-district.json"
+    },
+    {
+      "label": "Median sale price: Whangarei District",
+      "spec": "median-sale-price-whangarei-district.json"
+    },
+    {
+      "label": "Median sale price: Whau Local Board Area",
+      "spec": "median-sale-price-whau-local-board-area.json"
+    },
+    {
+      "label": "Median sale price: Ōpōtiki District",
+      "spec": "median-sale-price-p-tiki-district.json"
+    },
+    {
+      "label": "Median sale price: Ōrākei Local Board Area",
+      "spec": "median-sale-price-r-kei-local-board-area.json"
+    },
+    {
+      "label": "Median sale price: Ōtara-Papatoetoe Local Board Area",
+      "spec": "median-sale-price-tara-papatoetoe-local-board-area.json"
+    },
+    {
+      "label": "Median sale price: Ōtorohanga District",
+      "spec": "median-sale-price-torohanga-district.json"
+    },
+    {
+      "label": "Rent and price, indexed: New Zealand",
+      "spec": "rent-and-price-indexed-new-zealand.json"
+    },
+    {
+      "label": "Rent and price, indexed: Albert-Eden Local Board Area",
+      "spec": "rent-and-price-indexed-albert-eden-local-board-area.json"
+    },
+    {
+      "label": "Rent and price, indexed: Ashburton District",
+      "spec": "rent-and-price-indexed-ashburton-district.json"
+    },
+    {
+      "label": "Rent and price, indexed: Auckland",
+      "spec": "rent-and-price-indexed-auckland.json"
+    },
+    {
+      "label": "Rent and price, indexed: Buller District",
+      "spec": "rent-and-price-indexed-buller-district.json"
+    },
+    {
+      "label": "Rent and price, indexed: Carterton District",
+      "spec": "rent-and-price-indexed-carterton-district.json"
+    },
+    {
+      "label": "Rent and price, indexed: Central Hawke's Bay District",
+      "spec": "rent-and-price-indexed-central-hawke-s-bay-district.json"
+    },
+    {
+      "label": "Rent and price, indexed: Central Otago District",
+      "spec": "rent-and-price-indexed-central-otago-district.json"
+    },
+    {
+      "label": "Rent and price, indexed: Christchurch City",
+      "spec": "rent-and-price-indexed-christchurch-city.json"
+    },
+    {
+      "label": "Rent and price, indexed: Clutha District",
+      "spec": "rent-and-price-indexed-clutha-district.json"
+    },
+    {
+      "label": "Rent and price, indexed: Devonport-Takapuna Local Board Area",
+      "spec": "rent-and-price-indexed-devonport-takapuna-local-board-area.json"
+    },
+    {
+      "label": "Rent and price, indexed: Dunedin City",
+      "spec": "rent-and-price-indexed-dunedin-city.json"
+    },
+    {
+      "label": "Rent and price, indexed: Far North District",
+      "spec": "rent-and-price-indexed-far-north-district.json"
+    },
+    {
+      "label": "Rent and price, indexed: Franklin Local Board Area",
+      "spec": "rent-and-price-indexed-franklin-local-board-area.json"
+    },
+    {
+      "label": "Rent and price, indexed: Gisborne District",
+      "spec": "rent-and-price-indexed-gisborne-district.json"
+    },
+    {
+      "label": "Rent and price, indexed: Gore District",
+      "spec": "rent-and-price-indexed-gore-district.json"
+    },
+    {
+      "label": "Rent and price, indexed: Grey District",
+      "spec": "rent-and-price-indexed-grey-district.json"
+    },
+    {
+      "label": "Rent and price, indexed: Hamilton City",
+      "spec": "rent-and-price-indexed-hamilton-city.json"
+    },
+    {
+      "label": "Rent and price, indexed: Hastings District",
+      "spec": "rent-and-price-indexed-hastings-district.json"
+    },
+    {
+      "label": "Rent and price, indexed: Hauraki District",
+      "spec": "rent-and-price-indexed-hauraki-district.json"
+    },
+    {
+      "label": "Rent and price, indexed: Henderson-Massey Local Board Area",
+      "spec": "rent-and-price-indexed-henderson-massey-local-board-area.json"
+    },
+    {
+      "label": "Rent and price, indexed: Hibiscus and Bays Local Board Area",
+      "spec": "rent-and-price-indexed-hibiscus-and-bays-local-board-area.json"
+    },
+    {
+      "label": "Rent and price, indexed: Horowhenua District",
+      "spec": "rent-and-price-indexed-horowhenua-district.json"
+    },
+    {
+      "label": "Rent and price, indexed: Howick Local Board Area",
+      "spec": "rent-and-price-indexed-howick-local-board-area.json"
+    },
+    {
+      "label": "Rent and price, indexed: Hurunui District",
+      "spec": "rent-and-price-indexed-hurunui-district.json"
+    },
+    {
+      "label": "Rent and price, indexed: Invercargill City",
+      "spec": "rent-and-price-indexed-invercargill-city.json"
+    },
+    {
+      "label": "Rent and price, indexed: Kaikoura District",
+      "spec": "rent-and-price-indexed-kaikoura-district.json"
+    },
+    {
+      "label": "Rent and price, indexed: Kaipara District",
+      "spec": "rent-and-price-indexed-kaipara-district.json"
+    },
+    {
+      "label": "Rent and price, indexed: Kaipātiki Local Board Area",
+      "spec": "rent-and-price-indexed-kaip-tiki-local-board-area.json"
+    },
+    {
+      "label": "Rent and price, indexed: Kapiti Coast District",
+      "spec": "rent-and-price-indexed-kapiti-coast-district.json"
+    },
+    {
+      "label": "Rent and price, indexed: Kawerau District",
+      "spec": "rent-and-price-indexed-kawerau-district.json"
+    },
+    {
+      "label": "Rent and price, indexed: Lower Hutt City",
+      "spec": "rent-and-price-indexed-lower-hutt-city.json"
+    },
+    {
+      "label": "Rent and price, indexed: Mackenzie District",
+      "spec": "rent-and-price-indexed-mackenzie-district.json"
+    },
+    {
+      "label": "Rent and price, indexed: Manawatu District",
+      "spec": "rent-and-price-indexed-manawatu-district.json"
+    },
+    {
+      "label": "Rent and price, indexed: Manurewa Local Board Area",
+      "spec": "rent-and-price-indexed-manurewa-local-board-area.json"
+    },
+    {
+      "label": "Rent and price, indexed: Marlborough District",
+      "spec": "rent-and-price-indexed-marlborough-district.json"
+    },
+    {
+      "label": "Rent and price, indexed: Masterton District",
+      "spec": "rent-and-price-indexed-masterton-district.json"
+    },
+    {
+      "label": "Rent and price, indexed: Matamata-Piako District",
+      "spec": "rent-and-price-indexed-matamata-piako-district.json"
+    },
+    {
+      "label": "Rent and price, indexed: Maungakiekie-Tāmaki Local Board Area",
+      "spec": "rent-and-price-indexed-maungakiekie-t-maki-local-board-area.json"
+    },
+    {
+      "label": "Rent and price, indexed: Māngere-Ōtāhuhu Local Board Area",
+      "spec": "rent-and-price-indexed-m-ngere-t-huhu-local-board-area.json"
+    },
+    {
+      "label": "Rent and price, indexed: Napier City",
+      "spec": "rent-and-price-indexed-napier-city.json"
+    },
+    {
+      "label": "Rent and price, indexed: Nelson City",
+      "spec": "rent-and-price-indexed-nelson-city.json"
+    },
+    {
+      "label": "Rent and price, indexed: New Plymouth District",
+      "spec": "rent-and-price-indexed-new-plymouth-district.json"
+    },
+    {
+      "label": "Rent and price, indexed: Palmerston North City",
+      "spec": "rent-and-price-indexed-palmerston-north-city.json"
+    },
+    {
+      "label": "Rent and price, indexed: Papakura Local Board Area",
+      "spec": "rent-and-price-indexed-papakura-local-board-area.json"
+    },
+    {
+      "label": "Rent and price, indexed: Porirua City",
+      "spec": "rent-and-price-indexed-porirua-city.json"
+    },
+    {
+      "label": "Rent and price, indexed: Puketāpapa Local Board Area",
+      "spec": "rent-and-price-indexed-puket-papa-local-board-area.json"
+    },
+    {
+      "label": "Rent and price, indexed: Queenstown-Lakes District",
+      "spec": "rent-and-price-indexed-queenstown-lakes-district.json"
+    },
+    {
+      "label": "Rent and price, indexed: Rangitikei District",
+      "spec": "rent-and-price-indexed-rangitikei-district.json"
+    },
+    {
+      "label": "Rent and price, indexed: Rodney Local Board Area",
+      "spec": "rent-and-price-indexed-rodney-local-board-area.json"
+    },
+    {
+      "label": "Rent and price, indexed: Rotorua District",
+      "spec": "rent-and-price-indexed-rotorua-district.json"
+    },
+    {
+      "label": "Rent and price, indexed: Ruapehu District",
+      "spec": "rent-and-price-indexed-ruapehu-district.json"
+    },
+    {
+      "label": "Rent and price, indexed: Selwyn District",
+      "spec": "rent-and-price-indexed-selwyn-district.json"
+    },
+    {
+      "label": "Rent and price, indexed: South Taranaki District",
+      "spec": "rent-and-price-indexed-south-taranaki-district.json"
+    },
+    {
+      "label": "Rent and price, indexed: South Waikato District",
+      "spec": "rent-and-price-indexed-south-waikato-district.json"
+    },
+    {
+      "label": "Rent and price, indexed: South Wairarapa District",
+      "spec": "rent-and-price-indexed-south-wairarapa-district.json"
+    },
+    {
+      "label": "Rent and price, indexed: Southland District",
+      "spec": "rent-and-price-indexed-southland-district.json"
+    },
+    {
+      "label": "Rent and price, indexed: Stratford District",
+      "spec": "rent-and-price-indexed-stratford-district.json"
+    },
+    {
+      "label": "Rent and price, indexed: Tararua District",
+      "spec": "rent-and-price-indexed-tararua-district.json"
+    },
+    {
+      "label": "Rent and price, indexed: Tasman District",
+      "spec": "rent-and-price-indexed-tasman-district.json"
+    },
+    {
+      "label": "Rent and price, indexed: Taupo District",
+      "spec": "rent-and-price-indexed-taupo-district.json"
+    },
+    {
+      "label": "Rent and price, indexed: Tauranga City",
+      "spec": "rent-and-price-indexed-tauranga-city.json"
+    },
+    {
+      "label": "Rent and price, indexed: Thames-Coromandel District",
+      "spec": "rent-and-price-indexed-thames-coromandel-district.json"
+    },
+    {
+      "label": "Rent and price, indexed: Timaru District",
+      "spec": "rent-and-price-indexed-timaru-district.json"
+    },
+    {
+      "label": "Rent and price, indexed: Upper Harbour Local Board Area",
+      "spec": "rent-and-price-indexed-upper-harbour-local-board-area.json"
+    },
+    {
+      "label": "Rent and price, indexed: Upper Hutt City",
+      "spec": "rent-and-price-indexed-upper-hutt-city.json"
+    },
+    {
+      "label": "Rent and price, indexed: Waiheke Local Board Area",
+      "spec": "rent-and-price-indexed-waiheke-local-board-area.json"
+    },
+    {
+      "label": "Rent and price, indexed: Waikato District",
+      "spec": "rent-and-price-indexed-waikato-district.json"
+    },
+    {
+      "label": "Rent and price, indexed: Waimakariri District",
+      "spec": "rent-and-price-indexed-waimakariri-district.json"
+    },
+    {
+      "label": "Rent and price, indexed: Waimate District",
+      "spec": "rent-and-price-indexed-waimate-district.json"
+    },
+    {
+      "label": "Rent and price, indexed: Waipa District",
+      "spec": "rent-and-price-indexed-waipa-district.json"
+    },
+    {
+      "label": "Rent and price, indexed: Wairoa District",
+      "spec": "rent-and-price-indexed-wairoa-district.json"
+    },
+    {
+      "label": "Rent and price, indexed: Waitaki District",
+      "spec": "rent-and-price-indexed-waitaki-district.json"
+    },
+    {
+      "label": "Rent and price, indexed: Waitematā Local Board Area",
+      "spec": "rent-and-price-indexed-waitemat-local-board-area.json"
+    },
+    {
+      "label": "Rent and price, indexed: Waitomo District",
+      "spec": "rent-and-price-indexed-waitomo-district.json"
+    },
+    {
+      "label": "Rent and price, indexed: Waitākere Ranges Local Board Area",
+      "spec": "rent-and-price-indexed-wait-kere-ranges-local-board-area.json"
+    },
+    {
+      "label": "Rent and price, indexed: Wellington City",
+      "spec": "rent-and-price-indexed-wellington-city.json"
+    },
+    {
+      "label": "Rent and price, indexed: Western Bay of Plenty District",
+      "spec": "rent-and-price-indexed-western-bay-of-plenty-district.json"
+    },
+    {
+      "label": "Rent and price, indexed: Westland District",
+      "spec": "rent-and-price-indexed-westland-district.json"
+    },
+    {
+      "label": "Rent and price, indexed: Whakatane District",
+      "spec": "rent-and-price-indexed-whakatane-district.json"
+    },
+    {
+      "label": "Rent and price, indexed: Whanganui District",
+      "spec": "rent-and-price-indexed-whanganui-district.json"
+    },
+    {
+      "label": "Rent and price, indexed: Whangarei District",
+      "spec": "rent-and-price-indexed-whangarei-district.json"
+    },
+    {
+      "label": "Rent and price, indexed: Whau Local Board Area",
+      "spec": "rent-and-price-indexed-whau-local-board-area.json"
+    },
+    {
+      "label": "Rent and price, indexed: Ōpōtiki District",
+      "spec": "rent-and-price-indexed-p-tiki-district.json"
+    },
+    {
+      "label": "Rent and price, indexed: Ōrākei Local Board Area",
+      "spec": "rent-and-price-indexed-r-kei-local-board-area.json"
+    },
+    {
+      "label": "Rent and price, indexed: Ōtara-Papatoetoe Local Board Area",
+      "spec": "rent-and-price-indexed-tara-papatoetoe-local-board-area.json"
+    },
+    {
+      "label": "Rent and price, indexed: Ōtorohanga District",
+      "spec": "rent-and-price-indexed-torohanga-district.json"
+    }
+  ],
+  "data": "data.csv",
+  "image": "housing_yield_history.png",
+  "image_alt": "Gross rental yield Per cent a year, quarterly. New-tenancy rent × 52 ÷ median sale price; costs and tax excluded. Sources: MBIE, HUD.",
+  "real": {
+    "cpi": "cpi.json",
+    "label": "September 2026 prices"
+  },
+  "pick": {
+    "labels": ["Place 1", "Place 2", "Place 3", "Place 4", "Place 5"],
+    "title": "Rents, prices and gross rental yields by place",
+    "subtitle": "Tenancy Services bond data (MBIE) and Ministry of Housing and Urban Development (HUD)",
+    "palette": ["#12243D", "#0E6B6B", "#C8781E", "#6C8EBF", "#7E8C3A", "#9B5C7E", "#8A8781"],
+    "margin_r": 24,
+    "default": [0, 3, 76, 8, 11],
+    "dims": ["gross yield percent", "gross yield percent", "gross yield percent", "gross yield percent", "gross yield percent", "gross yield percent", "gross yield percent", "gross yield percent", "gross yield percent", "gross yield percent", "gross yield percent", "gross yield percent", "gross yield percent", "gross yield percent", "gross yield percent", "gross yield percent", "gross yield percent", "gross yield percent", "gross yield percent", "gross yield percent", "gross yield percent", "gross yield percent", "gross yield percent", "gross yield percent", "gross yield percent", "gross yield percent", "gross yield percent", "gross yield percent", "gross yield percent", "gross yield percent", "gross yield percent", "gross yield percent", "gross yield percent", "gross yield percent", "gross yield percent", "gross yield percent", "gross yield percent", "gross yield percent", "gross yield percent", "gross yield percent", "gross yield percent", "gross yield percent", "gross yield percent", "gross yield percent", "gross yield percent", "gross yield percent", "gross yield percent", "gross yield percent", "gross yield percent", "gross yield percent", "gross yield percent", "gross yield percent", "gross yield percent", "gross yield percent", "gross yield percent", "gross yield percent", "gross yield percent", "gross yield percent", "gross yield percent", "gross yield percent", "gross yield percent", "gross yield percent", "gross yield percent", "gross yield percent", "gross yield percent", "gross yield percent", "gross yield percent", "gross yield percent", "gross yield percent", "gross yield percent", "gross yield percent", "gross yield percent", "gross yield percent", "gross yield percent", "gross yield percent", "gross yield percent", "gross yield percent", "gross yield percent", "gross yield percent", "gross yield percent", "gross yield percent", "gross yield percent", "gross yield percent", "gross yield percent", "gross yield percent", "gross yield percent", "gross yield percent", "NZ dollars per week", "NZ dollars per week", "NZ dollars per week", "NZ dollars per week", "NZ dollars per week", "NZ dollars per week", "NZ dollars per week", "NZ dollars per week", "NZ dollars per week", "NZ dollars per week", "NZ dollars per week", "NZ dollars per week", "NZ dollars per week", "NZ dollars per week", "NZ dollars per week", "NZ dollars per week", "NZ dollars per week", "NZ dollars per week", "NZ dollars per week", "NZ dollars per week", "NZ dollars per week", "NZ dollars per week", "NZ dollars per week", "NZ dollars per week", "NZ dollars per week", "NZ dollars per week", "NZ dollars per week", "NZ dollars per week", "NZ dollars per week", "NZ dollars per week", "NZ dollars per week", "NZ dollars per week", "NZ dollars per week", "NZ dollars per week", "NZ dollars per week", "NZ dollars per week", "NZ dollars per week", "NZ dollars per week", "NZ dollars per week", "NZ dollars per week", "NZ dollars per week", "NZ dollars per week", "NZ dollars per week", "NZ dollars per week", "NZ dollars per week", "NZ dollars per week", "NZ dollars per week", "NZ dollars per week", "NZ dollars per week", "NZ dollars per week", "NZ dollars per week", "NZ dollars per week", "NZ dollars per week", "NZ dollars per week", "NZ dollars per week", "NZ dollars per week", "NZ dollars per week", "NZ dollars per week", "NZ dollars per week", "NZ dollars per week", "NZ dollars per week", "NZ dollars per week", "NZ dollars per week", "NZ dollars per week", "NZ dollars per week", "NZ dollars per week", "NZ dollars per week", "NZ dollars per week", "NZ dollars per week", "NZ dollars per week", "NZ dollars per week", "NZ dollars per week", "NZ dollars per week", "NZ dollars per week", "NZ dollars per week", "NZ dollars per week", "NZ dollars per week", "NZ dollars per week", "NZ dollars per week", "NZ dollars per week", "NZ dollars per week", "NZ dollars per week", "NZ dollars per week", "NZ dollars per week", "NZ dollars per week", "NZ dollars per week", "NZ dollars per week", "NZ dollars", "NZ dollars", "NZ dollars", "NZ dollars", "NZ dollars", "NZ dollars", "NZ dollars", "NZ dollars", "NZ dollars", "NZ dollars", "NZ dollars", "NZ dollars", "NZ dollars", "NZ dollars", "NZ dollars", "NZ dollars", "NZ dollars", "NZ dollars", "NZ dollars", "NZ dollars", "NZ dollars", "NZ dollars", "NZ dollars", "NZ dollars", "NZ dollars", "NZ dollars", "NZ dollars", "NZ dollars", "NZ dollars", "NZ dollars", "NZ dollars", "NZ dollars", "NZ dollars", "NZ dollars", "NZ dollars", "NZ dollars", "NZ dollars", "NZ dollars", "NZ dollars", "NZ dollars", "NZ dollars", "NZ dollars", "NZ dollars", "NZ dollars", "NZ dollars", "NZ dollars", "NZ dollars", "NZ dollars", "NZ dollars", "NZ dollars", "NZ dollars", "NZ dollars", "NZ dollars", "NZ dollars", "NZ dollars", "NZ dollars", "NZ dollars", "NZ dollars", "NZ dollars", "NZ dollars", "NZ dollars", "NZ dollars", "NZ dollars", "NZ dollars", "NZ dollars", "NZ dollars", "NZ dollars", "NZ dollars", "NZ dollars", "NZ dollars", "NZ dollars", "NZ dollars", "NZ dollars", "NZ dollars", "NZ dollars", "NZ dollars", "NZ dollars", "NZ dollars", "NZ dollars", "NZ dollars", "NZ dollars", "NZ dollars", "NZ dollars", "NZ dollars", "NZ dollars", "NZ dollars", "NZ dollars", "index (first matched quarter = 100)", "index (first matched quarter = 100)", "index (first matched quarter = 100)", "index (first matched quarter = 100)", "index (first matched quarter = 100)", "index (first matched quarter = 100)", "index (first matched quarter = 100)", "index (first matched quarter = 100)", "index (first matched quarter = 100)", "index (first matched quarter = 100)", "index (first matched quarter = 100)", "index (first matched quarter = 100)", "index (first matched quarter = 100)", "index (first matched quarter = 100)", "index (first matched quarter = 100)", "index (first matched quarter = 100)", "index (first matched quarter = 100)", "index (first matched quarter = 100)", "index (first matched quarter = 100)", "index (first matched quarter = 100)", "index (first matched quarter = 100)", "index (first matched quarter = 100)", "index (first matched quarter = 100)", "index (first matched quarter = 100)", "index (first matched quarter = 100)", "index (first matched quarter = 100)", "index (first matched quarter = 100)", "index (first matched quarter = 100)", "index (first matched quarter = 100)", "index (first matched quarter = 100)", "index (first matched quarter = 100)", "index (first matched quarter = 100)", "index (first matched quarter = 100)", "index (first matched quarter = 100)", "index (first matched quarter = 100)", "index (first matched quarter = 100)", "index (first matched quarter = 100)", "index (first matched quarter = 100)", "index (first matched quarter = 100)", "index (first matched quarter = 100)", "index (first matched quarter = 100)", "index (first matched quarter = 100)", "index (first matched quarter = 100)", "index (first matched quarter = 100)", "index (first matched quarter = 100)", "index (first matched quarter = 100)", "index (first matched quarter = 100)", "index (first matched quarter = 100)", "index (first matched quarter = 100)", "index (first matched quarter = 100)", "index (first matched quarter = 100)", "index (first matched quarter = 100)", "index (first matched quarter = 100)", "index (first matched quarter = 100)", "index (first matched quarter = 100)", "index (first matched quarter = 100)", "index (first matched quarter = 100)", "index (first matched quarter = 100)", "index (first matched quarter = 100)", "index (first matched quarter = 100)", "index (first matched quarter = 100)", "index (first matched quarter = 100)", "index (first matched quarter = 100)", "index (first matched quarter = 100)", "index (first matched quarter = 100)", "index (first matched quarter = 100)", "index (first matched quarter = 100)", "index (first matched quarter = 100)", "index (first matched quarter = 100)", "index (first matched quarter = 100)", "index (first matched quarter = 100)", "index (first matched quarter = 100)", "index (first matched quarter = 100)", "index (first matched quarter = 100)", "index (first matched quarter = 100)", "index (first matched quarter = 100)", "index (first matched quarter = 100)", "index (first matched quarter = 100)", "index (first matched quarter = 100)", "index (first matched quarter = 100)", "index (first matched quarter = 100)", "index (first matched quarter = 100)", "index (first matched quarter = 100)", "index (first matched quarter = 100)", "index (first matched quarter = 100)", "index (first matched quarter = 100)", "index (first matched quarter = 100)"],
+    "groups": ["Gross rental yield", "Gross rental yield", "Gross rental yield", "Gross rental yield", "Gross rental yield", "Gross rental yield", "Gross rental yield", "Gross rental yield", "Gross rental yield", "Gross rental yield", "Gross rental yield", "Gross rental yield", "Gross rental yield", "Gross rental yield", "Gross rental yield", "Gross rental yield", "Gross rental yield", "Gross rental yield", "Gross rental yield", "Gross rental yield", "Gross rental yield", "Gross rental yield", "Gross rental yield", "Gross rental yield", "Gross rental yield", "Gross rental yield", "Gross rental yield", "Gross rental yield", "Gross rental yield", "Gross rental yield", "Gross rental yield", "Gross rental yield", "Gross rental yield", "Gross rental yield", "Gross rental yield", "Gross rental yield", "Gross rental yield", "Gross rental yield", "Gross rental yield", "Gross rental yield", "Gross rental yield", "Gross rental yield", "Gross rental yield", "Gross rental yield", "Gross rental yield", "Gross rental yield", "Gross rental yield", "Gross rental yield", "Gross rental yield", "Gross rental yield", "Gross rental yield", "Gross rental yield", "Gross rental yield", "Gross rental yield", "Gross rental yield", "Gross rental yield", "Gross rental yield", "Gross rental yield", "Gross rental yield", "Gross rental yield", "Gross rental yield", "Gross rental yield", "Gross rental yield", "Gross rental yield", "Gross rental yield", "Gross rental yield", "Gross rental yield", "Gross rental yield", "Gross rental yield", "Gross rental yield", "Gross rental yield", "Gross rental yield", "Gross rental yield", "Gross rental yield", "Gross rental yield", "Gross rental yield", "Gross rental yield", "Gross rental yield", "Gross rental yield", "Gross rental yield", "Gross rental yield", "Gross rental yield", "Gross rental yield", "Gross rental yield", "Gross rental yield", "Gross rental yield", "Gross rental yield", "Weekly rent", "Weekly rent", "Weekly rent", "Weekly rent", "Weekly rent", "Weekly rent", "Weekly rent", "Weekly rent", "Weekly rent", "Weekly rent", "Weekly rent", "Weekly rent", "Weekly rent", "Weekly rent", "Weekly rent", "Weekly rent", "Weekly rent", "Weekly rent", "Weekly rent", "Weekly rent", "Weekly rent", "Weekly rent", "Weekly rent", "Weekly rent", "Weekly rent", "Weekly rent", "Weekly rent", "Weekly rent", "Weekly rent", "Weekly rent", "Weekly rent", "Weekly rent", "Weekly rent", "Weekly rent", "Weekly rent", "Weekly rent", "Weekly rent", "Weekly rent", "Weekly rent", "Weekly rent", "Weekly rent", "Weekly rent", "Weekly rent", "Weekly rent", "Weekly rent", "Weekly rent", "Weekly rent", "Weekly rent", "Weekly rent", "Weekly rent", "Weekly rent", "Weekly rent", "Weekly rent", "Weekly rent", "Weekly rent", "Weekly rent", "Weekly rent", "Weekly rent", "Weekly rent", "Weekly rent", "Weekly rent", "Weekly rent", "Weekly rent", "Weekly rent", "Weekly rent", "Weekly rent", "Weekly rent", "Weekly rent", "Weekly rent", "Weekly rent", "Weekly rent", "Weekly rent", "Weekly rent", "Weekly rent", "Weekly rent", "Weekly rent", "Weekly rent", "Weekly rent", "Weekly rent", "Weekly rent", "Weekly rent", "Weekly rent", "Weekly rent", "Weekly rent", "Weekly rent", "Weekly rent", "Weekly rent", "Median sale price", "Median sale price", "Median sale price", "Median sale price", "Median sale price", "Median sale price", "Median sale price", "Median sale price", "Median sale price", "Median sale price", "Median sale price", "Median sale price", "Median sale price", "Median sale price", "Median sale price", "Median sale price", "Median sale price", "Median sale price", "Median sale price", "Median sale price", "Median sale price", "Median sale price", "Median sale price", "Median sale price", "Median sale price", "Median sale price", "Median sale price", "Median sale price", "Median sale price", "Median sale price", "Median sale price", "Median sale price", "Median sale price", "Median sale price", "Median sale price", "Median sale price", "Median sale price", "Median sale price", "Median sale price", "Median sale price", "Median sale price", "Median sale price", "Median sale price", "Median sale price", "Median sale price", "Median sale price", "Median sale price", "Median sale price", "Median sale price", "Median sale price", "Median sale price", "Median sale price", "Median sale price", "Median sale price", "Median sale price", "Median sale price", "Median sale price", "Median sale price", "Median sale price", "Median sale price", "Median sale price", "Median sale price", "Median sale price", "Median sale price", "Median sale price", "Median sale price", "Median sale price", "Median sale price", "Median sale price", "Median sale price", "Median sale price", "Median sale price", "Median sale price", "Median sale price", "Median sale price", "Median sale price", "Median sale price", "Median sale price", "Median sale price", "Median sale price", "Median sale price", "Median sale price", "Median sale price", "Median sale price", "Median sale price", "Median sale price", "Median sale price", "Rent and price, indexed", "Rent and price, indexed", "Rent and price, indexed", "Rent and price, indexed", "Rent and price, indexed", "Rent and price, indexed", "Rent and price, indexed", "Rent and price, indexed", "Rent and price, indexed", "Rent and price, indexed", "Rent and price, indexed", "Rent and price, indexed", "Rent and price, indexed", "Rent and price, indexed", "Rent and price, indexed", "Rent and price, indexed", "Rent and price, indexed", "Rent and price, indexed", "Rent and price, indexed", "Rent and price, indexed", "Rent and price, indexed", "Rent and price, indexed", "Rent and price, indexed", "Rent and price, indexed", "Rent and price, indexed", "Rent and price, indexed", "Rent and price, indexed", "Rent and price, indexed", "Rent and price, indexed", "Rent and price, indexed", "Rent and price, indexed", "Rent and price, indexed", "Rent and price, indexed", "Rent and price, indexed", "Rent and price, indexed", "Rent and price, indexed", "Rent and price, indexed", "Rent and price, indexed", "Rent and price, indexed", "Rent and price, indexed", "Rent and price, indexed", "Rent and price, indexed", "Rent and price, indexed", "Rent and price, indexed", "Rent and price, indexed", "Rent and price, indexed", "Rent and price, indexed", "Rent and price, indexed", "Rent and price, indexed", "Rent and price, indexed", "Rent and price, indexed", "Rent and price, indexed", "Rent and price, indexed", "Rent and price, indexed", "Rent and price, indexed", "Rent and price, indexed", "Rent and price, indexed", "Rent and price, indexed", "Rent and price, indexed", "Rent and price, indexed", "Rent and price, indexed", "Rent and price, indexed", "Rent and price, indexed", "Rent and price, indexed", "Rent and price, indexed", "Rent and price, indexed", "Rent and price, indexed", "Rent and price, indexed", "Rent and price, indexed", "Rent and price, indexed", "Rent and price, indexed", "Rent and price, indexed", "Rent and price, indexed", "Rent and price, indexed", "Rent and price, indexed", "Rent and price, indexed", "Rent and price, indexed", "Rent and price, indexed", "Rent and price, indexed", "Rent and price, indexed", "Rent and price, indexed", "Rent and price, indexed", "Rent and price, indexed", "Rent and price, indexed", "Rent and price, indexed", "Rent and price, indexed", "Rent and price, indexed"],
+    "items": ["New Zealand", "Albert-Eden Local Board Area", "Ashburton District", "Auckland", "Buller District", "Carterton District", "Central Hawke's Bay District", "Central Otago District", "Christchurch City", "Clutha District", "Devonport-Takapuna Local Board Area", "Dunedin City", "Far North District", "Franklin Local Board Area", "Gisborne District", "Gore District", "Grey District", "Hamilton City", "Hastings District", "Hauraki District", "Henderson-Massey Local Board Area", "Hibiscus and Bays Local Board Area", "Horowhenua District", "Howick Local Board Area", "Hurunui District", "Invercargill City", "Kaikoura District", "Kaipara District", "Kaipātiki Local Board Area", "Kapiti Coast District", "Kawerau District", "Lower Hutt City", "Mackenzie District", "Manawatu District", "Manurewa Local Board Area", "Marlborough District", "Masterton District", "Matamata-Piako District", "Maungakiekie-Tāmaki Local Board Area", "Māngere-Ōtāhuhu Local Board Area", "Napier City", "Nelson City", "New Plymouth District", "Palmerston North City", "Papakura Local Board Area", "Porirua City", "Puketāpapa Local Board Area", "Queenstown-Lakes District", "Rangitikei District", "Rodney Local Board Area", "Rotorua District", "Ruapehu District", "Selwyn District", "South Taranaki District", "South Waikato District", "South Wairarapa District", "Southland District", "Stratford District", "Tararua District", "Tasman District", "Taupo District", "Tauranga City", "Thames-Coromandel District", "Timaru District", "Upper Harbour Local Board Area", "Upper Hutt City", "Waiheke Local Board Area", "Waikato District", "Waimakariri District", "Waimate District", "Waipa District", "Wairoa District", "Waitaki District", "Waitematā Local Board Area", "Waitomo District", "Waitākere Ranges Local Board Area", "Wellington City", "Western Bay of Plenty District", "Westland District", "Whakatane District", "Whanganui District", "Whangarei District", "Whau Local Board Area", "Ōpōtiki District", "Ōrākei Local Board Area", "Ōtara-Papatoetoe Local Board Area", "Ōtorohanga District", "New Zealand", "Albert-Eden Local Board Area", "Ashburton District", "Auckland", "Buller District", "Carterton District", "Central Hawke's Bay District", "Central Otago District", "Christchurch City", "Clutha District", "Devonport-Takapuna Local Board Area", "Dunedin City", "Far North District", "Franklin Local Board Area", "Gisborne District", "Gore District", "Grey District", "Hamilton City", "Hastings District", "Hauraki District", "Henderson-Massey Local Board Area", "Hibiscus and Bays Local Board Area", "Horowhenua District", "Howick Local Board Area", "Hurunui District", "Invercargill City", "Kaikoura District", "Kaipara District", "Kaipātiki Local Board Area", "Kapiti Coast District", "Kawerau District", "Lower Hutt City", "Mackenzie District", "Manawatu District", "Manurewa Local Board Area", "Marlborough District", "Masterton District", "Matamata-Piako District", "Maungakiekie-Tāmaki Local Board Area", "Māngere-Ōtāhuhu Local Board Area", "Napier City", "Nelson City", "New Plymouth District", "Palmerston North City", "Papakura Local Board Area", "Porirua City", "Puketāpapa Local Board Area", "Queenstown-Lakes District", "Rangitikei District", "Rodney Local Board Area", "Rotorua District", "Ruapehu District", "Selwyn District", "South Taranaki District", "South Waikato District", "South Wairarapa District", "Southland District", "Stratford District", "Tararua District", "Tasman District", "Taupo District", "Tauranga City", "Thames-Coromandel District", "Timaru District", "Upper Harbour Local Board Area", "Upper Hutt City", "Waiheke Local Board Area", "Waikato District", "Waimakariri District", "Waimate District", "Waipa District", "Wairoa District", "Waitaki District", "Waitematā Local Board Area", "Waitomo District", "Waitākere Ranges Local Board Area", "Wellington City", "Western Bay of Plenty District", "Westland District", "Whakatane District", "Whanganui District", "Whangarei District", "Whau Local Board Area", "Ōpōtiki District", "Ōrākei Local Board Area", "Ōtara-Papatoetoe Local Board Area", "Ōtorohanga District", "New Zealand", "Albert-Eden Local Board Area", "Ashburton District", "Auckland", "Buller District", "Carterton District", "Central Hawke's Bay District", "Central Otago District", "Christchurch City", "Clutha District", "Devonport-Takapuna Local Board Area", "Dunedin City", "Far North District", "Franklin Local Board Area", "Gisborne District", "Gore District", "Grey District", "Hamilton City", "Hastings District", "Hauraki District", "Henderson-Massey Local Board Area", "Hibiscus and Bays Local Board Area", "Horowhenua District", "Howick Local Board Area", "Hurunui District", "Invercargill City", "Kaikoura District", "Kaipara District", "Kaipātiki Local Board Area", "Kapiti Coast District", "Kawerau District", "Lower Hutt City", "Mackenzie District", "Manawatu District", "Manurewa Local Board Area", "Marlborough District", "Masterton District", "Matamata-Piako District", "Maungakiekie-Tāmaki Local Board Area", "Māngere-Ōtāhuhu Local Board Area", "Napier City", "Nelson City", "New Plymouth District", "Palmerston North City", "Papakura Local Board Area", "Porirua City", "Puketāpapa Local Board Area", "Queenstown-Lakes District", "Rangitikei District", "Rodney Local Board Area", "Rotorua District", "Ruapehu District", "Selwyn District", "South Taranaki District", "South Waikato District", "South Wairarapa District", "Southland District", "Stratford District", "Tararua District", "Tasman District", "Taupo District", "Tauranga City", "Thames-Coromandel District", "Timaru District", "Upper Harbour Local Board Area", "Upper Hutt City", "Waiheke Local Board Area", "Waikato District", "Waimakariri District", "Waimate District", "Waipa District", "Wairoa District", "Waitaki District", "Waitematā Local Board Area", "Waitomo District", "Waitākere Ranges Local Board Area", "Wellington City", "Western Bay of Plenty District", "Westland District", "Whakatane District", "Whanganui District", "Whangarei District", "Whau Local Board Area", "Ōpōtiki District", "Ōrākei Local Board Area", "Ōtara-Papatoetoe Local Board Area", "Ōtorohanga District", "New Zealand", "Albert-Eden Local Board Area", "Ashburton District", "Auckland", "Buller District", "Carterton District", "Central Hawke's Bay District", "Central Otago District", "Christchurch City", "Clutha District", "Devonport-Takapuna Local Board Area", "Dunedin City", "Far North District", "Franklin Local Board Area", "Gisborne District", "Gore District", "Grey District", "Hamilton City", "Hastings District", "Hauraki District", "Henderson-Massey Local Board Area", "Hibiscus and Bays Local Board Area", "Horowhenua District", "Howick Local Board Area", "Hurunui District", "Invercargill City", "Kaikoura District", "Kaipara District", "Kaipātiki Local Board Area", "Kapiti Coast District", "Kawerau District", "Lower Hutt City", "Mackenzie District", "Manawatu District", "Manurewa Local Board Area", "Marlborough District", "Masterton District", "Matamata-Piako District", "Maungakiekie-Tāmaki Local Board Area", "Māngere-Ōtāhuhu Local Board Area", "Napier City", "Nelson City", "New Plymouth District", "Palmerston North City", "Papakura Local Board Area", "Porirua City", "Puketāpapa Local Board Area", "Queenstown-Lakes District", "Rangitikei District", "Rodney Local Board Area", "Rotorua District", "Ruapehu District", "Selwyn District", "South Taranaki District", "South Waikato District", "South Wairarapa District", "Southland District", "Stratford District", "Tararua District", "Tasman District", "Taupo District", "Tauranga City", "Thames-Coromandel District", "Timaru District", "Upper Harbour Local Board Area", "Upper Hutt City", "Waiheke Local Board Area", "Waikato District", "Waimakariri District", "Waimate District", "Waipa District", "Wairoa District", "Waitaki District", "Waitematā Local Board Area", "Waitomo District", "Waitākere Ranges Local Board Area", "Wellington City", "Western Bay of Plenty District", "Westland District", "Whakatane District", "Whanganui District", "Whangarei District", "Whau Local Board Area", "Ōpōtiki District", "Ōrākei Local Board Area", "Ōtara-Papatoetoe Local Board Area", "Ōtorohanga District"],
+    "group_label": "Chart",
+    "group_names": {
+      "Gross rental yield": "Gross rental yield",
+      "Weekly rent": "Weekly rent",
+      "Median sale price": "Median sale price",
+      "Rent and price, indexed": "Rent and price, indexed"
+    }
+  }
+}

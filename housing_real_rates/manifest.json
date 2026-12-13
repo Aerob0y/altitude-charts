@@ -1,0 +1,24 @@
+{
+  "name": "housing_real_rates",
+  "title": "Mortgage rates after inflation",
+  "source": "Reserve Bank of New Zealand and Stats NZ",
+  "note": "Expected real rates subtract the RBNZ Survey of Expectations' two-year-ahead inflation forecast from the mortgage rate. Realised rates subtract the annual inflation that followed over the next two years. The chart uses the advertised two-year fixed rate from December 2004 and the floating rate before then. Positive windfalls mean inflation was higher than expected, reducing the real burden on borrowers. The last two years have no realised result yet.",
+  "updated": "2026-11-23",
+  "views": [
+    {
+      "label": "Mortgage rates after inflation",
+      "spec": "mortgage-rates-after-inflation.json"
+    },
+    {
+      "label": "Expected and actual inflation",
+      "spec": "expected-and-actual-inflation.json"
+    },
+    {
+      "label": "Borrowers' windfall",
+      "spec": "borrowers-windfall.json"
+    }
+  ],
+  "data": "data.csv",
+  "image": "housing_real_rates.png",
+  "image_alt": "Mortgage rates after inflation Per cent a year, quarterly. Two-year fixed rate from December 2004; floating rate before then. Source: RBNZ and Stats NZ."
+}

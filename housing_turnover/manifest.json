@@ -1,0 +1,24 @@
+{
+  "name": "housing_turnover",
+  "title": "Homes sold each year",
+  "source": "Ministry of Housing and Urban Development (HUD) and Stats NZ Census",
+  "note": "Sales are homes sold in the latest 12 months. The turnover rate divides them by Census occupied dwellings. Household counts are interpolated between the 2013, 2018 and 2023 Censuses, then held flat after 2023.",
+  "updated": "2026-11-23",
+  "views": [
+    {
+      "label": "Homes sold each year",
+      "spec": "homes-sold-each-year.json"
+    },
+    {
+      "label": "Share of homes sold each year",
+      "spec": "share-of-homes-sold-each-year.json"
+    },
+    {
+      "label": "Share of homes sold, by district",
+      "spec": "share-of-homes-sold-by-district.json"
+    }
+  ],
+  "data": "data.csv",
+  "image": "housing_turnover.png",
+  "image_alt": "Homes sold each year Homes sold in the latest 12 months, number. Source: HUD."
+}

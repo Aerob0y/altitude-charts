@@ -3,7 +3,7 @@
   "title": "Accommodation: the latest year",
   "source": "Stats NZ accommodation data",
   "note": "Compare monthly domestic and international guest nights, occupancy and capacity utilisation for New Zealand or a regional tourism organisation.",
-  "updated": "2026-11-13",
+  "updated": "2026-12-14",
   "views": [
     {
       "label": "Guest nights by region",
@@ -24,5 +24,5 @@
   ],
   "data": "data.csv",
   "image": "adp_year.png",
-  "image_alt": "Accommodation: the latest year Change in guest nights, %, Oct 2025 to Sept 2026 against the 12 months before · Source: Stats NZ accommodation data"
+  "image_alt": "Accommodation: the latest year Change in guest nights, %, Nov 2025 to Oct 2026 against the 12 months before · Source: Stats NZ accommodation data"
 }

@@ -3,7 +3,7 @@
   "title": "Jet fuel price",
   "source": "US Energy Information Administration (EIA)",
   "note": "Daily US Gulf Coast jet fuel spot price, a benchmark for airline fuel costs, per barrel in US dollars and in New Zealand dollars at the RBNZ exchange rate. Today's dollars adjust NZ dollar prices for NZ inflation (Stats NZ CPI) and US dollar prices for US inflation (US CPI, via FRED).",
-  "updated": "2026-11-12",
+  "updated": "2026-12-14",
   "views": [
     {
       "label": "NZD per Barrel",
