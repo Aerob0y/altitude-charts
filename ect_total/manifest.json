@@ -3,7 +3,7 @@
   "title": "Card spending: dollars and today's dollars",
   "source": "Stats NZ electronic card transactions",
   "note": "Compare monthly card spending by category in NZD millions or annual percent change; levels use seasonal adjustment where available.",
-  "updated": "2026-11-10",
+  "updated": "2026-12-18",
   "views": [
     {
       "label": "Total spending",
@@ -12,5 +12,5 @@
   ],
   "data": "data.csv",
   "image": "ect_total.png",
-  "image_alt": "Card spending: the total Monthly card spending, NZD millions, seasonally adjusted. Adjusted for inflation to September 2026 prices. Source: Stats NZ"
+  "image_alt": "Card spending: the total Monthly card spending, NZD millions, seasonally adjusted. Adjusted for inflation to September 2026 prices; later months not adjusted. Source: Stats NZ"
 }

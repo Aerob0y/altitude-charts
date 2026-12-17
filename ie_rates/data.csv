@@ -452,7 +452,7 @@ Date,Series,Label,Value,Frequency
 2026-08-01,inflation_ie,Ireland HICP annual % change,3.4,M
 2026-09-01,inflation_ie,Ireland HICP annual % change,3.8,M
 2026-10-01,inflation_ie,Ireland HICP annual % change,4.2,M
-2026-11-01,inflation_ie,Ireland HICP annual % change,4,M
+2026-11-01,inflation_ie,Ireland HICP annual % change,4.1,M
 1991-01-01,inflation_ea,Euro area HICP annual % change,NA,M
 1991-02-01,inflation_ea,Euro area HICP annual % change,NA,M
 1991-03-01,inflation_ea,Euro area HICP annual % change,NA,M
@@ -11092,6 +11092,10 @@ Date,Series,Label,Value,Frequency
 2026-12-11,deposit_rate,ECB deposit facility rate (%),2.5,D
 2026-12-12,deposit_rate,ECB deposit facility rate (%),2.5,D
 2026-12-13,deposit_rate,ECB deposit facility rate (%),2.5,D
+2026-12-14,deposit_rate,ECB deposit facility rate (%),2.5,D
+2026-12-15,deposit_rate,ECB deposit facility rate (%),2.5,D
+2026-12-16,deposit_rate,ECB deposit facility rate (%),2.5,D
+2026-12-17,deposit_rate,ECB deposit facility rate (%),2.5,D
 1993-01-01,yield_ie,Ireland 10-year government yield (%),9.8755,M
 1993-02-01,yield_ie,Ireland 10-year government yield (%),9.2625,M
 1993-03-01,yield_ie,Ireland 10-year government yield (%),8.6195,M
@@ -19361,6 +19365,9 @@ Date,Series,Label,Value,Frequency
 2026-12-09,eur_usd,US dollars per euro,1.088,D
 2026-12-10,eur_usd,US dollars per euro,1.0855,D
 2026-12-11,eur_usd,US dollars per euro,1.082,D
+2026-12-14,eur_usd,US dollars per euro,1.0754,D
+2026-12-15,eur_usd,US dollars per euro,1.0733,D
+2026-12-16,eur_usd,US dollars per euro,1.0704,D
 1999-01-04,eur_gbp,Pounds sterling per euro,0.7111,D
 1999-01-05,eur_gbp,Pounds sterling per euro,0.7122,D
 1999-01-06,eur_gbp,Pounds sterling per euro,0.7076,D
@@ -26579,6 +26586,9 @@ Date,Series,Label,Value,Frequency
 2026-12-09,eur_gbp,Pounds sterling per euro,0.8339,D
 2026-12-10,eur_gbp,Pounds sterling per euro,0.83418,D
 2026-12-11,eur_gbp,Pounds sterling per euro,0.83505,D
+2026-12-14,eur_gbp,Pounds sterling per euro,0.83538,D
+2026-12-15,eur_gbp,Pounds sterling per euro,0.83685,D
+2026-12-16,eur_gbp,Pounds sterling per euro,0.83885,D
 1999-01-04,eur_nzd,NZ dollars per euro,2.2229,D
 1999-01-05,eur_nzd,NZ dollars per euro,2.2011,D
 1999-01-06,eur_nzd,NZ dollars per euro,2.189,D
@@ -33797,3 +33807,6 @@ Date,Series,Label,Value,Frequency
 2026-12-09,eur_nzd,NZ dollars per euro,2.0037,D
 2026-12-10,eur_nzd,NZ dollars per euro,2.0067,D
 2026-12-11,eur_nzd,NZ dollars per euro,2.0065,D
+2026-12-14,eur_nzd,NZ dollars per euro,2.0043,D
+2026-12-15,eur_nzd,NZ dollars per euro,2.0054,D
+2026-12-16,eur_nzd,NZ dollars per euro,2.0058,D

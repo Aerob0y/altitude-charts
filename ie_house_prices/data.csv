@@ -4649,7 +4649,7 @@ Date,STATISTIC,property,Value
 2026-07-01,HPM09C01,Dublin - all residential properties,178.1
 2026-07-01,HPM09C01,Dublin - houses,177.4
 2026-07-01,HPM09C01,Dublin - apartments,183.4
-2026-07-01,HPM09C01,National excluding Dublin - all residential properties,239.8
+2026-07-01,HPM09C01,National excluding Dublin - all residential properties,239.9
 2026-07-01,HPM09C01,National excluding Dublin - houses,237.4
 2026-07-01,HPM09C01,National excluding Dublin - apartments,269.8
 2026-07-01,HPM09C04,National - all residential properties,5.3
@@ -4658,42 +4658,60 @@ Date,STATISTIC,property,Value
 2026-07-01,HPM09C04,Dublin - all residential properties,4.4
 2026-07-01,HPM09C04,Dublin - houses,3.8
 2026-07-01,HPM09C04,Dublin - apartments,6.8
-2026-07-01,HPM09C04,National excluding Dublin - all residential properties,6
+2026-07-01,HPM09C04,National excluding Dublin - all residential properties,6.1
 2026-07-01,HPM09C04,National excluding Dublin - houses,5.8
 2026-07-01,HPM09C04,National excluding Dublin - apartments,9.1
 2026-08-01,HPM09C01,National - all residential properties,209.5
 2026-08-01,HPM09C01,National - houses,210.3
-2026-08-01,HPM09C01,National - apartments,206.9
+2026-08-01,HPM09C01,National - apartments,206.8
 2026-08-01,HPM09C01,Dublin - all residential properties,178.8
 2026-08-01,HPM09C01,Dublin - houses,178.2
-2026-08-01,HPM09C01,Dublin - apartments,183.5
+2026-08-01,HPM09C01,Dublin - apartments,183.4
 2026-08-01,HPM09C01,National excluding Dublin - all residential properties,241.9
 2026-08-01,HPM09C01,National excluding Dublin - houses,239.5
-2026-08-01,HPM09C01,National excluding Dublin - apartments,271.1
+2026-08-01,HPM09C01,National excluding Dublin - apartments,271.2
 2026-08-01,HPM09C04,National - all residential properties,5.1
 2026-08-01,HPM09C04,National - houses,4.8
 2026-08-01,HPM09C04,National - apartments,6.6
 2026-08-01,HPM09C04,Dublin - all residential properties,4.1
 2026-08-01,HPM09C04,Dublin - houses,3.5
 2026-08-01,HPM09C04,Dublin - apartments,5.9
-2026-08-01,HPM09C04,National excluding Dublin - all residential properties,5.8
+2026-08-01,HPM09C04,National excluding Dublin - all residential properties,5.9
 2026-08-01,HPM09C04,National excluding Dublin - houses,5.6
 2026-08-01,HPM09C04,National excluding Dublin - apartments,8.3
-2026-09-01,HPM09C01,National - all residential properties,210.5
-2026-09-01,HPM09C01,National - houses,211.4
-2026-09-01,HPM09C01,National - apartments,207.3
-2026-09-01,HPM09C01,Dublin - all residential properties,179.8
+2026-09-01,HPM09C01,National - all residential properties,210.4
+2026-09-01,HPM09C01,National - houses,211.3
+2026-09-01,HPM09C01,National - apartments,206.7
+2026-09-01,HPM09C01,Dublin - all residential properties,179.7
 2026-09-01,HPM09C01,Dublin - houses,179.4
-2026-09-01,HPM09C01,Dublin - apartments,183.6
-2026-09-01,HPM09C01,National excluding Dublin - all residential properties,242.9
-2026-09-01,HPM09C01,National excluding Dublin - houses,240.5
-2026-09-01,HPM09C01,National excluding Dublin - apartments,272.3
+2026-09-01,HPM09C01,Dublin - apartments,183.1
+2026-09-01,HPM09C01,National excluding Dublin - all residential properties,242.8
+2026-09-01,HPM09C01,National excluding Dublin - houses,240.4
+2026-09-01,HPM09C01,National excluding Dublin - apartments,271.6
 2026-09-01,HPM09C04,National - all residential properties,4.7
-2026-09-01,HPM09C04,National - houses,4.6
-2026-09-01,HPM09C04,National - apartments,5.8
-2026-09-01,HPM09C04,Dublin - all residential properties,3.9
+2026-09-01,HPM09C04,National - houses,4.5
+2026-09-01,HPM09C04,National - apartments,5.5
+2026-09-01,HPM09C04,Dublin - all residential properties,3.8
 2026-09-01,HPM09C04,Dublin - houses,3.5
-2026-09-01,HPM09C04,Dublin - apartments,5
+2026-09-01,HPM09C04,Dublin - apartments,4.7
 2026-09-01,HPM09C04,National excluding Dublin - all residential properties,5.4
-2026-09-01,HPM09C04,National excluding Dublin - houses,5.3
-2026-09-01,HPM09C04,National excluding Dublin - apartments,7.6
+2026-09-01,HPM09C04,National excluding Dublin - houses,5.2
+2026-09-01,HPM09C04,National excluding Dublin - apartments,7.3
+2026-10-01,HPM09C01,National - all residential properties,211.1
+2026-10-01,HPM09C01,National - houses,212.1
+2026-10-01,HPM09C01,National - apartments,207.3
+2026-10-01,HPM09C01,Dublin - all residential properties,180.2
+2026-10-01,HPM09C01,Dublin - houses,180
+2026-10-01,HPM09C01,Dublin - apartments,183.5
+2026-10-01,HPM09C01,National excluding Dublin - all residential properties,243.7
+2026-10-01,HPM09C01,National excluding Dublin - houses,241.3
+2026-10-01,HPM09C01,National excluding Dublin - apartments,272.8
+2026-10-01,HPM09C04,National - all residential properties,4.4
+2026-10-01,HPM09C04,National - houses,4.3
+2026-10-01,HPM09C04,National - apartments,4.8
+2026-10-01,HPM09C04,Dublin - all residential properties,3.3
+2026-10-01,HPM09C04,Dublin - houses,3.2
+2026-10-01,HPM09C04,Dublin - apartments,3.8
+2026-10-01,HPM09C04,National excluding Dublin - all residential properties,5.3
+2026-10-01,HPM09C04,National excluding Dublin - houses,5.1
+2026-10-01,HPM09C04,National excluding Dublin - apartments,6.9
