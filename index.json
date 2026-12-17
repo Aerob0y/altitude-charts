@@ -526,7 +526,7 @@
       "source": "Stats NZ international migration",
       "note": "Long-term migrant arrivals, departures and net migration in rolling 12-month totals, measured in people, with net migration and arrivals split into NZ and non-NZ citizens. Citizenship is the passport used, not where people came from or went. Recent estimates are provisional.",
       "target": "migration",
-      "updated": "2026-11-17",
+      "updated": "2026-12-18",
       "page": "migration/index.html",
       "image": "migration/migration.png",
       "site": "nz",
@@ -1209,11 +1209,11 @@
     {
       "key": "post-38",
       "title": "Post 38: Terrain worth exploring",
-      "page": "posts/ski-central/index.html",
+      "page": "posts/ski-story/index.html",
       "beta": false,
       "wip": true,
       "blog": true,
-      "note": "Day 38 · planned for Friday 18 December 2026 · South Island heat map on WIP only."
+      "note": "Day 38 · planned for Friday 18 December 2026 · Draft scroll story on WIP only."
     },
     {
       "key": "post-39",

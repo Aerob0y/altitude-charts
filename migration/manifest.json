@@ -3,7 +3,7 @@
   "title": "Migration",
   "source": "Stats NZ international migration",
   "note": "Long-term migrant arrivals, departures and net migration in rolling 12-month totals, measured in people, with net migration and arrivals split into NZ and non-NZ citizens. Citizenship is the passport used, not where people came from or went. Recent estimates are provisional.",
-  "updated": "2026-11-17",
+  "updated": "2026-12-18",
   "views": [
     {
       "label": "Net migration by citizenship",

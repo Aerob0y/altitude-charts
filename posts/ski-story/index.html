@@ -1,0 +1,676 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Draft: room for another ski field?</title>
+<meta name="description" content="Draft scroll story: where in the lower South Island is there terrain worth exploring for skiing? Not for sharing yet.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="../../css/site.css">
+<link rel="icon" href="../../images/favicon.svg" type="image/svg+xml">
+<style>
+body { margin: 0; background: var(--paper); color: var(--body); font-family: var(--text); }
+/* One screen that never moves: text and graph on the left, map on the right.
+   Scrolling (or the arrows) only changes which step is showing. */
+.story { position: relative; }
+.stage { position: sticky; top: 0; height: 100vh; height: 100svh; box-sizing: border-box; max-width: 1280px; margin: 0 auto; padding: 16px 24px;
+  display: grid; grid-template-columns: minmax(320px, 420px) minmax(0, 1fr); grid-template-rows: minmax(0, 1fr); gap: 0 28px; }
+.side { grid-column: 1; grid-row: 1; display: flex; flex-direction: column; min-height: 0; }
+.kicker { margin: 0 0 8px; color: var(--teal); font: 600 12px/1.2 var(--text); letter-spacing: .12em; text-transform: uppercase; }
+.side h1 { margin: 0 0 14px; padding-bottom: 14px; border-bottom: 1px solid var(--line); font: 600 30px/1.1 var(--display); letter-spacing: -.02em; color: var(--ink); }
+.step { display: none; }
+.step.on { display: block; }
+.step h2 { margin: 0 0 8px; font: 600 22px/1.18 var(--display); letter-spacing: -.02em; color: var(--ink); }
+.step p, .step li { margin: 0 0 8px; font-size: 15px; line-height: 1.5; }
+.step ol { margin: 0 0 10px; padding-left: 22px; }
+.step ol li { display: list-item; margin-bottom: 2px; padding-left: 0; font-size: 14px; line-height: 1.4; }
+.step ol li::before { content: none; }
+.step .small { font-size: 13px; color: var(--muted); }
+.step .draft:empty { display: none; }
+.step .draft { font-size: 14px; border-left: 3px solid var(--teal); padding-left: 10px; }
+.wheelhint { font-size: 10px; color: var(--muted); background: rgba(255,255,255,.85); padding: 1px 3px; max-width: 80px; text-align: right; line-height: 1.2; }
+.step .warn { border-left: 3px solid #8E1B1B; padding-left: 10px; font-size: 13px; }
+.graph { flex: 1 1 0; min-height: 0; margin: 6px 0; }
+.graph svg { display: block; width: 100%; height: 100%; }
+.graph text { font-family: var(--text); fill: var(--muted); font-size: 11px; }
+.graph text.t { fill: var(--ink); font-weight: 600; font-size: 12px; }
+.spacer { flex: 1 1 0; }
+.graph:not([hidden]) + .spacer { display: none; }
+.pager { display: flex; align-items: center; gap: 12px; padding-top: 8px; }
+.pager button { width: 44px; height: 40px; border: 1px solid var(--line); border-radius: 6px; background: #fff; color: var(--ink); font-size: 20px; cursor: pointer; }
+.pager button:hover:not(:disabled) { border-color: var(--teal); color: var(--teal); }
+.pager button:disabled { opacity: .35; cursor: default; }
+.pager span { font-size: 13px; color: var(--muted); min-width: 52px; text-align: center; }
+.sources summary { font-size: 12px; color: var(--muted); cursor: pointer; text-decoration: underline; }
+.sources > div { position: absolute; left: 0; right: 0; bottom: 100%; z-index: 5; max-height: 60vh; overflow: auto; padding: 12px 14px; background: #fff; border: 1px solid var(--line); border-radius: 8px; box-shadow: 0 6px 24px rgba(0,0,0,.12); font-size: 12px; line-height: 1.45; color: var(--body); }
+.sources p { margin: 0 0 6px; }
+.pager { position: relative; }
+.pager .sources { margin-left: 12px; }
+.pager small { margin-left: auto; font-size: 12px; color: var(--muted); }
+
+.board { grid-column: 2; grid-row: 1; display: flex; flex-direction: column; min-width: 0; min-height: 0; }
+.legend { display: flex; flex-wrap: wrap; gap: 4px 14px; height: 76px; overflow: hidden; margin: 0; padding: 0; list-style: none; align-content: flex-start; font-size: 12px; line-height: 16px; color: var(--muted); }
+.legend li { margin: 0; }
+.legend li::before { content: none; }
+.legend i { display: inline-block; width: 11px; height: 11px; margin-right: 5px; vertical-align: -1px; }
+.map { position: relative; flex: 1 1 0; min-height: 0; display: flex; align-items: center; justify-content: center; }
+.frame { position: absolute; inset: 0; overflow: hidden; cursor: grab; touch-action: pan-y; user-select: none; }
+.frame.zoomed { touch-action: none; }
+.frame.dragging { cursor: grabbing; }
+.frame svg { display: block; width: 100%; height: 100%; }
+/* The base map is there as soon as the page is; other layers fade in. */
+.frame svg .lay { opacity: 0; transition: opacity .45s; }
+.frame svg path { vector-effect: non-scaling-stroke; fill-rule: evenodd; stroke-linejoin: round; }
+#l-west path { fill: #64676C; fill-opacity: .62; stroke: #222326; stroke-width: .7px; stroke-dasharray: 3 3; }
+#l-roads path { fill: none; stroke: #77787C; stroke-width: .5px; }
+#l-highways path { fill: none; stroke: #17181B; stroke-width: 2px; }
+#l-terrain path.h1 { fill: #BFE3AE; }
+#l-terrain path.h2 { fill: #8FCB80; }
+#l-terrain path.h3 { fill: #5DAA5A; }
+#l-terrain path.h4 { fill: #33833F; }
+#l-terrain path.h5 { fill: #14572A; }
+#l-parks path { fill: none; stroke: #34415C; stroke-width: 1.2px; stroke-dasharray: 4 3; }
+#l-inpark path.h1 { fill: #C6DBEF; }
+#l-inpark path.h2 { fill: #9ECAE1; }
+#l-inpark path.h3 { fill: #6BAED6; }
+#l-inpark path.h4 { fill: #3182BD; }
+#l-inpark path.h5 { fill: #08519C; }
+#l-dry path { fill: #8F9195; stroke: #6F7175; stroke-width: .5px; }
+#l-limit path { fill: none; stroke: #64676C; stroke-width: 1px; stroke-dasharray: 2 4; }
+#l-limit { opacity: 1 !important; }
+#l-best path { fill: none; stroke: #111; stroke-width: 2.6px; }
+#l-fields path { fill: #F28C28; stroke: #9A4E05; stroke-width: 1px; }
+.zoom { position: absolute; right: 0; top: 0; z-index: 2; display: flex; flex-direction: column; gap: 4px; }
+.zoom button { width: 36px; height: 36px; border: 1px solid var(--line); border-radius: 6px; background: rgba(255,255,255,.94); color: var(--ink); font: 600 18px/1 var(--text); cursor: pointer; }
+.zoom button#zreset { font-size: 11px; }
+.zoom button:disabled { opacity: .35; cursor: default; }
+.bg { position: absolute; left: 0; bottom: 0; z-index: 2; display: flex; flex-direction: column; align-items: flex-start; gap: 3px; }
+.bg div { display: flex; border: 1px solid var(--line); border-radius: 6px; overflow: hidden; background: rgba(255,255,255,.94); }
+.bg button { border: 0; background: none; padding: 7px 10px; font: 600 12px/1 var(--text); color: var(--muted); cursor: pointer; }
+.bg button[aria-pressed="true"] { background: var(--ink); color: #fff; }
+.bg small { font-size: 9px; line-height: 1.2; color: var(--muted); background: rgba(255,255,255,.85); padding: 0 3px; max-width: 260px; }
+.bg small:empty { display: none; }
+#tiles image { opacity: .72; }
+.frame.satellite #tiles image { opacity: .8; }
+.frame.satellite #l-highways path { stroke: #fff; }
+.frame.satellite #l-parks path, .frame.satellite #l-limit path { stroke: #fff; }
+.frame.satellite #l-best path { stroke: #fff; stroke-width: 2px; }
+.marks { position: absolute; inset: 0; pointer-events: none; }
+.mark { position: absolute; transform: translate(-50%, -50%); white-space: nowrap; }
+.mark.hide, .mark.out, .big.hide, .big.away { display: none; }
+/* Zoomed in there is room for every name, and the real outline replaces the dot. */
+.field.extra span { display: none !important; }
+.frame.close .field span { display: block !important; }
+.frame.close .field i { visibility: hidden; }
+.field i { display: block; width: 9px; height: 9px; border-radius: 50%; background: #F28C28; border: 1.5px solid var(--ink); }
+.field span, .town span { position: absolute; top: 50%; left: 11px; transform: translateY(-50%); font: 600 11px/1.2 var(--text); color: var(--ink); text-shadow: 0 0 3px #fff, 0 0 3px #fff, 0 0 3px #fff; }
+.field.left span, .town.left span { left: auto; right: 11px; }
+.field.up span { top: -3px; } .field.down span { top: 13px; }
+.town i { display: block; width: 7px; height: 7px; background: var(--ink); box-shadow: 0 0 0 1.5px #fff; }
+.town span { font-weight: 600; font-size: 12px; color: var(--ink); }
+.town.t2 i, .town.t3 i { width: 5px; height: 5px; }
+.town.t2 span { font-weight: 500; font-size: 11px; }
+.town.t3 span { font-weight: 500; font-size: 11px; color: var(--body); }
+.town.t3 { display: none; }
+.frame.near .town.t3 { display: block; }
+.limit { font: 500 11px/1.2 var(--text); color: var(--muted); transform: translate(-105%, 25%); }
+.legend li.ramp { display: flex; align-items: center; gap: 6px; flex-basis: 100%; }
+.legend li.ramp i { margin: 0; width: 18px; border-radius: 0; }
+.legend li.ramp span { min-width: 138px; }
+.legend li.ramp em { font-style: normal; margin-left: -3px; }
+.legend li.ramp b { display: inline-flex; font-weight: 400; }
+.legend i.line { height: 0; border-top: 2px dashed #34415C; vertical-align: 3px; }
+.step h3 { margin: 8px 0 3px; font-size: 14px; }
+.besides { font-size: 13.5px; line-height: 1.5; }
+.besides span { white-space: nowrap; }
+.legend i.ringed { border-color: #4A1D6B; background: #8E44AD; }
+#l-ext path { fill: #8E44AD; fill-opacity: .75; stroke: #6C2C91; stroke-width: 3px; }
+.ext { width: 100%; border-collapse: collapse; margin: 0 0 8px; font-size: 12px; line-height: 1.3; }
+.ext th { text-align: right; font-weight: 600; border-bottom: 1px solid var(--line); }
+.ext td { text-align: right; padding: 1px 0; white-space: nowrap; }
+.ext th:first-child, .ext td:first-child { text-align: left; white-space: normal; padding-right: 8px; }
+.legend i.ring { box-sizing: border-box; border: 1.5px solid var(--ink); border-radius: 50%; }
+.num { width: 20px; height: 20px; border-radius: 4px; background: var(--ink); color: #fff; font: 700 12px/20px var(--text); text-align: center; box-shadow: 0 0 0 1.5px #fff; }
+/* Numbers sit just above their area so the outline stays visible. */
+.mark.num { width: 16px; height: 16px; font-size: 10px; line-height: 16px; transform: translate(-50%, -135%); }
+.big { position: absolute; right: 0; bottom: 0; max-width: 46%; text-align: right; }
+.big strong { display: block; font: 700 clamp(24px, 3.6vw, 46px)/1 var(--display); color: #14572A; }
+.big span { display: block; margin: 2px 0 10px; font-size: 12px; line-height: 1.35; color: var(--body); }
+.big .in strong { font-size: clamp(17px, 2.2vw, 28px); color: #08519C; }
+.big div { background: rgba(250,250,248,.88); padding: 0 4px; }
+.sources a { color: var(--teal); }
+
+/* Narrow screens: map pinned on top, text under it. */
+@media (max-width: 899px) {
+  .stage { grid-template-columns: minmax(0, 1fr); grid-template-rows: 44% minmax(0, 1fr); gap: 6px 0; padding: 8px 12px 10px; }
+  .board { grid-column: 1; grid-row: 1; border-bottom: 1px solid var(--line); }
+  .side { grid-column: 1; grid-row: 2; }
+  .kicker { display: none; }
+  .side:not(.first) h1 { display: none; }
+  .step[data-s="graph"] p { font-size: 12.5px; }
+  .side h1 { margin: 0 0 6px; padding-bottom: 6px; font-size: 18px; }
+  .legend { height: 88px; font-size: 11px; gap: 2px 10px; }
+  .step h2 { margin-bottom: 4px; font-size: 17px; }
+  .step p { margin-bottom: 5px; font-size: 13.5px; line-height: 1.4; }
+  .step ol { margin-bottom: 5px; padding-left: 18px; }
+  .step ol.rules li { font-size: 12.5px; }
+  .step h3 { margin: 4px 0 2px; font-size: 13px; }
+  .step .besides { font-size: 12px; line-height: 1.4; }
+  .step[data-s="best"] ol li { font-size: 11.5px; line-height: 1.25; }
+  .step[data-s="ext"] p:not(.draft) { display: none; }
+  .ext { font-size: 10.5px; line-height: 1.2; margin-bottom: 4px; }
+  .ext td { padding: 0; }
+  .step[data-s="best"] .intro, .step li .more { display: none; }
+  .step .draft { font-size: 12px; }
+  .wheelhint { display: none; }
+  .bg small { font-size: 7.5px; max-width: none; }
+  .legend li.ramp em { display: none; }
+  .legend li.ramp span { min-width: 96px; }
+  .bg button { padding: 5px 7px; font-size: 11px; }
+  .step ol li { font-size: 12px; line-height: 1.3; margin: 0; }
+  .step .small { font-size: 11.5px; }
+  .step .warn { font-size: 11.5px; }
+  .step[data-s="graph"] .small { display: none; }
+  .pager small { display: none; }
+  .pager { padding-top: 4px; }
+  .pager button { height: 36px; }
+}
+@media (max-width: 599px) {
+  .field span, .town span, .town.t2 span, .town.t3 span, .town.t1 span { font-size: 10px; }
+  .frame:not(.near) .town.t2 { display: none; }
+  .limit { font-size: 9px; }
+  .field i { width: 6px; height: 6px; border-width: 1px; }
+  .field.minor span { display: none; }
+  .num { width: 16px; height: 16px; font-size: 10px; line-height: 16px; }
+  .zoom button { width: 32px; height: 32px; }
+  .big { max-width: 40%; }
+  .big span { font-size: 10px; margin-bottom: 4px; }
+}
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+</style>
+</head>
+<body>
+<main class="story" id="story">
+  <div class="stage">
+    <div class="board">
+      <ul class="legend" id="legend" aria-label="Map key"></ul>
+      <div class="map" id="map">
+        <div class="frame" id="frame">
+          <svg id="svg" viewBox="0 0 1100 1380" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Map of the South Island">
+            <image id="i-base" href="layers/base.png" x="0" y="0" width="1100" height="1380" preserveAspectRatio="none"/>
+            <g id="tiles"></g>
+            <g class="lay" id="l-band"><image id="i-band" href="layers/band.png" x="0" y="0" width="1100" height="1380" preserveAspectRatio="none"/></g>
+            <g class="lay" id="l-west"></g><g class="lay" id="l-roads"></g><g class="lay" id="l-terrain"></g>
+            <g class="lay" id="l-inpark"></g><g class="lay" id="l-dry"></g><g class="lay" id="l-parks"></g><g class="lay" id="l-highways"></g><g class="lay" id="l-ext"></g><g class="lay" id="l-best"></g><g class="lay" id="l-fields"></g>
+            <g class="lay" id="l-limit"></g>
+          </svg>
+          <div class="marks" id="marks"></div>
+        </div>
+        <div class="zoom" role="group" aria-label="Map zoom">
+          <button type="button" id="zin" aria-label="Zoom in">+</button>
+          <button type="button" id="zout" aria-label="Zoom out">&#8722;</button>
+          <button type="button" id="zreset" aria-label="Reset the map">Reset</button>
+          <span class="wheelhint">Ctrl + scroll to zoom</span>
+        </div>
+          <div class="bg">
+            <small id="credit">© Copernicus · © OpenStreetMap contributors · DOC CC BY 4.0</small>
+            <div role="group" aria-label="Map background">
+              <button type="button" data-bg="shade" aria-pressed="true">Shaded</button>
+              <button type="button" data-bg="terrain" aria-pressed="false">Terrain</button>
+              <button type="button" data-bg="satellite" aria-pressed="false" hidden>Satellite</button>
+            </div>
+          </div>
+        <div class="big hide" id="big"></div>
+      </div>
+    </div>
+
+    <div class="side">
+      <p class="kicker">CSV Consulting · draft</p>
+      <h1>Room for another ski field?</h1>
+      <div aria-live="polite">
+        <section class="step on" data-s="open">
+          <h2>Where else could we ski?</h2>
+          <p>I looked at the South Island from about Hanmer down for high, skiable country with a road nearby.</p>
+          <p class="small">These are places worth a closer look, not proven ski fields. Zoom out to see the rest of the island, which I didn't analyse.</p>
+        </section>
+        <section class="step" data-s="graph">
+          <h2>Ski fields sit high</h2>
+          <p>Only <b data-k="above1400"></b> of South Island land is above 1,400 m. Most ski field ground is between about 1,400 and 1,900 m.</p>
+          <p class="small">Top: how much of the island is above each height. Below: the heights each field covers.</p>
+        </section>
+        <section class="step" data-s="band">
+          <h2>Land at ski field height</h2>
+          <p>I shaded the land between <b data-k="band"></b> in tan. That's the middle 80% of the heights today's fields cover.</p>
+        </section>
+        <section class="step" data-s="fields">
+          <h2>Where the fields are now</h2>
+          <p>The orange marks are today's ski areas, mostly on ranges east of the main divide. Not all of their ground is in the tan band. More than half of Coronet Peak sits below it.</p>
+        </section>
+        <section class="step" data-s="west">
+          <h2>I set the west side aside</h2>
+          <p>Land draining to the West Coast is greyed out, as it's hard to get to from the east. That's my choice, not a finding.</p>
+        </section>
+        <section class="step" data-s="roads">
+          <h2>Fields aren't far from roads</h2>
+          <p>Every mapped field I checked has a public road within about <b data-k="roadmax"></b> in a straight line, so I asked for one within 10 km.</p>
+          <p class="small">Black lines are main highways, grey lines other public roads. Straight-line distance says nothing about the climb.</p>
+        </section>
+        <section class="step" data-s="terrain">
+          <h2>Terrain worth exploring</h2>
+          <p>A place is green if it's a small valley head (2 to 20 km²) with:</p>
+          <ol class="rules">
+            <li>about 90 hectares or more between <b>1,410 and 1,880 m</b></li>
+            <li>about 70 hectares of that at a skiable slope (15 to 35°)</li>
+            <li>at least 400 m from top to bottom</li>
+            <li>its lowest point within <b>10 km</b> of a public road</li>
+          </ol>
+          <p><b data-k="basins"></b> valleys pass, with about <b data-k="skiable"></b> of skiable slope at the right height. That's about <b data-k="ratio"></b> times the area inside today's field outlines.</p>
+          <p class="small">Height does most of the work, taking 18,453 valleys down to 2,282. Slope and roads trim more, the 400 m rule only 13. It finds 14 of 16 fields, and misses Coronet Peak and Fox Peak. Tuned on Canterbury it finds 4 of 5 Otago fields; tuned on Otago, 9 of 11 in Canterbury. Darker means more skiable slope and more drop.</p>
+        </section>
+        <section class="step" data-s="parks">
+          <h2>Much of it is DOC land</h2>
+          <p><b>Blue</b> is public conservation land run by DOC, about <b data-k="in"></b>. <b>Green</b> isn't, about <b data-k="out"></b>.</p>
+          <p class="small">A field on DOC land needs a concession, and inside a national park (dashed line) I'd expect that to be much harder. I haven't checked who owns or leases the rest.</p>
+        </section>
+        <section class="step" data-s="snow">
+          <h2>Too little snow, and it's out</h2>
+          <p>I counted the 8-day periods from May to October (about 23) with snow on the ground, over 2005 to 2025. Today's fields run from <b data-k="snowlow"></b> to <b data-k="snowtop"></b>.</p>
+          <p>Anything drier than the driest field drops out, shown in grey. <b data-k="snowpass"></b> of <b data-k="basins"></b> valleys are left, with <b data-k="snowskiable"></b> of skiable slope, about <b data-k="snowratio"></b> times the area inside today's field outlines.</p>
+          <p class="small">This is snow cover seen from space, not depth. It can't say a slope holds enough snow to ski on.</p>
+        </section>
+        <section class="step" data-s="ext">
+          <h2>Room to grow around today's fields</h2>
+          <p>Filled in purple: snowy enough valleys with some ground within 2.5 km of a field. Valleys mostly inside a field are left out.</p>
+          <table class="ext" id="extList"></table>
+          <p class="draft">DRAFT: About <b data-k="extpct"></b> of the skiable slope sits this close to a field, and it rates a bit better than average. I'd expect growing a field to be easier than starting one.</p>
+        </section>
+        <section class="step" data-s="best">
+          <h2>Where I'd look</h2>
+          <h3>Room to grow beside today's fields</h3>
+          <p class="besides" id="besideList"></p>
+          <h3>New areas further out</h3>
+          <p class="small intro">Ringed in black, ordered by skiable slope. All pass the snow test. No field within 2.5 km, and no more than half national park.</p>
+          <ol id="bestList"></ol>
+          <p class="draft" id="pick"></p>
+          <p class="warn"><b>Not checked here:</b> snow depth, land ownership and consent, avalanche risk, and demand.</p>
+        </section>
+      </div>
+      <div class="graph" id="graph" hidden></div>
+      <div class="spacer"></div>
+      <nav class="pager" aria-label="Steps">
+        <button type="button" id="prev" aria-label="Previous step">&#8592;</button>
+        <span id="count"></span>
+        <button type="button" id="next" aria-label="Next step">&#8594;</button>
+        <small>Arrows, arrow keys or scroll</small>
+        <details class="sources">
+          <summary>Sources</summary>
+          <div>
+  <p><b>Sources.</b> Heights: Copernicus GLO-30 (contains modified Copernicus data, DLR and Airbus, ESA licence). It measures the surface, including trees and buildings.
+  Ski areas, roads, national parks, glaciers and range names: © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>, ODbL. Snow: NASA NSIDC MODIS/Terra 8-day snow cover (MOD10A2), via Microsoft Planetary Computer; it measures cover, not depth. Conservation land: Crown Copyright, Department of Conservation Te Papa Atawhai 2026, CC BY 4.0. Volunteer-mapped outlines can be rough, and names are approximate.</p>
+  <p>Analysis by CSV Limited. Draft for review, not for sharing yet.</p>
+          </div>
+        </details>
+      </nav>
+    </div>
+  </div>
+</main>
+
+<script>
+(function () {
+  "use strict";
+  // Bottom to top.
+  var LAYERS = ["base", "band", "west", "roads", "terrain", "inpark", "dry", "parks", "highways", "ext", "best", "fields"];
+  var SWATCH = {
+    band: ["#D9B77E", "Ski field height"], fields: ["#F28C28", "Existing ski areas"], west: ["#8C8E92", "Drains west (left out)"],
+    roads: ["#77787C", "Local roads"], highways: ["#17181B", "Main highways"], parks: ["line", "National park boundary"], best: ["ring", "Outline of numbered areas"], ext: ["ringed", "Within 2.5 km of a field"], dry: ["#8F9195", "Too little snow"]
+  };
+  // Layers build up and stay on. Each is strong on its own step and lighter afterwards.
+  var STEPS = {
+    open:    { show: {}, key: [] },
+    graph:   { show: {}, key: [] },
+    band:    { show: { band: .9 }, key: ["band"] },
+    fields:  { show: { band: .7, fields: 1 }, key: ["band", "fields"], names: true },
+    west:    { show: { band: .6, west: 1, fields: 1 }, key: ["band", "fields", "west"] },
+    roads:   { show: { band: .45, roads: 1, highways: 1, fields: 1 }, key: ["band", "fields", "highways", "roads"] },
+    terrain: { show: { band: .2, roads: .3, highways: .8, terrain: 1, fields: 1 }, key: ["terrain", "band", "fields", "highways", "roads"] },
+    parks:   { show: { band: .15, roads: .2, highways: .7, terrain: 1, parks: 1, inpark: 1, fields: 1 }, key: ["split", "parks", "fields", "highways", "band"], big: true },
+    snow:    { show: { band: .15, roads: .2, highways: .7, terrain: 1, inpark: 1, dry: 1, parks: .6, fields: 1 }, key: ["split", "dry", "fields", "parks"] },
+    ext:     { show: { dry: .5, band: .15, roads: .2, highways: .7, terrain: .25, parks: .6, inpark: .25, ext: 1, fields: 1 }, key: ["split", "ext", "parks", "fields", "highways"], names: true },
+    best:    { show: { dry: .45, band: .1, roads: .15, highways: .6, terrain: .22, parks: .5, inpark: .22, ext: 1, best: 1, fields: 1 }, key: ["ext", "best", "fields", "split", "parks"], nums: true, names: true }
+  };
+  // Which field names to write on the map; "minor" ones are dropped on a phone.
+  var LABELS = { "Coronet Peak": "up", "Remarkables": "down", "Cardrona": "minor", "Treble Cone": "left", "Ōhau": "",
+                 "Roundhill": "minor left", "Dobson": "minor", "Mt Hutt": "", "Porters": "minor left", "Awakino": "minor" };
+  var GREEN = ["#BFE3AE", "#8FCB80", "#5DAA5A", "#33833F", "#14572A"], BLUE = ["#C6DBEF", "#9ECAE1", "#6BAED6", "#3182BD", "#08519C"];
+  function ramp(label, colours) {
+    var sw = colours.map(function (c) { return "<i style=\"background:" + c + "\"></i>"; }).join("");
+    return "<li class=\"ramp\"><span>" + label + "</span>Low <b>" + sw + "</b> High<em> terrain quality</em></li>";
+  }
+  var data, current = 0, W = 1100, H = 1380;
+  // "home" is the area analysed; k = 1 shows it, smaller values reach the rest of
+  // the island. The view is kept when the step changes.
+  var home = { x: 0, y: 450, w: 1100, h: 930 };
+  var view = { k: 1, cx: home.x + home.w / 2, cy: home.y + home.h / 2 };
+  var $ = function (id) { return document.getElementById(id); };
+  var steps = Array.prototype.slice.call(document.querySelectorAll(".step"));
+  var km2 = function (v) { return Math.round(v).toLocaleString("en-NZ") + " km²"; };
+
+  function mark(cls, p, html) {
+    var d = document.createElement("div");
+    d.className = "mark " + cls;
+    d.dataset.x = p.x;
+    d.dataset.y = p.y;
+    d.innerHTML = html;
+    $("marks").appendChild(d);
+    return d;
+  }
+
+  // Map units per screen pixel at k = 1, and the smallest k (the whole island).
+  function scale() { var f = $("frame"); return Math.max(home.w / f.clientWidth, home.h / f.clientHeight) || 1; }
+  function minK() { var f = $("frame"); return Math.min(1, scale() / Math.max(W / f.clientWidth, H / f.clientHeight)); }
+  function box() {
+    var f = $("frame"), u = scale() / view.k, w = f.clientWidth * u, h = f.clientHeight * u;
+    view.cx = w >= W ? W / 2 : Math.max(w / 2, Math.min(W - w / 2, view.cx));
+    view.cy = h >= H ? H / 2 : Math.max(h / 2, Math.min(H - h / 2, view.cy));
+    return { x: view.cx - w / 2, y: view.cy - h / 2, w: w, h: h, u: u };
+  }
+  function draw() {
+    var v = box();
+    $("svg").setAttribute("viewBox", v.x + " " + v.y + " " + v.w + " " + v.h);
+    document.querySelectorAll(".mark").forEach(function (m) {
+      var x = (m.dataset.x / 100 * W - v.x) / v.w * 100, y = (m.dataset.y / 100 * H - v.y) / v.h * 100;
+      m.style.left = x + "%";
+      m.style.top = y + "%";
+      m.classList.toggle("out", x < -1 || x > 101 || y < -1 || y > 101);
+    });
+    var moved = Math.abs(view.k - 1) > .01;
+    $("frame").classList.toggle("zoomed", moved);
+    $("frame").classList.toggle("near", view.k >= 1.6);
+    $("frame").classList.toggle("close", view.k >= 2.5);
+    $("big").classList.toggle("away", moved);
+    $("zin").disabled = view.k >= 10;
+    $("zout").disabled = view.k <= minK() + .001;
+    if (view.k > 1.6) sharpen();
+    tiles(v);
+  }
+  // Online backgrounds. Their tiles are in web-map (Mercator) projection and our
+  // layers are in NZTM, so each tile's corners are projected and it is fitted to them.
+  var BG = {
+    terrain: { url: function (z, x, y) { return "https://tile.opentopomap.org/" + z + "/" + x + "/" + y + ".png"; }, max: 13,
+               credit: "Map data © OpenStreetMap contributors, SRTM. Style © OpenTopoMap (CC BY-SA)" },
+    satellite: { url: function (z, x, y) { return "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/" + z + "/" + y + "/" + x; }, max: 14,
+               credit: "Imagery © Esri, Maxar, Earthstar Geographics and the GIS user community" }
+  };
+  var bg = "shade", corners = {};
+  // Off until Esri's terms for showing its imagery on a public page are checked.
+  var SHOW_SATELLITE = false;
+  document.querySelector(".bg button[data-bg=satellite]").hidden = !SHOW_SATELLITE;
+  function nztm(lat, lon) {
+    var a = 6378137, f = 1 / 298.257222101, k0 = .9996, e2 = f * (2 - f), ep2 = e2 / (1 - e2), rad = Math.PI / 180;
+    var p = lat * rad, N = a / Math.sqrt(1 - e2 * Math.sin(p) * Math.sin(p)), T = Math.tan(p) * Math.tan(p);
+    var C = ep2 * Math.cos(p) * Math.cos(p), A = (lon - 173) * rad * Math.cos(p);
+    var M = a * ((1 - e2 / 4 - 3 * e2 * e2 / 64 - 5 * e2 * e2 * e2 / 256) * p - (3 * e2 / 8 + 3 * e2 * e2 / 32 + 45 * e2 * e2 * e2 / 1024) * Math.sin(2 * p) +
+                 (15 * e2 * e2 / 256 + 45 * e2 * e2 * e2 / 1024) * Math.sin(4 * p) - (35 * e2 * e2 * e2 / 3072) * Math.sin(6 * p));
+    var E = 1600000 + k0 * N * (A + (1 - T + C) * Math.pow(A, 3) / 6 + (5 - 18 * T + T * T + 72 * C - 58 * ep2) * Math.pow(A, 5) / 120);
+    var Nn = 10000000 + k0 * (M + N * Math.tan(p) * (A * A / 2 + (5 - T + 9 * C + 4 * C * C) * Math.pow(A, 4) / 24 + (61 - 58 * T + T * T + 600 * C - 330 * ep2) * Math.pow(A, 6) / 720));
+    var unit = data.nztm.width / W;
+    return [(E - data.nztm.xmin) / unit, (data.nztm.ymax - Nn) / unit];
+  }
+  function corner(z, x, y) {
+    var key = z + "/" + x + "/" + y, n = Math.pow(2, z);
+    return corners[key] || (corners[key] = nztm(Math.atan(Math.sinh(Math.PI * (1 - 2 * y / n))) * 180 / Math.PI, x / n * 360 - 180));
+  }
+  function tiles(v) {
+    var g = $("tiles");
+    if (bg === "shade" || !data || !data.nztm) { g.textContent = ""; return; }
+    // Zoom level whose tiles are about as fine as the screen.
+    var mpp = v.u * data.nztm.width / W;
+    var z = Math.max(5, Math.min(BG[bg].max, Math.round(Math.log2(156543 * .72 / mpp) + .3)));
+    var n = Math.pow(2, z), col = function (lon) { return Math.floor((lon + 180) / 360 * n); };
+    var row = function (lat) { return Math.floor((1 - Math.asinh(Math.tan(lat * Math.PI / 180)) / Math.PI) / 2 * n); };
+    var keep = {};
+    for (var x = col(165.5); x <= col(175); x++) {
+      for (var y = row(-40); y <= row(-48); y++) {
+        var nw = corner(z, x, y), ne = corner(z, x + 1, y), sw = corner(z, x, y + 1), se = corner(z, x + 1, y + 1);
+        var xs = [nw[0], ne[0], sw[0], se[0]], ys = [nw[1], ne[1], sw[1], se[1]];
+        if (Math.max.apply(null, xs) < v.x || Math.min.apply(null, xs) > v.x + v.w ||
+            Math.max.apply(null, ys) < v.y || Math.min.apply(null, ys) > v.y + v.h) continue;
+        var id = bg + "-" + z + "-" + x + "-" + y;
+        keep[id] = 1;
+        if (document.getElementById(id)) continue;
+        var img = document.createElementNS("http://www.w3.org/2000/svg", "image");
+        img.id = id;
+        img.setAttribute("href", BG[bg].url(z, x, y));
+        // A hair oversize hides the seams between tiles.
+        img.setAttribute("width", 256.6);
+        img.setAttribute("height", 256.6);
+        img.setAttribute("preserveAspectRatio", "none");
+        img.setAttribute("transform", "matrix(" + [(ne[0] - nw[0]) / 256, (ne[1] - nw[1]) / 256, (sw[0] - nw[0]) / 256, (sw[1] - nw[1]) / 256, nw[0], nw[1]].join(" ") + ")");
+        g.appendChild(img);
+      }
+    }
+    [].slice.call(g.children).forEach(function (c) { if (!keep[c.id]) g.removeChild(c); });
+  }
+  function background(name) {
+    bg = name;
+    $("tiles").textContent = "";
+    $("credit").textContent = "© Copernicus · © OpenStreetMap contributors · DOC CC BY 4.0" + (BG[name] ? ". " + BG[name].credit : "");
+    $("frame").classList.toggle("satellite", name === "satellite");
+    document.querySelectorAll(".bg button").forEach(function (b) { b.setAttribute("aria-pressed", String(b.dataset.bg === name)); });
+    draw();
+  }
+  function reset() { view = { k: 1, cx: home.x + home.w / 2, cy: home.y + home.h / 2 }; draw(); }
+  var sharp = false;
+  function sharpen() {
+    if (sharp) return;
+    sharp = true;
+    ["base", "band"].forEach(function (n) {
+      var img = new Image();
+      img.onload = function () { $("i-" + n).setAttribute("href", img.src); };
+      img.src = "layers/" + n + "_hi.png";
+    });
+  }
+  // Zoom by a factor, keeping the point under (cx, cy) where it is.
+  function zoom(factor, cx, cy) {
+    var r = $("frame").getBoundingClientRect();
+    if (cx === undefined) { cx = r.left + r.width / 2; cy = r.top + r.height / 2; }
+    var v = box(), fx = (cx - r.left) / r.width, fy = (cy - r.top) / r.height;
+    var px = v.x + fx * v.w, py = v.y + fy * v.h;
+    view.k = Math.max(minK(), Math.min(10, view.k * factor));
+    var u = scale() / view.k;
+    view.cx = px + (.5 - fx) * r.width * u;
+    view.cy = py + (.5 - fy) * r.height * u;
+    draw();
+  }
+  function pan(dx, dy) { var u = scale() / view.k; view.cx -= dx * u; view.cy -= dy * u; }
+  function controls() {
+    var frame = $("frame"), pts = new Map();
+    $("zin").addEventListener("click", function () { zoom(1.6); });
+    $("zout").addEventListener("click", function () { zoom(1 / 1.6); });
+    $("zreset").addEventListener("click", reset);
+    document.querySelectorAll(".bg button").forEach(function (b) { b.addEventListener("click", function () { background(b.dataset.bg); }); });
+    frame.addEventListener("wheel", function (e) {
+      // Plain scrolling moves the story. Trackpad pinch arrives with ctrlKey set.
+      if (!e.ctrlKey && !e.metaKey) return;
+      e.preventDefault();
+      zoom(Math.exp(-e.deltaY * (e.deltaMode ? .05 : .0016)), e.clientX, e.clientY);
+    }, { passive: false });
+    frame.addEventListener("pointerdown", function (e) {
+      pts.set(e.pointerId, { x: e.clientX, y: e.clientY });
+      try { frame.setPointerCapture(e.pointerId); } catch (err) { /* pointer already gone */ }
+      frame.classList.add("dragging");
+    });
+    frame.addEventListener("pointermove", function (e) {
+      var was = pts.get(e.pointerId);
+      if (!was) return;
+      var other = null;
+      pts.forEach(function (p, id) { if (id !== e.pointerId) other = p; });
+      var now = { x: e.clientX, y: e.clientY };
+      pts.set(e.pointerId, now);
+      if (other) {
+        var before = Math.hypot(was.x - other.x, was.y - other.y), after = Math.hypot(now.x - other.x, now.y - other.y);
+        if (before > 0) zoom(after / before, (now.x + other.x) / 2, (now.y + other.y) / 2);
+        pan((now.x - was.x) / 2, (now.y - was.y) / 2);
+      } else {
+        pan(now.x - was.x, now.y - was.y);
+      }
+      draw();
+    });
+    ["pointerup", "pointercancel"].forEach(function (t) {
+      frame.addEventListener(t, function (e) { pts.delete(e.pointerId); if (!pts.size) frame.classList.remove("dragging"); });
+    });
+  }
+  function shapes(name, list) {
+    list.forEach(function (item) {
+      var p = document.createElementNS("http://www.w3.org/2000/svg", "path");
+      p.setAttribute("d", item[0]);
+      if (item[1]) p.setAttribute("class", item[1]);
+      $("l-" + name).appendChild(p);
+    });
+  }
+  function show() {
+    var name = steps[current].dataset.s, step = STEPS[name];
+    steps.forEach(function (s, i) { s.classList.toggle("on", i === current); });
+    document.querySelector(".side").classList.toggle("first", current === 0);
+    $("count").textContent = (current + 1) + " of " + steps.length;
+    $("prev").disabled = current === 0;
+    $("next").disabled = current === steps.length - 1;
+    LAYERS.slice(1).forEach(function (l) { $("l-" + l).style.opacity = step.show[l] || 0; });
+    document.querySelectorAll(".mark.field").forEach(function (m) {
+      m.classList.toggle("hide", !step.show.fields);
+      var s = m.querySelector("span");
+      if (s) s.style.display = step.names ? "" : "none";
+    });
+    document.querySelectorAll(".mark.num").forEach(function (m) { m.classList.toggle("hide", !step.nums); });
+    $("big").classList.toggle("hide", !step.big);
+    $("legend").innerHTML = step.key.map(function (k) {
+      if (k === "terrain") return ramp("Terrain quality", GREEN);
+      if (k === "split") return ramp("DOC land", BLUE) + ramp("Not DOC land", GREEN);
+      if (SWATCH[k][0] === "line") return "<li><i class=\"line\"></i>" + SWATCH[k][1] + "</li>";
+      if (SWATCH[k][0] === "ringed") return "<li><i class=\"ring ringed\"></i>" + SWATCH[k][1] + "</li>";
+      if (SWATCH[k][0] === "ring") return "<li><i class=\"ring\"></i>" + SWATCH[k][1] + "</li>";
+      return "<li><i style=\"background:" + SWATCH[k][0] + "\"></i>" + SWATCH[k][1] + "</li>";
+    }).join("");
+    draw();
+    $("graph").hidden = name !== "graph";
+    if (name === "graph") drawGraph();
+  }
+
+  function drawGraph() {
+    var box = $("graph"), W = box.clientWidth, H = box.clientHeight;
+    if (!W || !H) return;
+    var left = 110, right = 14, maxM = 2500;
+    var x = function (m) { return left + (W - left - right) * m / maxM; };
+    // A short screen has room for the fields only; the text already gives the land share.
+    var short = H < 340;
+    var top = short ? 4 : 24, curveH = short ? 0 : Math.max(50, H * .24), rowsTop = short ? 6 : top + curveH + 24;
+    var rows = data.fields_heights, rowH = (H - rowsTop - 18) / rows.length;
+    var y = function (s) { return top + curveH * (1 - s / 100); };
+    var o = ["<svg viewBox=\"0 0 " + W + " " + H + "\" role=\"img\" aria-label=\"Share of land above each height, with the heights of each ski field\">"];
+    o.push("<rect x=\"" + x(data.band.lo) + "\" y=\"" + top + "\" width=\"" + (x(data.band.hi) - x(data.band.lo)) + "\" height=\"" + (H - top - 16) + "\" fill=\"#D9B77E\" opacity=\".18\"/>");
+    if (!short) {
+      var pts = data.curve.filter(function (c) { return c.m <= maxM; }).map(function (c) { return x(c.m) + "," + y(c.share); });
+      o.push("<polygon points=\"" + x(0) + "," + y(0) + " " + pts.join(" ") + " " + x(maxM) + "," + y(0) + "\" fill=\"#EFE8DC\"/>");
+      o.push("<polyline points=\"" + pts.join(" ") + "\" fill=\"none\" stroke=\"#222326\" stroke-width=\"2\"/>");
+      o.push("<text class=\"t\" x=\"0\" y=\"11\">Land above each height</text>");
+      [0, 50, 100].forEach(function (s) { o.push("<text x=\"" + (left - 6) + "\" y=\"" + (y(s) + 4) + "\" text-anchor=\"end\">" + s + "%</text>"); });
+      data.curve.filter(function (c) { return c.m === 1000 || c.m === 1400 || c.m === 2000; }).forEach(function (c) {
+        o.push("<circle cx=\"" + x(c.m) + "\" cy=\"" + y(c.share) + "\" r=\"3.5\" fill=\"#A8854A\"/><text x=\"" + (x(c.m) + 4) + "\" y=\"" + (y(c.share) - 7) + "\">" + Math.round(c.share) + "%</text>");
+      });
+      o.push("<text class=\"t\" x=\"0\" y=\"" + (rowsTop - 8) + "\">Ski fields</text>");
+    }
+    rows.forEach(function (f, i) {
+      var cy = rowsTop + rowH * (i + .5), bar = Math.min(9, rowH * .65);
+      o.push("<text x=\"" + (left - 6) + "\" y=\"" + (cy + 3.5) + "\" text-anchor=\"end\" style=\"font-size:" + Math.min(11, Math.max(8, rowH * .85)) + "px\">" + f.field.replace("Invincible Snowfields", "Invincible") + "</text>");
+      o.push("<line x1=\"" + x(f.min_m) + "\" x2=\"" + x(f.max_m) + "\" y1=\"" + cy + "\" y2=\"" + cy + "\" stroke=\"#8A8781\"/>");
+      o.push("<rect x=\"" + x(f.p05_m) + "\" y=\"" + (cy - bar / 2) + "\" width=\"" + (x(f.p95_m) - x(f.p05_m)) + "\" height=\"" + bar + "\" fill=\"#A8854A\"/>");
+      o.push("<circle cx=\"" + x(f.median_m) + "\" cy=\"" + cy + "\" r=\"2\" fill=\"#fff\"/>");
+    });
+    [0, 500, 1000, 1500, 2000].forEach(function (m) {
+      o.push("<text x=\"" + x(m) + "\" y=\"" + (H - 3) + "\" text-anchor=\"middle\">" + m.toLocaleString("en-NZ") + (m === 2000 ? " m" : "") + "</text>");
+    });
+    box.innerHTML = o.join("") + "</svg>";
+  }
+
+  // Scrolling and the arrows share one position: a step is a fixed slice of scroll.
+  var slice = function () { return Math.round(window.innerHeight * .55); };
+  function size() { $("story").style.height = (document.querySelector(".stage").offsetHeight + slice() * (steps.length - 1)) + "px"; }
+  function onScroll() {
+    var i = Math.max(0, Math.min(steps.length - 1, Math.round((window.scrollY - $("story").offsetTop) / slice())));
+    if (i !== current) { current = i; show(); }
+  }
+  function go(i) {
+    current = Math.max(0, Math.min(steps.length - 1, i));
+    window.scrollTo(0, $("story").offsetTop + current * slice());
+    show();
+  }
+  $("prev").addEventListener("click", function () { go(current - 1); });
+  $("next").addEventListener("click", function () { go(current + 1); });
+  document.addEventListener("keydown", function (e) {
+    if (e.altKey || e.ctrlKey || e.metaKey || (e.key !== "ArrowLeft" && e.key !== "ArrowRight")) return;
+    e.preventDefault();
+    go(current + (e.key === "ArrowRight" ? 1 : -1));
+  });
+  window.addEventListener("scroll", onScroll, { passive: true });
+  window.addEventListener("resize", function () { size(); show(); });
+  controls(); size(); show(); onScroll();
+
+  fetch("story.json", { cache: "no-cache" }).then(function (r) { return r.json(); }).then(function (d) {
+    data = d;
+    W = d.width; H = d.height; home = d.home;
+    ["base", "band"].forEach(function (n) { $("i-" + n).setAttribute("width", W); $("i-" + n).setAttribute("height", H); });
+    var west = { Queenstown: 1, "Te Anau": 1, Twizel: 1, Methven: 1, Nelson: 1, Greymouth: 1, Westport: 1 };
+    d.towns.forEach(function (t) { mark("town t" + t.tier + (west[t.name] ? " left" : ""), t, "<i></i><span>" + t.name + "</span>"); });
+    d.fields.forEach(function (f) {
+      var opt = LABELS[f.name];
+      mark("field hide " + (opt === undefined ? "extra" : opt), f, "<i></i><span>" + f.name + "</span>");
+    });
+    d.best.forEach(function (b) { mark("num hide", b, String(b.n)); });
+    mark("limit", d.limit_label, "Analysis ends here");
+    var english = function (n) {
+      var parts = n.split(" / "), hit = parts.filter(function (p) { return /Range|Mountains/.test(p); });
+      return hit.length === 1 ? hit[0] : parts[0];
+    };
+    var seen = {};
+    $("bestList").innerHTML = d.best.map(function (b) {
+      var name = english(b.name), again = seen[name];
+      seen[name] = 1;
+      var climb = b.climb_m > 20 ? b.climb_m.toLocaleString("en-NZ") + " m climb" : "little climb";
+      return "<li><b>" + name + (again ? " (second block)" : "") + "</b>: " + b.skiable + " km² skiable<span class=\"more\">, " + b.road_km.toFixed(1) + " km from a road, " + climb + ", " + b.doc_pct + "% DOC land, snow " + Math.round(b.snowy) + " of 23</span>" +
+        "</li>";
+    }).join("");
+    $("extList").innerHTML = "<tr><th>Beside</th><th>Skiable</th><th>DOC</th><th>Climb</th></tr>" + d.ext.map(function (e) {
+      return "<tr><td>" + e.fields + "</td><td>" + e.skiable + " km²</td><td>" + e.doc_pct + "%</td><td>" + (e.climb_m > 20 ? e.climb_m + " m" : "little") + "</td></tr>";
+    }).join("");
+    $("besideList").innerHTML = d.ext.slice(0, 5).map(function (e) {
+      return "<span><b>" + e.fields + "</b> " + e.skiable + " km²</span>";
+    }).join(" · ");
+    $("big").innerHTML = "<div><strong>" + km2(d.km2_out) + "</strong><span>not DOC land</span></div>" +
+      "<div class=\"in\"><strong>" + km2(d.km2_in) + "</strong><span>DOC land</span></div>";
+    var at1400 = d.curve.filter(function (c) { return c.m === 1400; })[0].share;
+    var text = { above1400: "about " + Math.round(at1400) + "%", band: Math.round(d.band.lo).toLocaleString("en-NZ") + " and " + Math.round(d.band.hi).toLocaleString("en-NZ") + " m",
+                 roadmax: Math.round(d.road_max_km) + " km", basins: d.basins.toLocaleString("en-NZ"), km2: km2(d.km2),
+                 extpct: d.ext_pct + "%", snowlow: d.snow.threshold + " (" + d.snow.field + ")", snowtop: d.snow.top + " (" + d.snow.top_field + ")",
+                 snowpass: d.snow.pass.toLocaleString("en-NZ"), snowskiable: km2(d.snow.skiable), snowratio: d.snow.ratio, ratio: d.skiable_ratio, skiable: km2(d.skiable_km2), out: km2(d.km2_out), "in": km2(d.km2_in), leftout: d.left_out.map(english).join(", ") };
+    document.querySelectorAll("[data-k]").forEach(function (n) { n.textContent = text[n.dataset.k]; });
+    reset(); show();
+  });
+  fetch("layers/shapes.json", { cache: "no-cache" }).then(function (r) { return r.json(); }).then(function (v) {
+    ["west", "parks", "fields", "limit"].forEach(function (n) { shapes(n, [[v[n]]]); });
+    ["terrain", "doc"].forEach(function (n) { shapes(n === "doc" ? "inpark" : n, [1, 2, 3, 4, 5].map(function (k) { return [v[n + k], "h" + k]; })); });
+    shapes("best", [[v.best]]);
+    shapes("ext", [[v.ext]]);
+    shapes("dry", [[v.dry]]);
+  });
+  // Roads are the largest file, so they come last.
+  fetch("layers/roads.json", { cache: "no-cache" }).then(function (r) { return r.json(); }).then(function (v) {
+    shapes("roads", [[v.minor]]);
+    shapes("highways", [[v.main]]);
+  });
+})();
+</script>
+</body>
+</html>

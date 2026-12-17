@@ -2636,15 +2636,15 @@ Date,Direction,Citizenship,Value,Provisional
 2025-05-01,Net migration,NZ citizens,-3983,FALSE
 2025-05-01,Net migration,Non-NZ citizens,2418,FALSE
 2025-05-01,Net migration,Total,-1565,FALSE
-2025-06-01,Arrivals,NZ citizens,1776,TRUE
-2025-06-01,Arrivals,Non-NZ citizens,8557,TRUE
-2025-06-01,Arrivals,Total,10333,TRUE
-2025-06-01,Departures,NZ citizens,5025,TRUE
-2025-06-01,Departures,Non-NZ citizens,4161,TRUE
-2025-06-01,Departures,Total,9186,TRUE
-2025-06-01,Net migration,NZ citizens,-3249,TRUE
-2025-06-01,Net migration,Non-NZ citizens,4396,TRUE
-2025-06-01,Net migration,Total,1147,TRUE
+2025-06-01,Arrivals,NZ citizens,1776,FALSE
+2025-06-01,Arrivals,Non-NZ citizens,8557,FALSE
+2025-06-01,Arrivals,Total,10333,FALSE
+2025-06-01,Departures,NZ citizens,5025,FALSE
+2025-06-01,Departures,Non-NZ citizens,4161,FALSE
+2025-06-01,Departures,Total,9186,FALSE
+2025-06-01,Net migration,NZ citizens,-3249,FALSE
+2025-06-01,Net migration,Non-NZ citizens,4396,FALSE
+2025-06-01,Net migration,Total,1147,FALSE
 2025-07-01,Arrivals,NZ citizens,1986,TRUE
 2025-07-01,Arrivals,Non-NZ citizens,9745,TRUE
 2025-07-01,Arrivals,Total,11731,TRUE
@@ -2780,3 +2780,6 @@ Date,Direction,Citizenship,Value,Provisional
 2026-09-01,Net migration,NZ citizens,-2895,TRUE
 2026-09-01,Net migration,Non-NZ citizens,6404,TRUE
 2026-09-01,Net migration,Total,3509,TRUE
+2026-10-01,Arrivals,NZ citizens,1822,TRUE
+2026-10-01,Arrivals,Non-NZ citizens,9682,TRUE
+2026-10-01,Arrivals,Total,11504,TRUE
