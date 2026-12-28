@@ -3,7 +3,7 @@
   "title": "Rents, prices and gross rental yields by place",
   "source": "Tenancy Services bond data (MBIE) and Ministry of Housing and Urban Development (HUD)",
   "note": "Quarterly gross yield is median rent for new tenancies × 52 divided by the median sale price of homes sold. It ignores costs and tax. Rents are bond medians for new tenancies; sale prices are nominal NZ dollars.",
-  "updated": "2026-11-23",
+  "updated": "2026-12-29",
   "views": [
     {
       "label": "Gross rental yield: New Zealand",
